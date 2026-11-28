@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-27T15:53:06.451578+00:00",
+  "generated_at": "2026-11-28T14:48:00.241545+00:00",
   "radio_id": "viva",
   "month": "2026-11",
   "episodes": {
@@ -291,6 +291,18 @@
       "date": "2026-11-01",
       "aired_at": "2026-11-01",
       "track_count": 21
+    },
+    "viva/turkce-muzigin-keyfi/2026-11-28": {
+      "episode_id": "viva/turkce-muzigin-keyfi/2026-11-28",
+      "radio_id": "viva",
+      "program_id": 7455,
+      "program_slug": "turkce-muzigin-keyfi",
+      "program_name": "Türkçe Müziğin Keyfi",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-11-28",
+      "aired_at": "2026-11-28",
+      "track_count": 208
     },
     "viva/turkce-muzigin-keyfi/2026-11-27": {
       "episode_id": "viva/turkce-muzigin-keyfi/2026-11-27",
@@ -663,6 +675,30 @@
       "date": "2026-11-17",
       "aired_at": "2026-11-17",
       "track_count": 3
+    },
+    "viva/radyo-viva-top-20/2026-11-28": {
+      "episode_id": "viva/radyo-viva-top-20/2026-11-28",
+      "radio_id": "viva",
+      "program_id": 7456,
+      "program_slug": "radyo-viva-top-20",
+      "program_name": "Radyo Viva Top 20",
+      "program_start_time": "17:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-11-28",
+      "aired_at": "2026-11-28",
+      "track_count": 17
+    },
+    "viva/muzik-viva/2026-11-28": {
+      "episode_id": "viva/muzik-viva/2026-11-28",
+      "radio_id": "viva",
+      "program_id": 7454,
+      "program_slug": "muzik-viva",
+      "program_name": "Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 21900.0,
+      "date": "2026-11-28",
+      "aired_at": "2026-11-28",
+      "track_count": 19
     },
     "viva/muzik-viva/2026-11-27": {
       "episode_id": "viva/muzik-viva/2026-11-27",
