@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T14:48:00.241545+00:00",
+  "generated_at": "2026-11-29T14:48:07.133304+00:00",
   "radio_id": "radioeksen",
   "month": "2026-11",
   "episodes": {
+    "radioeksen/radyo-eksen--oldies/2026-11-29": {
+      "episode_id": "radioeksen/radyo-eksen--oldies/2026-11-29",
+      "radio_id": "radioeksen",
+      "program_id": 1642,
+      "program_slug": "radyo-eksen--oldies",
+      "program_name": "RADYO EKSEN -OLDIES",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-11-29",
+      "aired_at": "2026-11-29",
+      "track_count": 49
+    },
     "radioeksen/radyo-eksen--oldies/2026-11-28": {
       "episode_id": "radioeksen/radyo-eksen--oldies/2026-11-28",
       "radio_id": "radioeksen",
@@ -87,6 +99,18 @@
       "date": "2026-11-07",
       "aired_at": "2026-11-07",
       "track_count": 52
+    },
+    "radioeksen/guven-yildiz--trio/2026-11-29": {
+      "episode_id": "radioeksen/guven-yildiz--trio/2026-11-29",
+      "radio_id": "radioeksen",
+      "program_id": -90435,
+      "program_slug": "guven-yildiz--trio",
+      "program_name": "GÜVEN YILDIZ -TRIO",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-11-29",
+      "aired_at": "2026-11-29",
+      "track_count": 12
     },
     "radioeksen/guven-yildiz--trio/2026-11-22": {
       "episode_id": "radioeksen/guven-yildiz--trio/2026-11-22",
@@ -843,6 +867,18 @@
       "date": "2026-11-02",
       "aired_at": "2026-11-02",
       "track_count": 43
+    },
+    "radioeksen/eksen-muzik/2026-11-29": {
+      "episode_id": "radioeksen/eksen-muzik/2026-11-29",
+      "radio_id": "radioeksen",
+      "program_id": -47869,
+      "program_slug": "eksen-muzik",
+      "program_name": "Eksen Müzik",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-11-29",
+      "aired_at": "2026-11-29",
+      "track_count": 83
     },
     "radioeksen/eksen-muzik/2026-11-28": {
       "episode_id": "radioeksen/eksen-muzik/2026-11-28",
