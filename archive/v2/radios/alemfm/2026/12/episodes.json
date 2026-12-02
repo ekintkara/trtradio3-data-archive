@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-02T00:46:29.379037+00:00",
+  "radio_id": "alemfm",
+  "month": "2026-12",
+  "episodes": {
+    "alemfm/alemin-en-iyileri/2026-12-02": {
+      "episode_id": "alemfm/alemin-en-iyileri/2026-12-02",
+      "radio_id": "alemfm",
+      "program_id": 12550,
+      "program_slug": "alemin-en-iyileri",
+      "program_name": "Alem’in En İyileri",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 300.0,
+      "date": "2026-12-02",
+      "aired_at": "2026-12-02",
+      "track_count": 55
+    }
+  }
+}

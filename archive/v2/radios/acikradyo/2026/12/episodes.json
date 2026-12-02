@@ -1,0 +1,44 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-02T00:46:29.379037+00:00",
+  "radio_id": "acikradyo",
+  "month": "2026-12",
+  "episodes": {
+    "acikradyo/kes-bic/2026-12-02": {
+      "episode_id": "acikradyo/kes-bic/2026-12-02",
+      "radio_id": "acikradyo",
+      "program_id": 1714,
+      "program_slug": "kes-bic",
+      "program_name": "Kes / Biç",
+      "program_start_time": "01:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-02",
+      "aired_at": "2026-12-02",
+      "track_count": 13
+    },
+    "acikradyo/egzotik-yeralti/2026-12-02": {
+      "episode_id": "acikradyo/egzotik-yeralti/2026-12-02",
+      "radio_id": "acikradyo",
+      "program_id": 1713,
+      "program_slug": "egzotik-yeralti",
+      "program_name": "Egzotik Yeraltı",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 300.0,
+      "date": "2026-12-02",
+      "aired_at": "2026-12-02",
+      "track_count": 1
+    },
+    "acikradyo/apacik-radyo-muzikleri/2026-12-02": {
+      "episode_id": "acikradyo/apacik-radyo-muzikleri/2026-12-02",
+      "radio_id": "acikradyo",
+      "program_id": 1715,
+      "program_slug": "apacik-radyo-muzikleri",
+      "program_name": "Apaçık Radyo Müzikleri",
+      "program_start_time": "02:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-02",
+      "aired_at": "2026-12-02",
+      "track_count": 19
+    }
+  }
+}

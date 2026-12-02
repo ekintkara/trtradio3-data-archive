@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-02T00:46:29.379037+00:00",
+  "radio_id": "viva",
+  "month": "2026-12",
+  "episodes": {
+    "viva/muzik-viva/2026-12-02": {
+      "episode_id": "viva/muzik-viva/2026-12-02",
+      "radio_id": "viva",
+      "program_id": 12565,
+      "program_slug": "muzik-viva",
+      "program_name": "Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 300.0,
+      "date": "2026-12-02",
+      "aired_at": "2026-12-02",
+      "track_count": 75
+    }
+  }
+}
