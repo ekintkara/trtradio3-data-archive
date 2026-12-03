@@ -1,9 +1,45 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T00:46:29.379037+00:00",
+  "generated_at": "2026-12-03T05:57:15.245003+00:00",
   "radio_id": "trt",
   "month": "2026-12",
   "episodes": {
+    "trt/radyo-3-sabah/2026-12-03": {
+      "episode_id": "trt/radyo-3-sabah/2026-12-03",
+      "radio_id": "trt",
+      "program_id": -85001,
+      "program_slug": "radyo-3-sabah",
+      "program_name": "Radyo 3 Sabah",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-03",
+      "aired_at": "2026-12-03",
+      "track_count": 3
+    },
+    "trt/radyo-3-gunisigi/2026-12-03": {
+      "episode_id": "trt/radyo-3-gunisigi/2026-12-03",
+      "radio_id": "trt",
+      "program_id": -46416,
+      "program_slug": "radyo-3-gunisigi",
+      "program_name": "Radyo 3 Günışığı",
+      "program_start_time": "07:05",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-03",
+      "aired_at": "2026-12-03",
+      "track_count": 4
+    },
+    "trt/gece-ve-muzik/2026-12-03": {
+      "episode_id": "trt/gece-ve-muzik/2026-12-03",
+      "radio_id": "trt",
+      "program_id": -13330,
+      "program_slug": "gece-ve-muzik",
+      "program_name": "Gece ve Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 300.0,
+      "date": "2026-12-03",
+      "aired_at": "2026-12-03",
+      "track_count": 13
+    },
     "trt/gece-ve-muzik/2026-12-02": {
       "episode_id": "trt/gece-ve-muzik/2026-12-02",
       "radio_id": "trt",
@@ -15,6 +51,18 @@
       "date": "2026-12-02",
       "aired_at": "2026-12-02",
       "track_count": 19
+    },
+    "trt/ebu-euroclassic-notturno/2026-12-03": {
+      "episode_id": "trt/ebu-euroclassic-notturno/2026-12-03",
+      "radio_id": "trt",
+      "program_id": -62695,
+      "program_slug": "ebu-euroclassic-notturno",
+      "program_name": "Ebu Euroclassıc Notturno",
+      "program_start_time": "01:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-03",
+      "aired_at": "2026-12-03",
+      "track_count": 30
     },
     "trt/ebu-euroclassic-notturno/2026-12-02": {
       "episode_id": "trt/ebu-euroclassic-notturno/2026-12-02",

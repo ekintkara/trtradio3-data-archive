@@ -1,9 +1,33 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T00:46:29.379037+00:00",
+  "generated_at": "2026-12-03T05:57:15.245003+00:00",
   "radio_id": "viva",
   "month": "2026-12",
   "episodes": {
+    "viva/vural-ozkan-konusuyor/2026-12-03": {
+      "episode_id": "viva/vural-ozkan-konusuyor/2026-12-03",
+      "radio_id": "viva",
+      "program_id": 12910,
+      "program_slug": "vural-ozkan-konusuyor",
+      "program_name": "Vural Özkan Konuşuyor",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-03",
+      "aired_at": "2026-12-03",
+      "track_count": 33
+    },
+    "viva/muzik-viva/2026-12-03": {
+      "episode_id": "viva/muzik-viva/2026-12-03",
+      "radio_id": "viva",
+      "program_id": 12909,
+      "program_slug": "muzik-viva",
+      "program_name": "Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 300.0,
+      "date": "2026-12-03",
+      "aired_at": "2026-12-03",
+      "track_count": 154
+    },
     "viva/muzik-viva/2026-12-02": {
       "episode_id": "viva/muzik-viva/2026-12-02",
       "radio_id": "viva",

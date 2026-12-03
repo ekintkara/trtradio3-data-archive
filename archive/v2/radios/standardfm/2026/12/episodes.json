@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T00:46:29.379037+00:00",
+  "generated_at": "2026-12-03T05:57:15.245003+00:00",
   "radio_id": "standardfm",
   "month": "2026-12",
   "episodes": {
+    "standardfm/klasik-muzik/2026-12-03": {
+      "episode_id": "standardfm/klasik-muzik/2026-12-03",
+      "radio_id": "standardfm",
+      "program_id": 1609,
+      "program_slug": "klasik-muzik",
+      "program_name": "Klasik Müzik",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-03",
+      "aired_at": "2026-12-03",
+      "track_count": 22
+    },
     "standardfm/gece-yayini/2026-12-02": {
       "episode_id": "standardfm/gece-yayini/2026-12-02",
       "radio_id": "standardfm",
@@ -15,6 +27,18 @@
       "date": "2026-12-02",
       "aired_at": "2026-12-02",
       "track_count": 41
+    },
+    "standardfm/cavit-ergun-murat-gulenc---hissizlik-ani/2026-12-03": {
+      "episode_id": "standardfm/cavit-ergun-murat-gulenc---hissizlik-ani/2026-12-03",
+      "radio_id": "standardfm",
+      "program_id": -82685,
+      "program_slug": "cavit-ergun-murat-gulenc---hissizlik-ani",
+      "program_name": "Cavit Ergün & Murat Gülenç - Hissizlik Anı",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 300.0,
+      "date": "2026-12-03",
+      "aired_at": "2026-12-03",
+      "track_count": 82
     }
   }
 }

@@ -1,9 +1,33 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T00:46:29.379037+00:00",
+  "generated_at": "2026-12-03T05:57:15.245003+00:00",
   "radio_id": "standardfm",
   "month": "2026-12",
   "songs": {
+    "021d71518cf03f36aca6": {
+      "song_id": "021d71518cf03f36aca6",
+      "title": "Un monde accéléré",
+      "artist": "Roi Heenok",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "2FFWKaTxPfw",
+      "alternatives": []
+    },
+    "0253911a0eaa85106252": {
+      "song_id": "0253911a0eaa85106252",
+      "title": "The Captain of Her Heart",
+      "artist": "Double",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "YX-Ru1XkNZc",
+      "alternatives": []
+    },
     "05bf6e119e3d7574e1bd": {
       "song_id": "05bf6e119e3d7574e1bd",
       "title": "Intruder",
@@ -16,6 +40,30 @@
       "youtube_video_id": "xvAmj3k3Imc",
       "alternatives": []
     },
+    "0756bf72505037e19957": {
+      "song_id": "0756bf72505037e19957",
+      "title": "Schubert's Serenade",
+      "artist": "Ray Conniff",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "B9lup33h9tE",
+      "alternatives": []
+    },
+    "0808ae3a9848edbb505b": {
+      "song_id": "0808ae3a9848edbb505b",
+      "title": "Tuesday Paper Club",
+      "artist": "Brògeal",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "vsbpsBFsAUQ",
+      "alternatives": []
+    },
     "0ef53413f3d599b0be19": {
       "song_id": "0ef53413f3d599b0be19",
       "title": "Burning Down the House",
@@ -26,6 +74,54 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "_3eC35LoF4U",
+      "alternatives": []
+    },
+    "0f5ff8f84ecb8fa98664": {
+      "song_id": "0f5ff8f84ecb8fa98664",
+      "title": "Greensleeves",
+      "artist": "John Coltrane Quartet",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "LoK8PeQFvcg",
+      "alternatives": []
+    },
+    "109d5adacff5bbfbfed9": {
+      "song_id": "109d5adacff5bbfbfed9",
+      "title": "TX - 137",
+      "artist": "Brakken & Technical Itch",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "LVn4_rEaPUU",
+      "alternatives": []
+    },
+    "12cab929f7adc7dec2d7": {
+      "song_id": "12cab929f7adc7dec2d7",
+      "title": "Nostalgia (Rhythm Version)",
+      "artist": "Piero Umiliani",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "s1ggxgiAdaw",
+      "alternatives": []
+    },
+    "1328faf21ed4fc3985e6": {
+      "song_id": "1328faf21ed4fc3985e6",
+      "title": "Love Will Tear Us Apart (2020 Remaster)",
+      "artist": "Joy Division",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "674KGKRQBPE",
       "alternatives": []
     },
     "132f91c8287f36d8fc39": {
@@ -52,6 +148,126 @@
       "youtube_video_id": "ER_nbf-fKRk",
       "alternatives": []
     },
+    "18301e8ee05f4fb15614": {
+      "song_id": "18301e8ee05f4fb15614",
+      "title": "High Hopes",
+      "artist": "Pink Floyd",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "7jMlFXouPk8",
+      "alternatives": []
+    },
+    "194e1454dc3bac58cf98": {
+      "song_id": "194e1454dc3bac58cf98",
+      "title": "Alone",
+      "artist": "Kathrin Klimek",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_cTQZhwHOvE",
+      "alternatives": []
+    },
+    "1aec0e55af511937c2e2": {
+      "song_id": "1aec0e55af511937c2e2",
+      "title": "Proton (The Live ED Rush Mix)",
+      "artist": "Ed Rush & Nico",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "51aRjDT5wZk",
+      "alternatives": []
+    },
+    "1b062a495e88a85469e5": {
+      "song_id": "1b062a495e88a85469e5",
+      "title": "Portobello Belle",
+      "artist": "Dire Straits",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "4_LUFvofAkg",
+      "alternatives": []
+    },
+    "1b486bf9d6dd3070218f": {
+      "song_id": "1b486bf9d6dd3070218f",
+      "title": "Stretch (Bonus Track)",
+      "artist": "B.T. Express",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "b9Y-mqxSgeg",
+      "alternatives": []
+    },
+    "1fc6edb711e7fba59521": {
+      "song_id": "1fc6edb711e7fba59521",
+      "title": "California",
+      "artist": "Joni Mitchell",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "x5BnE5_lPqE",
+      "alternatives": []
+    },
+    "20696cff4d847b71d1b0": {
+      "song_id": "20696cff4d847b71d1b0",
+      "title": "Bateau Mouche",
+      "artist": "Henry Mancini",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "soundtrack; instrumental; latin",
+      "youtube_video_id": "Vh0bztcApko",
+      "alternatives": []
+    },
+    "23000fc562368e2ab81e": {
+      "song_id": "23000fc562368e2ab81e",
+      "title": "Theme of Love (Final Fantasy IV)",
+      "artist": "Nobuo Uematsu",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "veKm93LJ130",
+      "alternatives": []
+    },
+    "2327c7e78c941d141973": {
+      "song_id": "2327c7e78c941d141973",
+      "title": "Bushweed Corntrash",
+      "artist": "Bunny & Ricky",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "wC0exUjXPhc",
+      "alternatives": []
+    },
+    "23d11ab98a69a6a4ec8f": {
+      "song_id": "23d11ab98a69a6a4ec8f",
+      "title": "Snares",
+      "artist": "bdrmm",
+      "album": "Microtonic",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "rock; electronic; downtempo",
+      "youtube_video_id": "13dAbgItoaE",
+      "alternatives": []
+    },
     "241c5cff9c0a1f19372d": {
       "song_id": "241c5cff9c0a1f19372d",
       "title": "Raoul",
@@ -70,6 +286,30 @@
           "confidence": 0.7
         }
       ]
+    },
+    "254832441a442a5c8708": {
+      "song_id": "254832441a442a5c8708",
+      "title": "Immigrant Song",
+      "artist": "Led Zeppelin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "y8OtzJtp-EM",
+      "alternatives": []
+    },
+    "25801c712c519a28df44": {
+      "song_id": "25801c712c519a28df44",
+      "title": "Wouldn't It Be Nice",
+      "artist": "The Beach Boys",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "5lP8BZcyoEQ",
+      "alternatives": []
     },
     "28c2c71a1ebefe82cddd": {
       "song_id": "28c2c71a1ebefe82cddd",
@@ -119,6 +359,18 @@
       "youtube_video_id": "UtmkbMYOEkk",
       "alternatives": []
     },
+    "3428fbe3380cc9347fc4": {
+      "song_id": "3428fbe3380cc9347fc4",
+      "title": "Vitamin C",
+      "artist": "Can",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "YmN9oHa3ZIQ",
+      "alternatives": []
+    },
     "425b45b9f84554f881f0": {
       "song_id": "425b45b9f84554f881f0",
       "title": "Cascade",
@@ -129,6 +381,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "WVRAPIXzb1o",
+      "alternatives": []
+    },
+    "4293a36205c5464a9c8b": {
+      "song_id": "4293a36205c5464a9c8b",
+      "title": "Think That You Might Be Wrong",
+      "artist": "Great Lake Swimmers",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "xYzDHenvF08",
+      "alternatives": []
+    },
+    "432076226e9ba6a68027": {
+      "song_id": "432076226e9ba6a68027",
+      "title": "I'm Gonna Love You Just A Little More Baby",
+      "artist": "Barry White",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "x6AL1XnHJZs",
       "alternatives": []
     },
     "45b535313d12187384ab": {
@@ -162,6 +438,18 @@
       "youtube_video_id": "Yden9F2PhAY",
       "alternatives": []
     },
+    "46c2c29a2d34ed1a6454": {
+      "song_id": "46c2c29a2d34ed1a6454",
+      "title": "Dry Spell",
+      "artist": "Kacey Musgraves",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "country pop; contemporary country; billboard hot 100",
+      "youtube_video_id": "NlohfwTunwU",
+      "alternatives": []
+    },
     "490bbe9e3185bfd7bcf4": {
       "song_id": "490bbe9e3185bfd7bcf4",
       "title": "Drover",
@@ -186,6 +474,38 @@
       "youtube_video_id": "SfJ9HX13Z8U",
       "alternatives": []
     },
+    "4dcff883543991b9fca6": {
+      "song_id": "4dcff883543991b9fca6",
+      "title": "The Morning Fog",
+      "artist": "Kate Bush",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "rock; art rock; electronic",
+      "youtube_video_id": "CZQk2ZgZP3I",
+      "alternatives": []
+    },
+    "4fc1aaeba08b08c8527f": {
+      "song_id": "4fc1aaeba08b08c8527f",
+      "title": "Black James Dean",
+      "artist": "Pigeon",
+      "album": "OUTTANATIONAL",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "jVRSopKWirw",
+      "alternatives": [
+        {
+          "source": "audd",
+          "title": "Hocus Pocus",
+          "artist": "Focus",
+          "confidence": 0.85,
+          "album": "Baby Driver (Music from the Motion Picture)"
+        }
+      ]
+    },
     "4fedf9cc89aa911af664": {
       "song_id": "4fedf9cc89aa911af664",
       "title": "Ready Fe Dem (Dub)",
@@ -196,6 +516,66 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "8X1s0LyXE3A",
+      "alternatives": []
+    },
+    "500aab073b46d77569ca": {
+      "song_id": "500aab073b46d77569ca",
+      "title": "Wicked Game",
+      "artist": "Chris Isaak",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "pop; rock; singer-songwriter",
+      "youtube_video_id": "jd-qI62gNJM",
+      "alternatives": []
+    },
+    "50effe49901d2ed0e210": {
+      "song_id": "50effe49901d2ed0e210",
+      "title": "Ocean Steppin' (feat. Sampha)",
+      "artist": "John Glacier",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "cDRFn2jUQAM",
+      "alternatives": []
+    },
+    "51614b9d553bf91bf15a": {
+      "song_id": "51614b9d553bf91bf15a",
+      "title": "Killer Queen",
+      "artist": "Queen",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "2ZBtPf7FOoM",
+      "alternatives": []
+    },
+    "52023c86a36a1d3b82e8": {
+      "song_id": "52023c86a36a1d3b82e8",
+      "title": "Insects Are All Around Us",
+      "artist": "Money Mark",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "bqnHFCUhRBs",
+      "alternatives": []
+    },
+    "53b1ace3903f1908e8be": {
+      "song_id": "53b1ace3903f1908e8be",
+      "title": "1978",
+      "artist": "Schtick Music Group",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "aXgSHL7efKg",
       "alternatives": []
     },
     "552b4572aa3430616e3b": {
@@ -222,6 +602,54 @@
       "youtube_video_id": "bG5N3GC-m20",
       "alternatives": []
     },
+    "56dbf3eb625a90dfe919": {
+      "song_id": "56dbf3eb625a90dfe919",
+      "title": "Too Afraid to Love You",
+      "artist": "The Black Keys",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "rock; blues rock; alternative rock",
+      "youtube_video_id": "NnzIrRykilA",
+      "alternatives": []
+    },
+    "57b384517d732aa6f516": {
+      "song_id": "57b384517d732aa6f516",
+      "title": "Ethno Love (Vaffa Superstar Remix)",
+      "artist": "Vaffamix",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "4_Q_8GpchJU",
+      "alternatives": []
+    },
+    "59707fc7eca1e978982a": {
+      "song_id": "59707fc7eca1e978982a",
+      "title": "Do the Whirlwind",
+      "artist": "Architecture In Helsinki",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "gPefy4xnNpk",
+      "alternatives": []
+    },
+    "59a96ff2b95f47965dd7": {
+      "song_id": "59a96ff2b95f47965dd7",
+      "title": "Waitin' Around to Die",
+      "artist": "Townes Van Zandt",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "v-Rq-4spRz4",
+      "alternatives": []
+    },
     "5ba3dd0e960047044166": {
       "song_id": "5ba3dd0e960047044166",
       "title": "Nothing Matters",
@@ -246,6 +674,86 @@
       "youtube_video_id": "6dPpRxGivls",
       "alternatives": []
     },
+    "5dc9a2dc5e25718c1801": {
+      "song_id": "5dc9a2dc5e25718c1801",
+      "title": "For Whom the Bell Tolls (Remastered)",
+      "artist": "Metallica",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "B_HSa1dEL9s",
+      "alternatives": [
+        {
+          "source": "audd",
+          "title": "NYC",
+          "artist": "Interpol",
+          "confidence": 0.85,
+          "album": "Turn On The Bright Lights: The Tenth Anniversary Edition (Remastered)"
+        }
+      ]
+    },
+    "68c87a062dacb7d328b5": {
+      "song_id": "68c87a062dacb7d328b5",
+      "title": "Harlem Nocturne",
+      "artist": "Lounge Lizards",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "iSy2GxS-R1E",
+      "alternatives": []
+    },
+    "6a22b8e72d2a768c3ae8": {
+      "song_id": "6a22b8e72d2a768c3ae8",
+      "title": "Alouette",
+      "artist": "Gilles Dreu",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "po9YEH9FSTk",
+      "alternatives": []
+    },
+    "6eaa859a1c6dd5ca32de": {
+      "song_id": "6eaa859a1c6dd5ca32de",
+      "title": "Big Bad John",
+      "artist": "Jimmy Dean",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "GQd_IsKfpgM",
+      "alternatives": []
+    },
+    "70a0130b1f0d3786fd58": {
+      "song_id": "70a0130b1f0d3786fd58",
+      "title": "Crazy",
+      "artist": "Seal",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "pop; adult contemporary",
+      "youtube_video_id": "4Fc67yQsPqQ",
+      "alternatives": []
+    },
+    "737a21797803efbdfa3f": {
+      "song_id": "737a21797803efbdfa3f",
+      "title": "Tougher Than the Rest",
+      "artist": "Camera Obscura",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "rock; indie rock",
+      "youtube_video_id": "DDIHE-iCPWc",
+      "alternatives": []
+    },
     "73b19ef54b4c2966222e": {
       "song_id": "73b19ef54b4c2966222e",
       "title": "In My Life",
@@ -256,6 +764,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "nhY0xLh40ks",
+      "alternatives": []
+    },
+    "74836a0f3b5b1912bbe8": {
+      "song_id": "74836a0f3b5b1912bbe8",
+      "title": "She Cracked",
+      "artist": "The Modern Lovers",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "oJfPGgr8080",
+      "alternatives": []
+    },
+    "758f2ba51fd582e6b586": {
+      "song_id": "758f2ba51fd582e6b586",
+      "title": "Weeping Wall",
+      "artist": "David Bowie",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "electronic; ambient; experimental",
+      "youtube_video_id": "Fvks6cibf-k",
       "alternatives": []
     },
     "7753add00faddb9c45d0": {
@@ -270,6 +802,18 @@
       "youtube_video_id": "NIJTT2yDz_A",
       "alternatives": []
     },
+    "7a0715324ba75e8fe1a0": {
+      "song_id": "7a0715324ba75e8fe1a0",
+      "title": "I Got You Babe (Mono Version)",
+      "artist": "Sonny & Cher",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "HKGjCPBSG38",
+      "alternatives": []
+    },
     "7a0925e0b7208c283901": {
       "song_id": "7a0925e0b7208c283901",
       "title": "Dear Darling",
@@ -280,6 +824,54 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "MDdsQ4UX_QU",
+      "alternatives": []
+    },
+    "7b19a54f554223753529": {
+      "song_id": "7b19a54f554223753529",
+      "title": "Lucky Charm",
+      "artist": "Panda Bear & Sonic Boom",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "vZPau1xWG0I",
+      "alternatives": []
+    },
+    "7b7afd6cd942930e4d26": {
+      "song_id": "7b7afd6cd942930e4d26",
+      "title": "I Got You Babe (Single Version)",
+      "artist": "Sonny & Cher",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "HKGjCPBSG38",
+      "alternatives": []
+    },
+    "7cd7e55b3fb6dc58d429": {
+      "song_id": "7cd7e55b3fb6dc58d429",
+      "title": "Cat Claw",
+      "artist": "The Kills",
+      "album": "Keep On Your Mean Side",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "rock; indie rock; indie",
+      "youtube_video_id": "lGtp-Sv00VE",
+      "alternatives": []
+    },
+    "7ee3718a20124dfa41cb": {
+      "song_id": "7ee3718a20124dfa41cb",
+      "title": "Mongoloid (Booji Boy Version) [2023 Remaster]",
+      "artist": "Devo",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "GaWw82fVNQo",
       "alternatives": []
     },
     "7fdd869d6b920319ce8b": {
@@ -294,6 +886,75 @@
       "youtube_video_id": "_8gHdQUr7UY",
       "alternatives": []
     },
+    "827921227f78c747a5c0": {
+      "song_id": "827921227f78c747a5c0",
+      "title": "Here Comes Your Man",
+      "artist": "Pixies",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "tPgf_btTFlc",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Celestial Candyfloss",
+          "artist": "Gruff Rhys",
+          "confidence": 0.7
+        },
+        {
+          "source": "shazamio",
+          "title": "The Walk",
+          "artist": "The Cure",
+          "confidence": 0.7
+        }
+      ]
+    },
+    "828b1d6d8d88ac2e12a6": {
+      "song_id": "828b1d6d8d88ac2e12a6",
+      "title": "For Tomorrow",
+      "artist": "Blur",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "rock; britpop; psychedelic pop",
+      "youtube_video_id": "Fh8GoIxL7dw",
+      "alternatives": []
+    },
+    "83fd49de51a75452d2bc": {
+      "song_id": "83fd49de51a75452d2bc",
+      "title": "Crosseyed and Painless",
+      "artist": "Talking Heads",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "rock; new wave; post-punk",
+      "youtube_video_id": "z92avHmgDRA",
+      "alternatives": [
+        {
+          "source": "audd",
+          "title": "Crosseyed and Painless (2005 Remaster)",
+          "artist": "Talking Heads",
+          "confidence": 0.85,
+          "album": "Crosseyed and Painless (2005 Remaster)"
+        }
+      ]
+    },
+    "85eaf20d4976932087b1": {
+      "song_id": "85eaf20d4976932087b1",
+      "title": "I'm Gonna Love You Just a Little More Baby (Single Version)",
+      "artist": "Barry White",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
     "86f96a94a478d5dfc17c": {
       "song_id": "86f96a94a478d5dfc17c",
       "title": "Chasing Shadows",
@@ -306,6 +967,102 @@
       "youtube_video_id": "8r04QiZJquk",
       "alternatives": []
     },
+    "88326a5bd9d825283292": {
+      "song_id": "88326a5bd9d825283292",
+      "title": "Our House",
+      "artist": "Madness",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "ska; new wave; reggae",
+      "youtube_video_id": "KwIe_sjKeAY",
+      "alternatives": []
+    },
+    "8e086797f0de4421ded4": {
+      "song_id": "8e086797f0de4421ded4",
+      "title": "Coming On Strong",
+      "artist": "Bloc Party",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Y1xnoEkr5Dk",
+      "alternatives": []
+    },
+    "915700b7316a920bf9e7": {
+      "song_id": "915700b7316a920bf9e7",
+      "title": "Electric Solitude",
+      "artist": "Retro Escape",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Wvv-y-3dINI",
+      "alternatives": []
+    },
+    "918f0c833200aa350014": {
+      "song_id": "918f0c833200aa350014",
+      "title": "I Got You Babe",
+      "artist": "Sonny & Cher",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "HKGjCPBSG38",
+      "alternatives": []
+    },
+    "91bff3d0411842b75cd8": {
+      "song_id": "91bff3d0411842b75cd8",
+      "title": "Golden Brown",
+      "artist": "The Stranglers",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "7KIHvuMl4Kk",
+      "alternatives": []
+    },
+    "91ea1698d48fd83b848a": {
+      "song_id": "91ea1698d48fd83b848a",
+      "title": "Jigsaw Puzzle",
+      "artist": "The Rolling Stones",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "E8cJ1Wa6U3o",
+      "alternatives": []
+    },
+    "92973ee23d0a6b6d3d4e": {
+      "song_id": "92973ee23d0a6b6d3d4e",
+      "title": "An Eagle In Your Mind",
+      "artist": "Boards of Canada",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "leftfield",
+      "youtube_video_id": "vzBA3DcF8ag",
+      "alternatives": []
+    },
+    "92c5724ee68f9120e01b": {
+      "song_id": "92c5724ee68f9120e01b",
+      "title": "Moonchild",
+      "artist": "King Crimson",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "progressive rock; rock; art rock",
+      "youtube_video_id": "DnYDqv8-lJE",
+      "alternatives": []
+    },
     "9b4a90b39e040a218d87": {
       "song_id": "9b4a90b39e040a218d87",
       "title": "КИПИТ",
@@ -316,6 +1073,78 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "PTvclk2ppyo",
+      "alternatives": []
+    },
+    "9e32c68c63237283c7ed": {
+      "song_id": "9e32c68c63237283c7ed",
+      "title": "Tower of Song",
+      "artist": "Leonard Cohen",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "nceRfJJZcP4",
+      "alternatives": []
+    },
+    "9e8d9a89d79eaf14f4a2": {
+      "song_id": "9e8d9a89d79eaf14f4a2",
+      "title": "Tenerife Sea",
+      "artist": "Ed Sheeran",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "pop rock; pop; rock",
+      "youtube_video_id": "2tHes1FQfwU",
+      "alternatives": []
+    },
+    "a4e2744b99403856aaeb": {
+      "song_id": "a4e2744b99403856aaeb",
+      "title": "A.H.T.D-T",
+      "artist": "HCHXME",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
+    "a6b3d4bbf6f0e81a373b": {
+      "song_id": "a6b3d4bbf6f0e81a373b",
+      "title": "THE ROBOTS",
+      "artist": "KRAFTWERK",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "-wop47G2qeY",
+      "alternatives": []
+    },
+    "a8caf37069603736ac06": {
+      "song_id": "a8caf37069603736ac06",
+      "title": "Everything Is Alright",
+      "artist": "Four Tet",
+      "album": "Pause",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Sz5-eLCjxcw",
+      "alternatives": []
+    },
+    "a9162bfb1e6535517983": {
+      "song_id": "a9162bfb1e6535517983",
+      "title": "Dancing On Volcanoes",
+      "artist": "Gwenno",
+      "album": "Dancing On Volcanoes",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ilBQpl0rmtg",
       "alternatives": []
     },
     "a96c2d3b7be28ed4b78e": {
@@ -349,6 +1178,18 @@
         }
       ]
     },
+    "af1deba1158fc71e64a1": {
+      "song_id": "af1deba1158fc71e64a1",
+      "title": "Wasted Years",
+      "artist": "Iron Maiden",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Ij99dud8-0A",
+      "alternatives": []
+    },
     "b191242881f35bb3f6eb": {
       "song_id": "b191242881f35bb3f6eb",
       "title": "Luste",
@@ -361,6 +1202,18 @@
       "youtube_video_id": "G9GZTeLpd98",
       "alternatives": []
     },
+    "b1cf31eb4b5b86d58c39": {
+      "song_id": "b1cf31eb4b5b86d58c39",
+      "title": "Heroes",
+      "artist": "Peter Gabriel",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "rock; progressive rock; adult alternative pop/rock",
+      "youtube_video_id": "LsvuipGq2ns",
+      "alternatives": []
+    },
     "b5127214d405cfc62d01": {
       "song_id": "b5127214d405cfc62d01",
       "title": "Into My Arms (2011 Remaster)",
@@ -371,6 +1224,66 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "LnHoqHscTKE",
+      "alternatives": []
+    },
+    "b57d04117aabefcadb4f": {
+      "song_id": "b57d04117aabefcadb4f",
+      "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+      "artist": "ABBA",
+      "album": "Thank You For The Music",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "XEjLoHdbVeE",
+      "alternatives": []
+    },
+    "b84a720e863fa5213d15": {
+      "song_id": "b84a720e863fa5213d15",
+      "title": "Heart of Glass",
+      "artist": "Blondie",
+      "album": "NOW 100 Hits Car Songs",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "WGU_4-5RaxU",
+      "alternatives": []
+    },
+    "c1c96021e046bd311743": {
+      "song_id": "c1c96021e046bd311743",
+      "title": "Moonchild (Including \"The Dream\" and \"The Illusion\")",
+      "artist": "King Crimson",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "progressive rock; rock; art rock",
+      "youtube_video_id": "DnYDqv8-lJE",
+      "alternatives": []
+    },
+    "c39a544e6404f6de17de": {
+      "song_id": "c39a544e6404f6de17de",
+      "title": "Captain of Her Heart",
+      "artist": "DOUBLE",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
+    "c48f98ada458a3ea0f9c": {
+      "song_id": "c48f98ada458a3ea0f9c",
+      "title": "Tauraruwar Mata",
+      "artist": "SAGY GEE",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "FYKy2ywp6KA",
       "alternatives": []
     },
     "c69ba12dc1bbaac7bd6a": {
@@ -397,6 +1310,30 @@
       "youtube_video_id": "LkVGfVXPy18",
       "alternatives": []
     },
+    "c6c65056d71c756c3077": {
+      "song_id": "c6c65056d71c756c3077",
+      "title": "Cantara (Remastered)",
+      "artist": "Dead Can Dance",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "wZMloK5W1W8",
+      "alternatives": []
+    },
+    "ca10cb5a61fc125667ec": {
+      "song_id": "ca10cb5a61fc125667ec",
+      "title": "When You Say Nothing At All",
+      "artist": "Keith Whitley",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "xNU7iIdw7Ss",
+      "alternatives": []
+    },
     "cabe888b3c2463b40e63": {
       "song_id": "cabe888b3c2463b40e63",
       "title": "Power of the Moon",
@@ -407,6 +1344,54 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "CjaIB5BzJDw",
+      "alternatives": []
+    },
+    "cdd3a669bae64d59a731": {
+      "song_id": "cdd3a669bae64d59a731",
+      "title": "Horizons",
+      "artist": "LTJ Bukem",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "electronic; downtempo; drum and bass",
+      "youtube_video_id": "omJuxrA5NhM",
+      "alternatives": []
+    },
+    "cf12353580708f11fe33": {
+      "song_id": "cf12353580708f11fe33",
+      "title": "Smyrneiko Minore (An S' Agapo Ki Ein' Oneiro)",
+      "artist": "Marika Papagika",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "xjw0phlPfHo",
+      "alternatives": []
+    },
+    "cf22203108ad6b6566ba": {
+      "song_id": "cf22203108ad6b6566ba",
+      "title": "Psychotic Reaction",
+      "artist": "Count Five",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "lrsGz6mQuN4",
+      "alternatives": []
+    },
+    "cf35bb64d06f3072396e": {
+      "song_id": "cf35bb64d06f3072396e",
+      "title": "Wicked Game",
+      "artist": "ImBenji",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "QC9smIfMsgI",
       "alternatives": []
     },
     "cf4577bdd7b7c50a07ac": {
@@ -421,6 +1406,54 @@
       "youtube_video_id": "yAslukS6fBU",
       "alternatives": []
     },
+    "cf8cbdb64b0a31839c14": {
+      "song_id": "cf8cbdb64b0a31839c14",
+      "title": "Being Boiled (Fast Version)",
+      "artist": "The Human League",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "kQvVVkzU_7U",
+      "alternatives": []
+    },
+    "d34aa1127e73183be6cf": {
+      "song_id": "d34aa1127e73183be6cf",
+      "title": "all of me",
+      "artist": "Bona simbolon",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "U4Ojn6-Iv6s",
+      "alternatives": []
+    },
+    "d6084ec0a5c60df93046": {
+      "song_id": "d6084ec0a5c60df93046",
+      "title": "Ageispolis",
+      "artist": "Aphex Twin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "CJsiDDI-7Xw",
+      "alternatives": []
+    },
+    "d6de03dfae37137a5ba0": {
+      "song_id": "d6de03dfae37137a5ba0",
+      "title": "I'm Moving To The Sun (Afro House)",
+      "artist": "ZehnPool",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "GI40aUkGq_M",
+      "alternatives": []
+    },
     "d8f06b865a990b651514": {
       "song_id": "d8f06b865a990b651514",
       "title": "How Beautiful You Are (Remastered 2006)",
@@ -431,6 +1464,54 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "",
+      "alternatives": []
+    },
+    "dc83e8c385583a4b7081": {
+      "song_id": "dc83e8c385583a4b7081",
+      "title": "Anhedonia",
+      "artist": "Mamalarky",
+      "album": "Anhedonia",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "EkXyTgG7mGM",
+      "alternatives": []
+    },
+    "dcc7ffd0664f91965a8b": {
+      "song_id": "dcc7ffd0664f91965a8b",
+      "title": "Oblivious",
+      "artist": "Aztec Camera",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "2B2Sc2G_5ZA",
+      "alternatives": []
+    },
+    "df4dcc8b12a7004ae872": {
+      "song_id": "df4dcc8b12a7004ae872",
+      "title": "Praeludium",
+      "artist": "Stephan Jolk",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
+    "e097ac921add1c283ea6": {
+      "song_id": "e097ac921add1c283ea6",
+      "title": "I Go to Sleep (Demo)",
+      "artist": "The Kinks",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "O-mt7AUP4QU",
       "alternatives": []
     },
     "e16429079dcae79d2c55": {
@@ -445,6 +1526,18 @@
       "youtube_video_id": "lLPG_GS2N1c",
       "alternatives": []
     },
+    "e2a7c98bb3c196f8381a": {
+      "song_id": "e2a7c98bb3c196f8381a",
+      "title": "Siamese Twins",
+      "artist": "The Cure",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "w9CcDLxEWOs",
+      "alternatives": []
+    },
     "e33b3cb3a7fa2a4ccab8": {
       "song_id": "e33b3cb3a7fa2a4ccab8",
       "title": "Elle & Moi (Joakim Remix)",
@@ -455,6 +1548,18 @@
       "mbid": "",
       "genre": "electronic; dance; house",
       "youtube_video_id": "4Jhm1rfX4UU",
+      "alternatives": []
+    },
+    "e35a1c5f030d4231b032": {
+      "song_id": "e35a1c5f030d4231b032",
+      "title": "Eye To Eye",
+      "artist": "Chaka Khan",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "IVKKb5_f2VU",
       "alternatives": []
     },
     "e4836f1e296f3a834cde": {
@@ -469,6 +1574,18 @@
       "youtube_video_id": "_256xd9N27o",
       "alternatives": []
     },
+    "e6908372bec02a73d7c0": {
+      "song_id": "e6908372bec02a73d7c0",
+      "title": "Dead Man's Tale",
+      "artist": "Terje Rypdal",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "pmPQOhjpgqc",
+      "alternatives": []
+    },
     "e82db6636141ba5df28a": {
       "song_id": "e82db6636141ba5df28a",
       "title": "Loneliness",
@@ -479,6 +1596,42 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "dUVfoybVqIg",
+      "alternatives": []
+    },
+    "e833715cb87f28eba4ba": {
+      "song_id": "e833715cb87f28eba4ba",
+      "title": "Stones",
+      "artist": "Sonic Youth",
+      "album": "Sonic Nurse",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "XmYLUiMZTEY",
+      "alternatives": []
+    },
+    "e9e9bcef5f192c99c85f": {
+      "song_id": "e9e9bcef5f192c99c85f",
+      "title": "HEALS DEEP in the Brain & PROTECTS",
+      "artist": "Meditational State",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "AsDlYnJnohQ",
+      "alternatives": []
+    },
+    "ebdb25087cfa1d7f15a4": {
+      "song_id": "ebdb25087cfa1d7f15a4",
+      "title": "The Magnificent Seven (Remastered)",
+      "artist": "The Clash",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "dj1Nf850Lys",
       "alternatives": []
     },
     "edd6ab8b31a2471bc76c": {
@@ -515,6 +1668,54 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "b7d6wnaRm2E",
+      "alternatives": []
+    },
+    "f65ba705046fbd33ef0d": {
+      "song_id": "f65ba705046fbd33ef0d",
+      "title": "I Could Have Lied",
+      "artist": "Red Hot Chili Peppers",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "vvfWewLU7N0",
+      "alternatives": []
+    },
+    "fc6d3c42fde2fd210a4f": {
+      "song_id": "fc6d3c42fde2fd210a4f",
+      "title": "Something In The Way",
+      "artist": "Nirvana",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "4VxdufqB9zg",
+      "alternatives": []
+    },
+    "fdac60561c0bed95fa85": {
+      "song_id": "fdac60561c0bed95fa85",
+      "title": "El Paso",
+      "artist": "Marty Robbins",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "zWm5WErkffQ",
+      "alternatives": []
+    },
+    "ffa20586a49cda92932a": {
+      "song_id": "ffa20586a49cda92932a",
+      "title": "The Chauffeur (Remastered)",
+      "artist": "Duran Duran",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1B__8N5d_LA",
       "alternatives": []
     }
   }

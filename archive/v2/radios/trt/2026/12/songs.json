@@ -1,9 +1,40 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T00:46:29.379037+00:00",
+  "generated_at": "2026-12-03T05:57:15.245003+00:00",
   "radio_id": "trt",
   "month": "2026-12",
   "songs": {
+    "00cd6a514bd7e5f4f6b1": {
+      "song_id": "00cd6a514bd7e5f4f6b1",
+      "title": "Come Out of the Man",
+      "artist": "Jamin Bradley",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "fYlhq3jfRFo",
+      "alternatives": []
+    },
+    "0954cbccca74705af25b": {
+      "song_id": "0954cbccca74705af25b",
+      "title": "Piano Concerto No. 1 in D Minor, Op. 15: I. Maestoso",
+      "artist": "Daniel Barenboim, Philharmonia Orchestra & Sir John Barbirolli",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Piano Concerto No. 1 in D Minor, Op. 15: I. Maestoso",
+          "artist": "Rafael Kubelik, Claudio Arrau & Bavarian Radio Symphony Orchestra",
+          "confidence": 0.55
+        }
+      ]
+    },
     "097afc6665db0e97a59c": {
       "song_id": "097afc6665db0e97a59c",
       "title": "The Way That I Love You",
@@ -28,6 +59,18 @@
       "youtube_video_id": "xtUl2nhmQis",
       "alternatives": []
     },
+    "0d4fc0f56952069f8a59": {
+      "song_id": "0d4fc0f56952069f8a59",
+      "title": "Danse des Ames",
+      "artist": "Cadice Lémieux",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "pUyvW7Q_cKY",
+      "alternatives": []
+    },
     "1043743eb1a367857c1d": {
       "song_id": "1043743eb1a367857c1d",
       "title": "For Your Eyes Only",
@@ -39,6 +82,49 @@
       "genre": "",
       "youtube_video_id": "fB1UxAhJgUQ",
       "alternatives": []
+    },
+    "16fa47d8db46a75774d6": {
+      "song_id": "16fa47d8db46a75774d6",
+      "title": "Scènes d'enfants op. 15 No 1",
+      "artist": "Jocelyne Tremblay",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "InA4womSarQ",
+      "alternatives": []
+    },
+    "209c9bfe48e812e7e409": {
+      "song_id": "209c9bfe48e812e7e409",
+      "title": "Every Rose Has Its Thorn",
+      "artist": "Poison",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "j2r2nDhTzO4",
+      "alternatives": []
+    },
+    "23d418468b1ee1ee1d0b": {
+      "song_id": "23d418468b1ee1ee1d0b",
+      "title": "Symphony No. 40 in G Minor, K. 550: IV. Finale. Allegro assai",
+      "artist": "The Deutsche Kammerphilharmonie Bremen & Tarmo Peltokoski",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "f0lkEttUqYM",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Symphony No. 40 in G Minor, K. 550: IV. Finale (Allegro assai)",
+          "artist": "Orchestra Mozart & Claudio Abbado",
+          "confidence": 0.55
+        }
+      ]
     },
     "2595a79f19459542d0f2": {
       "song_id": "2595a79f19459542d0f2",
@@ -64,6 +150,18 @@
       "youtube_video_id": "LX17j8h7K3o",
       "alternatives": []
     },
+    "27e01d79bf6d9c89da2d": {
+      "song_id": "27e01d79bf6d9c89da2d",
+      "title": "戦闘!!",
+      "artist": "Kenji Hiramatsu",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "sMOcg5pzbhE",
+      "alternatives": []
+    },
     "29c7871c62c51ca0ab5d": {
       "song_id": "29c7871c62c51ca0ab5d",
       "title": "Asleep Talking",
@@ -76,6 +174,18 @@
       "youtube_video_id": "yejIFpl1PqQ",
       "alternatives": []
     },
+    "2a108e57fe5018e2717b": {
+      "song_id": "2a108e57fe5018e2717b",
+      "title": "Un jour nouveau s'est levé",
+      "artist": "LionofGod Miracle",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
     "32fc7ff9626e885cc7dd": {
       "song_id": "32fc7ff9626e885cc7dd",
       "title": "Lonely Star",
@@ -86,6 +196,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "",
+      "alternatives": []
+    },
+    "39e22bb461725a40bdae": {
+      "song_id": "39e22bb461725a40bdae",
+      "title": "A Good Heart",
+      "artist": "Feargal Sharkey",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Bx9qUR9P2ZQ",
       "alternatives": []
     },
     "3ead355bcacebf9f52d8": {
@@ -112,6 +234,74 @@
       "youtube_video_id": "YYlTFYeWfhU",
       "alternatives": []
     },
+    "4205899c140239a1a821": {
+      "song_id": "4205899c140239a1a821",
+      "title": "Concerto Pour Piano Et Orchestre N°1 En Ré Mineur Op.15 : III Rondo - Allegro Non Troppo",
+      "artist": "Carlo Maria Giulini, Alexis Weissenberg & London Symphony Orchestra",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
+    "44d7c09190c2031ccc0e": {
+      "song_id": "44d7c09190c2031ccc0e",
+      "title": "Shelly",
+      "artist": "LP",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "rn8ZONDOfCE",
+      "alternatives": []
+    },
+    "454cdd9d46c618acdef2": {
+      "song_id": "454cdd9d46c618acdef2",
+      "title": "Schumann Kinderszenen",
+      "artist": "Michael Parcell-Davies",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "DshDQr4hE60",
+      "alternatives": []
+    },
+    "46d49ebb5a2d81fd0143": {
+      "song_id": "46d49ebb5a2d81fd0143",
+      "title": "Final Destination (feat. AllButtonsIn)",
+      "artist": "Tylr C, New Villain & Big Sharp",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Y5vr-FsRnOw",
+      "alternatives": [
+        {
+          "source": "audd",
+          "title": "Tribal Gatherings (2024 Demo B-Side)",
+          "artist": "Two Flags",
+          "confidence": 0.85,
+          "album": "Mixtape #3: Singles & B-Sides"
+        }
+      ]
+    },
+    "473cae8aec59efc1b171": {
+      "song_id": "473cae8aec59efc1b171",
+      "title": "Concerto No. 6 in a Minor, Op. 3: I. Allegro (70%)",
+      "artist": "SN Music Education",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "5ELlAkrNr44",
+      "alternatives": []
+    },
     "476ebec9082cd312b81c": {
       "song_id": "476ebec9082cd312b81c",
       "title": "The Visitor",
@@ -122,6 +312,92 @@
       "mbid": "",
       "genre": "billboard hot 100; billboard hot 100 2026",
       "youtube_video_id": "5Wq1iDyEjF8",
+      "alternatives": []
+    },
+    "4a0797e132b89975d7b7": {
+      "song_id": "4a0797e132b89975d7b7",
+      "title": "Piano Concerto No. 1 in D Minor, Op. 15: III. Rondo. Allegro non troppo",
+      "artist": "Francesco Piemontesi, Gewandhausorchester Leipzig & Manfred Honeck",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "88f7MZBvSgU",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Piano Concerto No. 1 in D Minor, Op. 15: III. Rondo (Allegro Non Troppo)",
+          "artist": "Maurizio Pollini, Claudio Abbado & Berlin Philharmonic Orchestra",
+          "confidence": 0.55
+        }
+      ]
+    },
+    "4c13c08961a426f9bb61": {
+      "song_id": "4c13c08961a426f9bb61",
+      "title": "Ohh Mommy (feat. Mosapha, Call man & Hope)",
+      "artist": "Young dumza & Amawele brothers",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
+    "5acecc6c7cede7fbb073": {
+      "song_id": "5acecc6c7cede7fbb073",
+      "title": "Symphony No. 40 in G Minor, K. 550: I. Allegro molto",
+      "artist": "David Parry & London Philharmonic Orchestra",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_27u6MlJ4ck",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Symphony No. 40 in G Minor, K. 550: I. Molto allegro",
+          "artist": "Andrew Manze & NDR Radiophilharmonie",
+          "confidence": 0.55
+        }
+      ]
+    },
+    "632bb71a291cd812ea69": {
+      "song_id": "632bb71a291cd812ea69",
+      "title": "Overture from \"L'Italiana in Algeri\"",
+      "artist": "Munich Chamber Orchestra & Alexander Liebreich",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "LCtYnonBd6M",
+      "alternatives": []
+    },
+    "6e4f7624dbd30fa9e4dd": {
+      "song_id": "6e4f7624dbd30fa9e4dd",
+      "title": "Piano Concerto No. 1 in D Minor, Op. 151: II. Adagio",
+      "artist": "Krystian Zimerman, Berlin Philharmonic Orchestra & Sir Simon Rattle",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "OrmeHjUG-0k",
+      "alternatives": []
+    },
+    "72da84513996a98247e9": {
+      "song_id": "72da84513996a98247e9",
+      "title": "La Festa De Comiat-Capítol Xxxii",
+      "artist": "Kevin MacLeod & Arraj. Riera",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "91G9X1F_vPM",
       "alternatives": []
     },
     "74b62063a30abf4c6685": {
@@ -160,6 +436,74 @@
       "youtube_video_id": "",
       "alternatives": []
     },
+    "7dc79c5613803a4ed119": {
+      "song_id": "7dc79c5613803a4ed119",
+      "title": "Open Ocean",
+      "artist": "Faraon",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Ev1WyVNH5UQ",
+      "alternatives": []
+    },
+    "7eb8b5c54e848660bed8": {
+      "song_id": "7eb8b5c54e848660bed8",
+      "title": "Luminous Path",
+      "artist": "HU'S",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ExgErTQT_Vc",
+      "alternatives": []
+    },
+    "8e7bc221906ea4773836": {
+      "song_id": "8e7bc221906ea4773836",
+      "title": "Slavonic Dances, Op. 72, B. 147: No. 2 in E Minor, Mazur. Allegretto grazioso",
+      "artist": "Prague Symphony Orchestra & Petr Altrichter",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Zf-Z9YLz3MQ",
+      "alternatives": [
+        {
+          "source": "audd",
+          "title": "Slavonic Dance Op.72/02 (10) In E-minor",
+          "artist": "Antonin Dvorak",
+          "confidence": 0.85,
+          "album": "ANTONIN DVORAK: SLAVONIC DANCES"
+        }
+      ]
+    },
+    "9a7c19a2025885a646e7": {
+      "song_id": "9a7c19a2025885a646e7",
+      "title": "Secret Smile",
+      "artist": "Semisonic",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "kryV3E4QKGk",
+      "alternatives": []
+    },
+    "9c6ede4becc578bf7fc0": {
+      "song_id": "9c6ede4becc578bf7fc0",
+      "title": "Gadi Sadi",
+      "artist": "DJ Sumit Rajwanshi",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "uPSFXmWAxLI",
+      "alternatives": []
+    },
     "9ce3ababa3ce70834dfd": {
       "song_id": "9ce3ababa3ce70834dfd",
       "title": "Bad at Goodbyes",
@@ -182,6 +526,37 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "hDnVNdQCccQ",
+      "alternatives": []
+    },
+    "a89e9423455336f5b3cd": {
+      "song_id": "a89e9423455336f5b3cd",
+      "title": "Concerto for Piano and Orchestra No. 1 in D Minor, Op. 15: I. Maestoso",
+      "artist": "Anton Nanut, Dubravka Tomšič & Radio Symphony Orchestra Ljubljana",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "qLkoBmoFaPI",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Concerto for Piano and Orchestra No. 1 in D Minor, Op. 15: I. Maestoso",
+          "artist": "Leon Fleisher, George Szell & The Cleveland Orchestra",
+          "confidence": 0.55
+        }
+      ]
+    },
+    "a8a7e82166889131696d": {
+      "song_id": "a8a7e82166889131696d",
+      "title": "Concerto No. 1 for Piano and Orchestra, Op. 15 In D Minor: III. Rondo Allegro Non Troppo",
+      "artist": "Arthur Rubinstein & Boston Symphony Orchestra",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "jkw-Eb5KKNg",
       "alternatives": []
     },
     "ad313b0bde378eb87ca9": {
@@ -220,6 +595,42 @@
       "youtube_video_id": "f92vtpQ1i3M",
       "alternatives": []
     },
+    "b10121f3a7abfc656a87": {
+      "song_id": "b10121f3a7abfc656a87",
+      "title": "Quarantine",
+      "artist": "E-Play",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "SYTjDJFZGEg",
+      "alternatives": []
+    },
+    "b4023963a658d29f252d": {
+      "song_id": "b4023963a658d29f252d",
+      "title": "Bring It On",
+      "artist": "Michael Learns to Rock",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "YY69F-X2IWk",
+      "alternatives": []
+    },
+    "b61ff884dac718ecf0ea": {
+      "song_id": "b61ff884dac718ecf0ea",
+      "title": "Serenade",
+      "artist": "D'nox & Beckers",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
     "bf90753755034408d5e1": {
       "song_id": "bf90753755034408d5e1",
       "title": "Midnight Pulse",
@@ -230,6 +641,121 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "G1vBHnXLzIA",
+      "alternatives": []
+    },
+    "c37165b458420796a0a3": {
+      "song_id": "c37165b458420796a0a3",
+      "title": "Symphony No. 40 in G Minor, K. 550: II. Andante",
+      "artist": "Orchestra Mozart & Claudio Abbado",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "x7G8YW7bArg",
+      "alternatives": []
+    },
+    "c50b282042be21128d60": {
+      "song_id": "c50b282042be21128d60",
+      "title": "Piano Concerto No. 1 in D Minor, Op. 15: 1. Maestoso - Poco più moderato (Live)",
+      "artist": "Krystian Zimerman, Leonard Bernstein & Vienna Philharmonic",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "OrmeHjUG-0k",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Piano Concerto No. 1 in D Minor, Op. 15: Maestoso",
+          "artist": "Nikolaus Harnoncourt & Royal Concertgebouw Orchestra",
+          "confidence": 0.55
+        }
+      ]
+    },
+    "c7b93a5296e209ea39d3": {
+      "song_id": "c7b93a5296e209ea39d3",
+      "title": "El Color De La Luz",
+      "artist": "Schiller & Guenter Haas",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "sBErn8AXnK4",
+      "alternatives": []
+    },
+    "d20404cc8a2b4c49fe0f": {
+      "song_id": "d20404cc8a2b4c49fe0f",
+      "title": "L'italiana in Algeri: Overture",
+      "artist": "National Philharmonic Orchestra & Riccardo Chailly",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "3dirZLwSphY",
+      "alternatives": []
+    },
+    "d6ec42ff938a1c4a92d2": {
+      "song_id": "d6ec42ff938a1c4a92d2",
+      "title": "Woman In Love",
+      "artist": "The Three Degrees",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "-ifCBNL_clc",
+      "alternatives": []
+    },
+    "d954bcf0413fefdfb53e": {
+      "song_id": "d954bcf0413fefdfb53e",
+      "title": "Too Lost in You",
+      "artist": "Sugababes",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "tfXhFYzm7qQ",
+      "alternatives": []
+    },
+    "dac8fad3320ad54b790d": {
+      "song_id": "dac8fad3320ad54b790d",
+      "title": "Piano Sonata No. 11 in A Major, K. 331 \"Alla Turca\": I. Tema con variazione",
+      "artist": "Friedrich Gulda",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Lutfo9R7LO8",
+      "alternatives": []
+    },
+    "dbfe46b594f7606d8bb2": {
+      "song_id": "dbfe46b594f7606d8bb2",
+      "title": "Dance Under the Sun",
+      "artist": "Fluxo Dos Hit",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "FYbAlts61R4",
+      "alternatives": []
+    },
+    "e1dc38067825ac819bc1": {
+      "song_id": "e1dc38067825ac819bc1",
+      "title": "Emotional cool worship beat",
+      "artist": "Wasike sounds",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "yvYEYVBXDoc",
       "alternatives": []
     },
     "e206c65694dc31d5f5af": {
@@ -244,6 +770,66 @@
       "youtube_video_id": "",
       "alternatives": []
     },
+    "e60e8de5d6be18ef5292": {
+      "song_id": "e60e8de5d6be18ef5292",
+      "title": "Sun Buga Sun Bari Dan Shattima",
+      "artist": "amina amisco",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "u9RAcMAIT9o",
+      "alternatives": []
+    },
+    "e7adf3ecd4104e871baa": {
+      "song_id": "e7adf3ecd4104e871baa",
+      "title": "I'll Stand By You",
+      "artist": "Girls Aloud",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "SeEq2tlD6WY",
+      "alternatives": []
+    },
+    "ea2d82a0b935f7f89020": {
+      "song_id": "ea2d82a0b935f7f89020",
+      "title": "Draw Me Close to You",
+      "artist": "Jacob Agendia",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "kTBsfUG0md4",
+      "alternatives": []
+    },
+    "eb3afad419543185e0df": {
+      "song_id": "eb3afad419543185e0df",
+      "title": "Aquatic 1",
+      "artist": "The Necks",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "jazz; electronic; jazz fusion",
+      "youtube_video_id": "YS2LyM5iJQY",
+      "alternatives": []
+    },
+    "eba5eb4d5862526fcbde": {
+      "song_id": "eba5eb4d5862526fcbde",
+      "title": "Don't You (Forget About Me)",
+      "artist": "Simple Minds",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "CdqoNKCCt7A",
+      "alternatives": []
+    },
     "efa4376c2429bb9fc644": {
       "song_id": "efa4376c2429bb9fc644",
       "title": "Village",
@@ -256,6 +842,54 @@
       "youtube_video_id": "",
       "alternatives": []
     },
+    "efd78fcbeea8b5ac012c": {
+      "song_id": "efd78fcbeea8b5ac012c",
+      "title": "Love Don't Live Here Anymore",
+      "artist": "Jimmy Nail",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1iWOaW2I71E",
+      "alternatives": []
+    },
+    "f249f2541206b266ac0a": {
+      "song_id": "f249f2541206b266ac0a",
+      "title": "Moonlight Sonata (1st Movement)",
+      "artist": "FXMusic",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "E5cs4ZVtMw4",
+      "alternatives": []
+    },
+    "f7b3a6ed06bffcb71f36": {
+      "song_id": "f7b3a6ed06bffcb71f36",
+      "title": "Empty Rooms (1985 Version)",
+      "artist": "Gary Moore",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1uGQjnc9Jsk",
+      "alternatives": []
+    },
+    "f7c13bd86be74a16fa7a": {
+      "song_id": "f7c13bd86be74a16fa7a",
+      "title": "Stellar Vortex",
+      "artist": "Weird Rabbit",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "MvySq4Z90XU",
+      "alternatives": []
+    },
     "f7ca978d034f3697c4c6": {
       "song_id": "f7ca978d034f3697c4c6",
       "title": "Superwoman",
@@ -266,6 +900,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "qqbRwAzvRt4",
+      "alternatives": []
+    },
+    "fab8846d64a3d57fbf25": {
+      "song_id": "fab8846d64a3d57fbf25",
+      "title": "12 Lieder Von Schubert, S558/R243: II. Auf Dem Wasser Zu Singen",
+      "artist": "Eduard Stan",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "-tmqClqYFqE",
       "alternatives": []
     },
     "fada881500b5785f7abd": {
@@ -290,6 +936,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "4zO5UIUrn0E",
+      "alternatives": []
+    },
+    "fc8d25b61a5cf29b65e5": {
+      "song_id": "fc8d25b61a5cf29b65e5",
+      "title": "KAYLEIGH",
+      "artist": "MARILLION",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "FiM0JiE0h5I",
       "alternatives": []
     }
   }
