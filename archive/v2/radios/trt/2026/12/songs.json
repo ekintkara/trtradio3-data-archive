@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T05:57:15.245003+00:00",
+  "generated_at": "2026-12-04T06:37:40.094474+00:00",
   "radio_id": "trt",
   "month": "2026-12",
   "songs": {
@@ -15,6 +15,37 @@
       "genre": "",
       "youtube_video_id": "fYlhq3jfRFo",
       "alternatives": []
+    },
+    "034a4123b3742c0875f6": {
+      "song_id": "034a4123b3742c0875f6",
+      "title": "Holding Back the Years (Single Version) [2008 Remastered]",
+      "artist": "Simply Red",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "yG07WSu7Q9w",
+      "alternatives": []
+    },
+    "08606a2ab46f73101a12": {
+      "song_id": "08606a2ab46f73101a12",
+      "title": "Piano Quintet in E-Flat Major, Op. 44: IV. Allegro, ma non troppo",
+      "artist": "Leonard Bernstein & Juilliard String Quartet",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "yur3r-DDu8w",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Piano Quintet in E-Flat Major, Op. 44: IV. Allegro, ma non troppo",
+          "artist": "Leif Ove Andsnes & Artemis Quartet",
+          "confidence": 0.55
+        }
+      ]
     },
     "0954cbccca74705af25b": {
       "song_id": "0954cbccca74705af25b",
@@ -59,6 +90,18 @@
       "youtube_video_id": "xtUl2nhmQis",
       "alternatives": []
     },
+    "0ca67642b42eba1af158": {
+      "song_id": "0ca67642b42eba1af158",
+      "title": "Have a Little Faith In Me",
+      "artist": "John Hiatt",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "7aYxMuLb3h8",
+      "alternatives": []
+    },
     "0d4fc0f56952069f8a59": {
       "song_id": "0d4fc0f56952069f8a59",
       "title": "Danse des Ames",
@@ -83,6 +126,54 @@
       "youtube_video_id": "fB1UxAhJgUQ",
       "alternatives": []
     },
+    "124358b8913d144619da": {
+      "song_id": "124358b8913d144619da",
+      "title": "Impromptus, Op. 90 D. 899 : No. 4. in A flat major Allegretto",
+      "artist": "Ivan Klánský",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ZPROTMCpchY",
+      "alternatives": []
+    },
+    "13d29aa396c34846f582": {
+      "song_id": "13d29aa396c34846f582",
+      "title": "Variations On a Theme of Mozart",
+      "artist": "Katie Holmes",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1PBV160KlOc",
+      "alternatives": []
+    },
+    "14ec3f37404de02f3cb3": {
+      "song_id": "14ec3f37404de02f3cb3",
+      "title": "Track 2",
+      "artist": "Omobolaji Lecturer Prof",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "viSkoG3dFzs",
+      "alternatives": []
+    },
+    "15806efd34f4c495b930": {
+      "song_id": "15806efd34f4c495b930",
+      "title": "Nocturne No. 6 in D-Flat Major, Op. 63",
+      "artist": "Jean Martin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "dgxurqvNWB8",
+      "alternatives": []
+    },
     "16fa47d8db46a75774d6": {
       "song_id": "16fa47d8db46a75774d6",
       "title": "Scènes d'enfants op. 15 No 1",
@@ -95,6 +186,42 @@
       "youtube_video_id": "InA4womSarQ",
       "alternatives": []
     },
+    "18c62e3f71cd3945d2d0": {
+      "song_id": "18c62e3f71cd3945d2d0",
+      "title": "Yes You May (Remix)",
+      "artist": "Lord Finesse & Big L",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "z5om94d1WD8",
+      "alternatives": []
+    },
+    "1bc7993d9952e5287b50": {
+      "song_id": "1bc7993d9952e5287b50",
+      "title": "All I Ask of You",
+      "artist": "Barbra Streisand",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1OeVZ6tZYt0",
+      "alternatives": []
+    },
+    "1f85811abe28a6f04c40": {
+      "song_id": "1f85811abe28a6f04c40",
+      "title": "Concert Waltz No. 1 in D Major, Op. 47",
+      "artist": "Bamberg Symphony Orchestra & Neeme Järvi",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "sf0TxqLZ1wI",
+      "alternatives": []
+    },
     "209c9bfe48e812e7e409": {
       "song_id": "209c9bfe48e812e7e409",
       "title": "Every Rose Has Its Thorn",
@@ -105,6 +232,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "j2r2nDhTzO4",
+      "alternatives": []
+    },
+    "20d53edd2551ef216e81": {
+      "song_id": "20d53edd2551ef216e81",
+      "title": "It's a Lovely Day",
+      "artist": "Erica Jennings & Living Theater",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "HdyLqyqIvG0",
       "alternatives": []
     },
     "23d418468b1ee1ee1d0b": {
@@ -186,6 +325,79 @@
       "youtube_video_id": "",
       "alternatives": []
     },
+    "2a3183a5a2682c0126d7": {
+      "song_id": "2a3183a5a2682c0126d7",
+      "title": "Joy (Instrumental)",
+      "artist": "Terrence Barrett",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "SebIUdRJ_Zg",
+      "alternatives": []
+    },
+    "2c4b255d681bcf0bc4c6": {
+      "song_id": "2c4b255d681bcf0bc4c6",
+      "title": "Exode",
+      "artist": "Alkimix Factory",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "UtmkbMYOEkk",
+      "alternatives": []
+    },
+    "2d88a85ebb6a6a4b1496": {
+      "song_id": "2d88a85ebb6a6a4b1496",
+      "title": "4 Impromptus, Op. 90, D. 899: No. 1 in C Minor: Allegro molto moderato",
+      "artist": "Daniel Barenboim",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "YM2MPPNyj4Q",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "4 Impromptus, Op. 90, D.899: No. 1 in C Minor: Allegro Molto Moderato",
+          "artist": "Alfred Brendel",
+          "confidence": 0.55
+        },
+        {
+          "source": "shazamio",
+          "title": "4 Impromptus, Op. 90, D.899: No. 1 in C Minor: Allegro Molto Moderato",
+          "artist": "Alfred Brendel",
+          "confidence": 0.55
+        }
+      ]
+    },
+    "30feb9e8fb0d884d20ee": {
+      "song_id": "30feb9e8fb0d884d20ee",
+      "title": "Full Dose of Dub (Remastered)",
+      "artist": "Harry Mudie",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
+    "32cb5b537e62e401aa2c": {
+      "song_id": "32cb5b537e62e401aa2c",
+      "title": "Acamar",
+      "artist": "Frankey & Sandrino",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "CgwxB35IbRU",
+      "alternatives": []
+    },
     "32fc7ff9626e885cc7dd": {
       "song_id": "32fc7ff9626e885cc7dd",
       "title": "Lonely Star",
@@ -210,6 +422,42 @@
       "youtube_video_id": "Bx9qUR9P2ZQ",
       "alternatives": []
     },
+    "3b2a87b765fca36686b7": {
+      "song_id": "3b2a87b765fca36686b7",
+      "title": "Heart of Truth",
+      "artist": "Yellow Brick Cinema",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "FrXqJW5A1Ys",
+      "alternatives": []
+    },
+    "3cfa515987876c3e6a92": {
+      "song_id": "3cfa515987876c3e6a92",
+      "title": "The Holy Child",
+      "artist": "PEGELZWO",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "JENogkCep0Y",
+      "alternatives": []
+    },
+    "3d155ee7ec191c462bac": {
+      "song_id": "3d155ee7ec191c462bac",
+      "title": "Tango Suite: No. 1, Allegro",
+      "artist": "Yo-Yo Ma, Sérgio Assad & Odair Assad",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "UR3nfS8K-3U",
+      "alternatives": []
+    },
     "3ead355bcacebf9f52d8": {
       "song_id": "3ead355bcacebf9f52d8",
       "title": "This City Remix (feat. Anne-Marie)",
@@ -220,6 +468,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "roM3g80VrVo",
+      "alternatives": []
+    },
+    "407a556ca041816b57a6": {
+      "song_id": "407a556ca041816b57a6",
+      "title": "VISITATION PROPHÉTIQUE",
+      "artist": "LionofGod Miracle",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "vyGymLZaGFA",
       "alternatives": []
     },
     "409cd73063ab8c122187": {
@@ -244,6 +504,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "",
+      "alternatives": []
+    },
+    "4396f45395bf43a1fa85": {
+      "song_id": "4396f45395bf43a1fa85",
+      "title": "Rondo for Violin and Orchestra in B-Flat Major, K. 269 (261a)",
+      "artist": "Daniel Hope & Zürcher Kammerorchester",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "oAOWReP7j4Q",
       "alternatives": []
     },
     "44d7c09190c2031ccc0e": {
@@ -333,6 +605,30 @@
         }
       ]
     },
+    "4a28cb9dcc98934a9d97": {
+      "song_id": "4a28cb9dcc98934a9d97",
+      "title": "Maravillosa Musica Para Dormir Dos",
+      "artist": "Cuida tu sueño",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "zR-KsgQCVwg",
+      "alternatives": []
+    },
+    "4bacdf27d51e92fdda3b": {
+      "song_id": "4bacdf27d51e92fdda3b",
+      "title": "Jeevan Ki Dor",
+      "artist": "Aanchal Tyagi & Abhijeet Srivastava",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "QvRe2qAQOEU",
+      "alternatives": []
+    },
     "4c13c08961a426f9bb61": {
       "song_id": "4c13c08961a426f9bb61",
       "title": "Ohh Mommy (feat. Mosapha, Call man & Hope)",
@@ -343,6 +639,42 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "",
+      "alternatives": []
+    },
+    "50b00f06f88b51b9c622": {
+      "song_id": "50b00f06f88b51b9c622",
+      "title": "Moment Scale (Remix)",
+      "artist": "SILENT POETS",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "K15e6hfxFdQ",
+      "alternatives": []
+    },
+    "539368d97a5f43858ae6": {
+      "song_id": "539368d97a5f43858ae6",
+      "title": "You Make Me Feel (Syntheticsax Instrumental Remix)",
+      "artist": "Vasscon",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "7B96h9Dxr3I",
+      "alternatives": []
+    },
+    "58713a8e9ef69e3799b2": {
+      "song_id": "58713a8e9ef69e3799b2",
+      "title": "Lost in the Echo",
+      "artist": "Steven Epos",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "HOjCCawZPR0",
       "alternatives": []
     },
     "5acecc6c7cede7fbb073": {
@@ -364,6 +696,54 @@
         }
       ]
     },
+    "5d84232cd1ba7aa8ef50": {
+      "song_id": "5d84232cd1ba7aa8ef50",
+      "title": "I Can (Instrumental)",
+      "artist": "Nas",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "oKfHgGzHTlc",
+      "alternatives": []
+    },
+    "5edc5b84569b790d8331": {
+      "song_id": "5edc5b84569b790d8331",
+      "title": "Piano Quintet in E-Flat Major, Op. 44: I. Allegro brilliante",
+      "artist": "Arthur Rubinstein & Guarneri Quartet",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "XI0_13JTXcE",
+      "alternatives": []
+    },
+    "601a7379da0376c0dc16": {
+      "song_id": "601a7379da0376c0dc16",
+      "title": "Adventures of Dama (feat. James Davis) [Bodo Felusch-Gimme a Beat Mix]",
+      "artist": "Cybordelics",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "PnBiQLGBeMk",
+      "alternatives": []
+    },
+    "60f87eb1c2f69495da61": {
+      "song_id": "60f87eb1c2f69495da61",
+      "title": "Holding You Down (Goin' In Circles)",
+      "artist": "Jazmine Sullivan",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "funk / soul; rhythm & blues; very astonished",
+      "youtube_video_id": "TwZl9WCHjnc",
+      "alternatives": []
+    },
     "632bb71a291cd812ea69": {
       "song_id": "632bb71a291cd812ea69",
       "title": "Overture from \"L'Italiana in Algeri\"",
@@ -376,6 +756,30 @@
       "youtube_video_id": "LCtYnonBd6M",
       "alternatives": []
     },
+    "68107d0c17715af08fc7": {
+      "song_id": "68107d0c17715af08fc7",
+      "title": "Top",
+      "artist": "Alex Barrera",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "HqoO8q13ddM",
+      "alternatives": []
+    },
+    "6e2ab15be61aca0fce19": {
+      "song_id": "6e2ab15be61aca0fce19",
+      "title": "Nothing I Do",
+      "artist": "Jamie Cullum",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "AS38n2XhhxA",
+      "alternatives": []
+    },
     "6e4f7624dbd30fa9e4dd": {
       "song_id": "6e4f7624dbd30fa9e4dd",
       "title": "Piano Concerto No. 1 in D Minor, Op. 151: II. Adagio",
@@ -386,6 +790,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "OrmeHjUG-0k",
+      "alternatives": []
+    },
+    "70dbe2d1bb7bf35ba2ba": {
+      "song_id": "70dbe2d1bb7bf35ba2ba",
+      "title": "Marea de Paz",
+      "artist": "Los Bikers",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "PAYg5u9FIMw",
       "alternatives": []
     },
     "72da84513996a98247e9": {
@@ -436,6 +852,66 @@
       "youtube_video_id": "",
       "alternatives": []
     },
+    "79940244d7d1a8b95bcc": {
+      "song_id": "79940244d7d1a8b95bcc",
+      "title": "Dziwne Słowa (Wersja Karaoke)",
+      "artist": "Happy Kids",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "H4TMToHuu2w",
+      "alternatives": []
+    },
+    "7b6304fdada256335130": {
+      "song_id": "7b6304fdada256335130",
+      "title": "Spanglers Dub",
+      "artist": "Junia Walker AllStars",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "oNwOePmD7a0",
+      "alternatives": []
+    },
+    "7b88f683a06636310682": {
+      "song_id": "7b88f683a06636310682",
+      "title": "Blue Eyes",
+      "artist": "Elton John",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "4CiyKeSnSxk",
+      "alternatives": []
+    },
+    "7cfd9fecbb04827542d5": {
+      "song_id": "7cfd9fecbb04827542d5",
+      "title": "Nothing's Gonna Change My Love for You",
+      "artist": "Glenn Medeiros",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "mUg5aEy-8CQ",
+      "alternatives": []
+    },
+    "7d41699892953e56b29c": {
+      "song_id": "7d41699892953e56b29c",
+      "title": "I Should Have Known Better",
+      "artist": "Jim Diamond",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "qWEFNFsFrgE",
+      "alternatives": []
+    },
     "7dc79c5613803a4ed119": {
       "song_id": "7dc79c5613803a4ed119",
       "title": "Open Ocean",
@@ -460,6 +936,66 @@
       "youtube_video_id": "ExgErTQT_Vc",
       "alternatives": []
     },
+    "808249e7a66fa1f57a78": {
+      "song_id": "808249e7a66fa1f57a78",
+      "title": "Wherever You Will Go",
+      "artist": "Charlene Soraia",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "DChHEf0lpEE",
+      "alternatives": []
+    },
+    "82d881c0efb0dbb9b84f": {
+      "song_id": "82d881c0efb0dbb9b84f",
+      "title": "Abazadde",
+      "artist": "Madoxx Sematimba",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "c3cqjhV6JsM",
+      "alternatives": []
+    },
+    "8642625e383d429a8c3f": {
+      "song_id": "8642625e383d429a8c3f",
+      "title": "The Leaving Sun",
+      "artist": "Marco Bertek",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "BNoelsbBMiY",
+      "alternatives": []
+    },
+    "88ddefd7f809e0a7fc61": {
+      "song_id": "88ddefd7f809e0a7fc61",
+      "title": "Get Here",
+      "artist": "Oleta Adams",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "soul; smooth soul; r&b",
+      "youtube_video_id": "K2-yUQS70Kc",
+      "alternatives": []
+    },
+    "8c44156bb0ee8b1e7a10": {
+      "song_id": "8c44156bb0ee8b1e7a10",
+      "title": "Variations On a Theme By Mozart, Op. 9",
+      "artist": "Pepe Romero",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "8TBsOyvR9dg",
+      "alternatives": []
+    },
     "8e7bc221906ea4773836": {
       "song_id": "8e7bc221906ea4773836",
       "title": "Slavonic Dances, Op. 72, B. 147: No. 2 in E Minor, Mazur. Allegretto grazioso",
@@ -479,6 +1015,37 @@
           "album": "ANTONIN DVORAK: SLAVONIC DANCES"
         }
       ]
+    },
+    "90861128f7a9c0944914": {
+      "song_id": "90861128f7a9c0944914",
+      "title": "4 Impromptus, D. 899 (, Op. 90): No. 1 in C Minor. Allegro molto moderato",
+      "artist": "Alfred Brendel",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "AHu2N-ZsA6s",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Impromptu D899 No.2 In E Flat (Berlin concert hall)",
+          "artist": "The Royal Phiharmonic Orchestra",
+          "confidence": 0.55
+        }
+      ]
+    },
+    "9935f948ee2b9ec3e829": {
+      "song_id": "9935f948ee2b9ec3e829",
+      "title": "Piano Quintet in E-Flat Major, Op. 44: II. In modo d'una marcia. Un poco largamente - Agitato",
+      "artist": "Leonard Bernstein & Juilliard String Quartet",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "V5FbiydmkQM",
+      "alternatives": []
     },
     "9a7c19a2025885a646e7": {
       "song_id": "9a7c19a2025885a646e7",
@@ -504,6 +1071,18 @@
       "youtube_video_id": "uPSFXmWAxLI",
       "alternatives": []
     },
+    "9cbd34b88156ce719fda": {
+      "song_id": "9cbd34b88156ce719fda",
+      "title": "Relaxing Music for Studying & Relaxation",
+      "artist": "Sleep Hour",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1ZYbU82GVz4",
+      "alternatives": []
+    },
     "9ce3ababa3ce70834dfd": {
       "song_id": "9ce3ababa3ce70834dfd",
       "title": "Bad at Goodbyes",
@@ -514,6 +1093,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "Wck_BBdGnD0",
+      "alternatives": []
+    },
+    "a5c3727c6def614560c4": {
+      "song_id": "a5c3727c6def614560c4",
+      "title": "All Time High (Remaster/2003)",
+      "artist": "Rita Coolidge",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "bFurkDf6WXg",
       "alternatives": []
     },
     "a8831cf130641c253d06": {
@@ -607,6 +1198,37 @@
       "youtube_video_id": "SYTjDJFZGEg",
       "alternatives": []
     },
+    "b3a939dc6b87c0474574": {
+      "song_id": "b3a939dc6b87c0474574",
+      "title": "Shine On (feat. Jeffrey Osborne)",
+      "artist": "L.T.D.",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "sDqS_JIj9kE",
+      "alternatives": []
+    },
+    "b3c5d27e7585841d7eb0": {
+      "song_id": "b3c5d27e7585841d7eb0",
+      "title": "Four Impromptus Op. 90, D. 899: Impromptu In E-Flat Major",
+      "artist": "Jenő Jandó",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "oKbjEUZ1Fac",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Four Impromptus, Op. 90, D. 899: No. 4 in A-Flat Major",
+          "artist": "Maria Yudina",
+          "confidence": 0.55
+        }
+      ]
+    },
     "b4023963a658d29f252d": {
       "song_id": "b4023963a658d29f252d",
       "title": "Bring It On",
@@ -623,6 +1245,78 @@
       "song_id": "b61ff884dac718ecf0ea",
       "title": "Serenade",
       "artist": "D'nox & Beckers",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
+    "b70c95c2091db9f6ea35": {
+      "song_id": "b70c95c2091db9f6ea35",
+      "title": "Jeremiah 29:11 Worship",
+      "artist": "Kyle Lovett",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "iylfaHDCGmg",
+      "alternatives": []
+    },
+    "b827478ccddac6ce9e12": {
+      "song_id": "b827478ccddac6ce9e12",
+      "title": "Impromptu Op. 90, No. 3",
+      "artist": "Felix Ardanaz",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "kS7og9QlvaU",
+      "alternatives": []
+    },
+    "b90bd4e07079e7af150a": {
+      "song_id": "b90bd4e07079e7af150a",
+      "title": "I Am Your Man",
+      "artist": "Seal",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "soul; pop; electronic",
+      "youtube_video_id": "3Yz51EG9RUc",
+      "alternatives": []
+    },
+    "ba9660bb95b278b103ed": {
+      "song_id": "ba9660bb95b278b103ed",
+      "title": "I Need You",
+      "artist": "Marc Anthony",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
+    "bbc360f3944b7afb4a68": {
+      "song_id": "bbc360f3944b7afb4a68",
+      "title": "Lament",
+      "artist": "Sleepy Ghost",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "L1GPrVDQ_4E",
+      "alternatives": []
+    },
+    "be1f52a448b6dec97ddf": {
+      "song_id": "be1f52a448b6dec97ddf",
+      "title": "Othersides (Radio Edit)",
+      "artist": "Trenches",
       "album": "",
       "composer": "",
       "work": "",
@@ -674,6 +1368,18 @@
         }
       ]
     },
+    "c66baccd4dc7b33a3803": {
+      "song_id": "c66baccd4dc7b33a3803",
+      "title": "Impromptu for 12 Fingers (from Schubert's \"Impromptu in G Major, Op. 90, No.3\")",
+      "artist": "Michael Nyman",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "soundtrack",
+      "youtube_video_id": "HRY-_CY49GQ",
+      "alternatives": []
+    },
     "c7b93a5296e209ea39d3": {
       "song_id": "c7b93a5296e209ea39d3",
       "title": "El Color De La Luz",
@@ -686,6 +1392,54 @@
       "youtube_video_id": "sBErn8AXnK4",
       "alternatives": []
     },
+    "c91a4001b3965324f930": {
+      "song_id": "c91a4001b3965324f930",
+      "title": "Piano Quintet in E-Flat, Op. 44: IV. Allegro, ma non troppo",
+      "artist": "Maria João Pires, Gérard Caussé, Augustin Dumay, Renaud Capuçon & Jian Wang",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "8CpmSSBq12s",
+      "alternatives": []
+    },
+    "cb2682137badebbfeec6": {
+      "song_id": "cb2682137badebbfeec6",
+      "title": "Piano Quintett, Op. 44: I. Allegro brillante",
+      "artist": "Christian Zacharias & Leipziger Streichquartett",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "xpCmZidnNv4",
+      "alternatives": []
+    },
+    "ce259dd1b429b514d945": {
+      "song_id": "ce259dd1b429b514d945",
+      "title": "The Colour of Love",
+      "artist": "Billy Ocean",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "fTsuSDWlA5U",
+      "alternatives": []
+    },
+    "d1ff4f60ff72123de4f0": {
+      "song_id": "d1ff4f60ff72123de4f0",
+      "title": "Await",
+      "artist": "A.Nostalgist",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "18pCoTaJOcg",
+      "alternatives": []
+    },
     "d20404cc8a2b4c49fe0f": {
       "song_id": "d20404cc8a2b4c49fe0f",
       "title": "L'italiana in Algeri: Overture",
@@ -696,6 +1450,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "3dirZLwSphY",
+      "alternatives": []
+    },
+    "d2d59b08e1c3b20212b0": {
+      "song_id": "d2d59b08e1c3b20212b0",
+      "title": "Toca's Miracle (Inpetto 2008 Mix)",
+      "artist": "Fragma",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "BopRl0_DqpQ",
+      "alternatives": []
+    },
+    "d6bc71a798bb647a3fd2": {
+      "song_id": "d6bc71a798bb647a3fd2",
+      "title": "Introduction and Variations on a Theme by Mozart, Op. 9",
+      "artist": "Manuel Barrueco",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "-l7xcjVRsJI",
       "alternatives": []
     },
     "d6ec42ff938a1c4a92d2": {
@@ -720,6 +1498,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "tfXhFYzm7qQ",
+      "alternatives": []
+    },
+    "d9c5f7d6d2d0db9da9c4": {
+      "song_id": "d9c5f7d6d2d0db9da9c4",
+      "title": "Nun 'A Voglio Chiù",
+      "artist": "Natale Galletta",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "g4mCKhhS6tg",
       "alternatives": []
     },
     "dac8fad3320ad54b790d": {
@@ -806,6 +1596,18 @@
       "youtube_video_id": "kTBsfUG0md4",
       "alternatives": []
     },
+    "eb07fed7e17003d5966c": {
+      "song_id": "eb07fed7e17003d5966c",
+      "title": "The Rhythm of the Night",
+      "artist": "MusiX3",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "AGcaXx7fs8c",
+      "alternatives": []
+    },
     "eb3afad419543185e0df": {
       "song_id": "eb3afad419543185e0df",
       "title": "Aquatic 1",
@@ -866,6 +1668,18 @@
       "youtube_video_id": "E5cs4ZVtMw4",
       "alternatives": []
     },
+    "f770ce131cdab9c97c43": {
+      "song_id": "f770ce131cdab9c97c43",
+      "title": "Have",
+      "artist": "Rashani",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "-cLjdYbKkI8",
+      "alternatives": []
+    },
     "f7b3a6ed06bffcb71f36": {
       "song_id": "f7b3a6ed06bffcb71f36",
       "title": "Empty Rooms (1985 Version)",
@@ -902,6 +1716,18 @@
       "youtube_video_id": "qqbRwAzvRt4",
       "alternatives": []
     },
+    "f9298d1705d0a3a4888b": {
+      "song_id": "f9298d1705d0a3a4888b",
+      "title": "Closest Thing To Heaven",
+      "artist": "The Kane Gang",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "q_qTPj-pDmQ",
+      "alternatives": []
+    },
     "fab8846d64a3d57fbf25": {
       "song_id": "fab8846d64a3d57fbf25",
       "title": "12 Lieder Von Schubert, S558/R243: II. Auf Dem Wasser Zu Singen",
@@ -926,6 +1752,18 @@
       "youtube_video_id": "",
       "alternatives": []
     },
+    "fadb8bd5f54dd31cddbc": {
+      "song_id": "fadb8bd5f54dd31cddbc",
+      "title": "Gentle Sadness  Rain",
+      "artist": "Regnum Umbrae",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "2rqADHDZYwo",
+      "alternatives": []
+    },
     "fc389a75e74481b66266": {
       "song_id": "fc389a75e74481b66266",
       "title": "Symphony No. 4 in A Major, Op. 90, MWV N 16 - \"Italian\": 1. Allegro vivace",
@@ -948,6 +1786,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "FiM0JiE0h5I",
+      "alternatives": []
+    },
+    "ff178cfbf79f91c84c3a": {
+      "song_id": "ff178cfbf79f91c84c3a",
+      "title": "Piano Quintet in E-Flat, Op. 44: III. Scherzo (Molto vivace)",
+      "artist": "Maria João Pires, Gérard Caussé, Augustin Dumay, Renaud Capuçon & Jian Wang",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "HuuIQiiwLBU",
       "alternatives": []
     }
   }

@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T05:57:15.245003+00:00",
+  "generated_at": "2026-12-04T06:37:40.094474+00:00",
   "radio_id": "trt",
   "month": "2026-12",
   "episodes": {
+    "trt/radyo-3-sabah/2026-12-04": {
+      "episode_id": "trt/radyo-3-sabah/2026-12-04",
+      "radio_id": "trt",
+      "program_id": -35607,
+      "program_slug": "radyo-3-sabah",
+      "program_name": "Radyo 3 Sabah",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-04",
+      "aired_at": "2026-12-04",
+      "track_count": 2
+    },
     "trt/radyo-3-sabah/2026-12-03": {
       "episode_id": "trt/radyo-3-sabah/2026-12-03",
       "radio_id": "trt",
@@ -16,6 +28,18 @@
       "aired_at": "2026-12-03",
       "track_count": 3
     },
+    "trt/radyo-3-gunisigi/2026-12-04": {
+      "episode_id": "trt/radyo-3-gunisigi/2026-12-04",
+      "radio_id": "trt",
+      "program_id": -41643,
+      "program_slug": "radyo-3-gunisigi",
+      "program_name": "Radyo 3 Günışığı",
+      "program_start_time": "07:05",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-04",
+      "aired_at": "2026-12-04",
+      "track_count": 15
+    },
     "trt/radyo-3-gunisigi/2026-12-03": {
       "episode_id": "trt/radyo-3-gunisigi/2026-12-03",
       "radio_id": "trt",
@@ -27,6 +51,30 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 4
+    },
+    "trt/klasik-muzikle-dunya-turu/2026-12-04": {
+      "episode_id": "trt/klasik-muzikle-dunya-turu/2026-12-04",
+      "radio_id": "trt",
+      "program_id": -78904,
+      "program_slug": "klasik-muzikle-dunya-turu",
+      "program_name": "Klasik Müzikle Dünya Turu",
+      "program_start_time": "09:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-04",
+      "aired_at": "2026-12-04",
+      "track_count": 1
+    },
+    "trt/gece-ve-muzik/2026-12-04": {
+      "episode_id": "trt/gece-ve-muzik/2026-12-04",
+      "radio_id": "trt",
+      "program_id": -71341,
+      "program_slug": "gece-ve-muzik",
+      "program_name": "Gece ve Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-04",
+      "aired_at": "2026-12-04",
+      "track_count": 15
     },
     "trt/gece-ve-muzik/2026-12-03": {
       "episode_id": "trt/gece-ve-muzik/2026-12-03",
@@ -51,6 +99,18 @@
       "date": "2026-12-02",
       "aired_at": "2026-12-02",
       "track_count": 19
+    },
+    "trt/ebu-euroclassic-notturno/2026-12-04": {
+      "episode_id": "trt/ebu-euroclassic-notturno/2026-12-04",
+      "radio_id": "trt",
+      "program_id": -35522,
+      "program_slug": "ebu-euroclassic-notturno",
+      "program_name": "Ebu Euroclassıc Notturno",
+      "program_start_time": "01:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-04",
+      "aired_at": "2026-12-04",
+      "track_count": 38
     },
     "trt/ebu-euroclassic-notturno/2026-12-03": {
       "episode_id": "trt/ebu-euroclassic-notturno/2026-12-03",

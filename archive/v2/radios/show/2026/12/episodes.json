@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T05:57:15.245003+00:00",
+  "generated_at": "2026-12-04T06:37:40.094474+00:00",
   "radio_id": "show",
   "month": "2026-12",
   "episodes": {
+    "show/show-radyoda-yeni-gun/2026-12-04": {
+      "episode_id": "show/show-radyoda-yeni-gun/2026-12-04",
+      "radio_id": "show",
+      "program_id": 13074,
+      "program_slug": "show-radyoda-yeni-gun",
+      "program_name": "Show Radyo'da Yeni Gün",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-04",
+      "aired_at": "2026-12-04",
+      "track_count": 35
+    },
     "show/show-radyoda-yeni-gun/2026-12-03": {
       "episode_id": "show/show-radyoda-yeni-gun/2026-12-03",
       "radio_id": "show",
@@ -15,6 +27,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 31
+    },
+    "show/muzik-show/2026-12-04": {
+      "episode_id": "show/muzik-show/2026-12-04",
+      "radio_id": "show",
+      "program_id": 13073,
+      "program_slug": "muzik-show",
+      "program_name": "Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-04",
+      "aired_at": "2026-12-04",
+      "track_count": 172
     },
     "show/muzik-show/2026-12-03": {
       "episode_id": "show/muzik-show/2026-12-03",
@@ -39,6 +63,18 @@
       "date": "2026-12-02",
       "aired_at": "2026-12-02",
       "track_count": 83
+    },
+    "show/hit-muzik/2026-12-04": {
+      "episode_id": "show/hit-muzik/2026-12-04",
+      "radio_id": "show",
+      "program_id": 13075,
+      "program_slug": "hit-muzik",
+      "program_name": "Hit Müzik",
+      "program_start_time": "09:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-04",
+      "aired_at": "2026-12-04",
+      "track_count": 12
     }
   }
 }
