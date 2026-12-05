@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T06:37:40.094474+00:00",
+  "generated_at": "2026-12-05T14:57:01.679553+00:00",
   "radio_id": "radioeksen",
   "month": "2026-12",
   "episodes": {
+    "radioeksen/radyo-eksen--oldies/2026-12-05": {
+      "episode_id": "radioeksen/radyo-eksen--oldies/2026-12-05",
+      "radio_id": "radioeksen",
+      "program_id": -27441,
+      "program_slug": "radyo-eksen--oldies",
+      "program_name": "RADYO EKSEN -OLDIES",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-05",
+      "aired_at": "2026-12-05",
+      "track_count": 48
+    },
     "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-04": {
       "episode_id": "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-04",
       "radio_id": "radioeksen",
@@ -27,6 +39,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 25
+    },
+    "radioeksen/eksen-muzik/2026-12-05": {
+      "episode_id": "radioeksen/eksen-muzik/2026-12-05",
+      "radio_id": "radioeksen",
+      "program_id": -51370,
+      "program_slug": "eksen-muzik",
+      "program_name": "Eksen Müzik",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-05",
+      "aired_at": "2026-12-05",
+      "track_count": 89
     },
     "radioeksen/eksen-muzik/2026-12-04": {
       "episode_id": "radioeksen/eksen-muzik/2026-12-04",
@@ -63,6 +87,18 @@
       "date": "2026-12-02",
       "aired_at": "2026-12-02",
       "track_count": 55
+    },
+    "radioeksen/aytun---tchibo-gold-selection-ile-keyifli-bir-mola/2026-12-05": {
+      "episode_id": "radioeksen/aytun---tchibo-gold-selection-ile-keyifli-bir-mola/2026-12-05",
+      "radio_id": "radioeksen",
+      "program_id": -31454,
+      "program_slug": "aytun---tchibo-gold-selection-ile-keyifli-bir-mola",
+      "program_name": "AYTUN - TCHIBO GOLD SELECTION İLE KEYİFLİ BİR MOLA",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-05",
+      "aired_at": "2026-12-05",
+      "track_count": 2
     }
   }
 }

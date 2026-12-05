@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T06:37:40.094474+00:00",
+  "generated_at": "2026-12-05T14:57:01.679553+00:00",
   "radio_id": "radyoodtu",
   "month": "2026-12",
   "episodes": {
@@ -16,6 +16,18 @@
       "aired_at": "2026-12-03",
       "track_count": 17
     },
+    "radyoodtu/muzik-yayini/2026-12-05": {
+      "episode_id": "radyoodtu/muzik-yayini/2026-12-05",
+      "radio_id": "radyoodtu",
+      "program_id": 60,
+      "program_slug": "muzik-yayini",
+      "program_name": "Müzik Yayını",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-05",
+      "aired_at": "2026-12-05",
+      "track_count": 71
+    },
     "radyoodtu/muzik-yayini/2026-12-04": {
       "episode_id": "radyoodtu/muzik-yayini/2026-12-04",
       "radio_id": "radyoodtu",
@@ -28,6 +40,18 @@
       "aired_at": "2026-12-04",
       "track_count": 31
     },
+    "radyoodtu/latin-estetik-guven-gunes/2026-12-05": {
+      "episode_id": "radyoodtu/latin-estetik-guven-gunes/2026-12-05",
+      "radio_id": "radyoodtu",
+      "program_id": 61,
+      "program_slug": "latin-estetik-guven-gunes",
+      "program_name": "Latin Estetik (Güven Güneş)",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-05",
+      "aired_at": "2026-12-05",
+      "track_count": 13
+    },
     "radyoodtu/ikinci-alarm/2026-12-03": {
       "episode_id": "radyoodtu/ikinci-alarm/2026-12-03",
       "radio_id": "radyoodtu",
@@ -39,6 +63,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 19
+    },
+    "radyoodtu/gunes-gozlugu/2026-12-05": {
+      "episode_id": "radyoodtu/gunes-gozlugu/2026-12-05",
+      "radio_id": "radyoodtu",
+      "program_id": 7,
+      "program_slug": "gunes-gozlugu",
+      "program_name": "Güneş Gözlüğü",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-05",
+      "aired_at": "2026-12-05",
+      "track_count": 41
     },
     "radyoodtu/gunes-gozlugu/2026-12-04": {
       "episode_id": "radyoodtu/gunes-gozlugu/2026-12-04",
@@ -75,6 +111,30 @@
       "date": "2026-12-02",
       "aired_at": "2026-12-02",
       "track_count": 59
+    },
+    "radyoodtu/easy-kusagi/2026-12-05": {
+      "episode_id": "radyoodtu/easy-kusagi/2026-12-05",
+      "radio_id": "radyoodtu",
+      "program_id": 58,
+      "program_slug": "easy-kusagi",
+      "program_name": "Easy Kuşağı",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-05",
+      "aired_at": "2026-12-05",
+      "track_count": 40
+    },
+    "radyoodtu/caz-kulubu-oyku-goger-ve-tolga-bilge/2026-12-05": {
+      "episode_id": "radyoodtu/caz-kulubu-oyku-goger-ve-tolga-bilge/2026-12-05",
+      "radio_id": "radyoodtu",
+      "program_id": 59,
+      "program_slug": "caz-kulubu-oyku-goger-ve-tolga-bilge",
+      "program_name": "Caz Kulübü (Öykü Göğer ve Tolga Bilge)",
+      "program_start_time": "10:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-05",
+      "aired_at": "2026-12-05",
+      "track_count": 21
     }
   }
 }
