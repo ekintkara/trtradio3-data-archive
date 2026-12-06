@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T14:57:01.679553+00:00",
+  "generated_at": "2026-12-06T14:55:59.753967+00:00",
   "radio_id": "standardfm",
   "month": "2026-12",
   "episodes": {
+    "standardfm/klasik-muzik/2026-12-06": {
+      "episode_id": "standardfm/klasik-muzik/2026-12-06",
+      "radio_id": "standardfm",
+      "program_id": -64735,
+      "program_slug": "klasik-muzik",
+      "program_name": "Klasik Müzik",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-06",
+      "aired_at": "2026-12-06",
+      "track_count": 54
+    },
     "standardfm/klasik-muzik/2026-12-05": {
       "episode_id": "standardfm/klasik-muzik/2026-12-05",
       "radio_id": "standardfm",
@@ -39,6 +51,30 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 22
+    },
+    "standardfm/huseyin-karaca-mete-avunduk/2026-12-06": {
+      "episode_id": "standardfm/huseyin-karaca-mete-avunduk/2026-12-06",
+      "radio_id": "standardfm",
+      "program_id": -72439,
+      "program_slug": "huseyin-karaca-mete-avunduk",
+      "program_name": "Hüseyin Karaca & Mete Avunduk",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-06",
+      "aired_at": "2026-12-06",
+      "track_count": 93
+    },
+    "standardfm/gece-yayini/2026-12-06": {
+      "episode_id": "standardfm/gece-yayini/2026-12-06",
+      "radio_id": "standardfm",
+      "program_id": -23042,
+      "program_slug": "gece-yayini",
+      "program_name": "Gece Yayını",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 300.0,
+      "date": "2026-12-06",
+      "aired_at": "2026-12-06",
+      "track_count": 79
     },
     "standardfm/gece-yayini/2026-12-05": {
       "episode_id": "standardfm/gece-yayini/2026-12-05",

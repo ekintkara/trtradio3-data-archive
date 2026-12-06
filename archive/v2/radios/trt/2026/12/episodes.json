@@ -1,9 +1,33 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T14:57:01.679553+00:00",
+  "generated_at": "2026-12-06T14:55:59.753967+00:00",
   "radio_id": "trt",
   "month": "2026-12",
   "episodes": {
+    "trt/yuzyillar-boyu-insan-sesi/2026-12-06": {
+      "episode_id": "trt/yuzyillar-boyu-insan-sesi/2026-12-06",
+      "radio_id": "trt",
+      "program_id": -87644,
+      "program_slug": "yuzyillar-boyu-insan-sesi",
+      "program_name": "Yüzyıllar Boyu İnsan Sesi",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-06",
+      "aired_at": "2026-12-06",
+      "track_count": 2
+    },
+    "trt/yeni-baslayanlar-icin-opera/2026-12-06": {
+      "episode_id": "trt/yeni-baslayanlar-icin-opera/2026-12-06",
+      "radio_id": "trt",
+      "program_id": -17299,
+      "program_slug": "yeni-baslayanlar-icin-opera",
+      "program_name": "Yeni Başlayanlar İçin Opera",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-06",
+      "aired_at": "2026-12-06",
+      "track_count": 6
+    },
     "trt/yankili-sokak/2026-12-05": {
       "episode_id": "trt/yankili-sokak/2026-12-05",
       "radio_id": "trt",
@@ -15,6 +39,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 13
+    },
+    "trt/trt-coksesli-genclik-ve-cocuk-korolari/2026-12-06": {
+      "episode_id": "trt/trt-coksesli-genclik-ve-cocuk-korolari/2026-12-06",
+      "radio_id": "trt",
+      "program_id": -70746,
+      "program_slug": "trt-coksesli-genclik-ve-cocuk-korolari",
+      "program_name": "TRT Çoksesli Gençlik ve Çocuk Koroları",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-06",
+      "aired_at": "2026-12-06",
+      "track_count": 1
     },
     "trt/sibiryadan-karpatlara/2026-12-05": {
       "episode_id": "trt/sibiryadan-karpatlara/2026-12-05",
@@ -51,6 +87,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 7
+    },
+    "trt/radyo-3-sabah/2026-12-06": {
+      "episode_id": "trt/radyo-3-sabah/2026-12-06",
+      "radio_id": "trt",
+      "program_id": -47013,
+      "program_slug": "radyo-3-sabah",
+      "program_name": "Radyo 3 Sabah",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-06",
+      "aired_at": "2026-12-06",
+      "track_count": 9
     },
     "trt/radyo-3-sabah/2026-12-05": {
       "episode_id": "trt/radyo-3-sabah/2026-12-05",
@@ -124,6 +172,54 @@
       "aired_at": "2026-12-05",
       "track_count": 7
     },
+    "trt/muzikli-masallar/2026-12-06": {
+      "episode_id": "trt/muzikli-masallar/2026-12-06",
+      "radio_id": "trt",
+      "program_id": -91734,
+      "program_slug": "muzikli-masallar",
+      "program_name": "Müzikli Masallar",
+      "program_start_time": "10:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-06",
+      "aired_at": "2026-12-06",
+      "track_count": 3
+    },
+    "trt/muzigin-portresi/2026-12-06": {
+      "episode_id": "trt/muzigin-portresi/2026-12-06",
+      "radio_id": "trt",
+      "program_id": -98932,
+      "program_slug": "muzigin-portresi",
+      "program_name": "Müziğin Portresi",
+      "program_start_time": "14:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-06",
+      "aired_at": "2026-12-06",
+      "track_count": 3
+    },
+    "trt/muzige-adanmis-yasamlar/2026-12-06": {
+      "episode_id": "trt/muzige-adanmis-yasamlar/2026-12-06",
+      "radio_id": "trt",
+      "program_id": -29659,
+      "program_slug": "muzige-adanmis-yasamlar",
+      "program_name": "Müziğe Adanmış Yaşamlar",
+      "program_start_time": "09:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-06",
+      "aired_at": "2026-12-06",
+      "track_count": 4
+    },
+    "trt/metamorfoz/2026-12-06": {
+      "episode_id": "trt/metamorfoz/2026-12-06",
+      "radio_id": "trt",
+      "program_id": 1594,
+      "program_slug": "metamorfoz",
+      "program_name": "Metamorfoz",
+      "program_start_time": "11:15",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-06",
+      "aired_at": "2026-12-06",
+      "track_count": 10
+    },
     "trt/laterna/2026-12-05": {
       "episode_id": "trt/laterna/2026-12-05",
       "radio_id": "trt",
@@ -135,6 +231,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 1
+    },
+    "trt/kulturler-arasinda/2026-12-06": {
+      "episode_id": "trt/kulturler-arasinda/2026-12-06",
+      "radio_id": "trt",
+      "program_id": -87974,
+      "program_slug": "kulturler-arasinda",
+      "program_name": "Kültürler Arasında",
+      "program_start_time": "07:05",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-06",
+      "aired_at": "2026-12-06",
+      "track_count": 12
     },
     "trt/klasik-muzikle-dunya-turu/2026-12-04": {
       "episode_id": "trt/klasik-muzikle-dunya-turu/2026-12-04",
@@ -159,6 +267,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 2
+    },
+    "trt/gece-ve-muzik/2026-12-06": {
+      "episode_id": "trt/gece-ve-muzik/2026-12-06",
+      "radio_id": "trt",
+      "program_id": -70136,
+      "program_slug": "gece-ve-muzik",
+      "program_name": "Gece ve Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 300.0,
+      "date": "2026-12-06",
+      "aired_at": "2026-12-06",
+      "track_count": 16
     },
     "trt/gece-ve-muzik/2026-12-05": {
       "episode_id": "trt/gece-ve-muzik/2026-12-05",
@@ -220,6 +340,18 @@
       "aired_at": "2026-12-05",
       "track_count": 10
     },
+    "trt/ebu-euroclassic-notturno/2026-12-06": {
+      "episode_id": "trt/ebu-euroclassic-notturno/2026-12-06",
+      "radio_id": "trt",
+      "program_id": -28718,
+      "program_slug": "ebu-euroclassic-notturno",
+      "program_name": "Ebu Euroclassıc Notturno",
+      "program_start_time": "01:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-06",
+      "aired_at": "2026-12-06",
+      "track_count": 16
+    },
     "trt/ebu-euroclassic-notturno/2026-12-05": {
       "episode_id": "trt/ebu-euroclassic-notturno/2026-12-05",
       "radio_id": "trt",
@@ -279,6 +411,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 14
+    },
+    "trt/devr-i-alem/2026-12-06": {
+      "episode_id": "trt/devr-i-alem/2026-12-06",
+      "radio_id": "trt",
+      "program_id": 984,
+      "program_slug": "devr-i-alem",
+      "program_name": "Devr-i Alem",
+      "program_start_time": "16:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-06",
+      "aired_at": "2026-12-06",
+      "track_count": 13
     },
     "trt/basrolde-kadinlar/2026-12-05": {
       "episode_id": "trt/basrolde-kadinlar/2026-12-05",
