@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T14:55:59.753967+00:00",
+  "generated_at": "2026-12-07T17:57:33.355006+00:00",
   "radio_id": "radyoodtu",
   "month": "2026-12",
   "episodes": {
@@ -111,6 +111,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 19
+    },
+    "radyoodtu/gunes-gozlugu/2026-12-07": {
+      "episode_id": "radyoodtu/gunes-gozlugu/2026-12-07",
+      "radio_id": "radyoodtu",
+      "program_id": 2,
+      "program_slug": "gunes-gozlugu",
+      "program_name": "Güneş Gözlüğü",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-07",
+      "aired_at": "2026-12-07",
+      "track_count": 2
     },
     "radyoodtu/gunes-gozlugu/2026-12-06": {
       "episode_id": "radyoodtu/gunes-gozlugu/2026-12-06",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T14:55:59.753967+00:00",
+  "generated_at": "2026-12-07T17:57:33.355006+00:00",
   "radio_id": "standardfm",
   "month": "2026-12",
   "episodes": {
@@ -63,6 +63,18 @@
       "date": "2026-12-06",
       "aired_at": "2026-12-06",
       "track_count": 93
+    },
+    "standardfm/gece-yayini/2026-12-07": {
+      "episode_id": "standardfm/gece-yayini/2026-12-07",
+      "radio_id": "standardfm",
+      "program_id": 1599,
+      "program_slug": "gece-yayini",
+      "program_name": "Gece Yayını",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-07",
+      "aired_at": "2026-12-07",
+      "track_count": 67
     },
     "standardfm/gece-yayini/2026-12-06": {
       "episode_id": "standardfm/gece-yayini/2026-12-06",

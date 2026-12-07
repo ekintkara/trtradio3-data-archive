@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T14:55:59.753967+00:00",
+  "generated_at": "2026-12-07T17:57:33.355006+00:00",
   "radio_id": "trt",
   "month": "2026-12",
   "songs": {
@@ -181,6 +181,18 @@
       "youtube_video_id": "gqKWMue2hi8",
       "alternatives": []
     },
+    "0b3ec559e38dc3193935": {
+      "song_id": "0b3ec559e38dc3193935",
+      "title": "Xartines Agapes",
+      "artist": "Georgios Sabanis & Nikos Makropoulos",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
     "0b54c82151b82db39e1d": {
       "song_id": "0b54c82151b82db39e1d",
       "title": "Dancing Fiddle",
@@ -251,6 +263,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "pUyvW7Q_cKY",
+      "alternatives": []
+    },
+    "0d928e66029e687dba34": {
+      "song_id": "0d928e66029e687dba34",
+      "title": "Frecuencia del Éxito: Impresionante Transformación",
+      "artist": "Vibraciones De Poder",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "P8YapC_Y4CY",
       "alternatives": []
     },
     "0e785cd528b4240d8933": {
@@ -565,6 +589,18 @@
       "youtube_video_id": "L-5M1_DKvb0",
       "alternatives": []
     },
+    "1da9643aa6bfe80ca06f": {
+      "song_id": "1da9643aa6bfe80ca06f",
+      "title": "Bossa Nova (feat. Leila Pinheiro, Alberto Continentino, Rafael Barata, Marcelo Martins & Vittor Santos)",
+      "artist": "Dan Costa & Ricardo Silveira",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "jMuwDYhe-Cg",
+      "alternatives": []
+    },
     "1efad6ac9d0604103b67": {
       "song_id": "1efad6ac9d0604103b67",
       "title": "Época",
@@ -753,6 +789,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "sMOcg5pzbhE",
+      "alternatives": []
+    },
+    "2864134428b1f7de0c38": {
+      "song_id": "2864134428b1f7de0c38",
+      "title": "Impromptus No. 3 in Gb Major, Op. 90: Andante",
+      "artist": "Iván Rolón",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
       "alternatives": []
     },
     "29b90c45f97732f8e431": {
@@ -1342,6 +1390,18 @@
       "youtube_video_id": "",
       "alternatives": []
     },
+    "4c480a254d8c6d90b9cf": {
+      "song_id": "4c480a254d8c6d90b9cf",
+      "title": "One Of These Days (2025 Remaster)",
+      "artist": "Whitesnake",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "yO5ns59g6to",
+      "alternatives": []
+    },
     "4c68f83fcb7007816747": {
       "song_id": "4c68f83fcb7007816747",
       "title": "Clarinet Quintet in A Major, K. 581: I. Allegretto",
@@ -1456,6 +1516,25 @@
       "genre": "",
       "youtube_video_id": "UBJW--jZLlQ",
       "alternatives": []
+    },
+    "55bacccb611b5d9c184e": {
+      "song_id": "55bacccb611b5d9c184e",
+      "title": "Piano Quartet No. 1 in G Minor, K. 478: III. Rondo (Allegro moderato)",
+      "artist": "Sir Georg Solti & Melos Quartet - members of",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "fcdCG9_vWC8",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Piano Quartet No. 1 in G Minor, K. 478: III. Rondo. Allegro",
+          "artist": "Yo-Yo Ma, Emanuel Ax, Isaac Stern & Jaime Laredo",
+          "confidence": 0.55
+        }
+      ]
     },
     "58713a8e9ef69e3799b2": {
       "song_id": "58713a8e9ef69e3799b2",
@@ -1656,6 +1735,18 @@
       "youtube_video_id": "N1w0bzNEk5I",
       "alternatives": []
     },
+    "62c76c3c61b71be56839": {
+      "song_id": "62c76c3c61b71be56839",
+      "title": "Little Wing (Live)",
+      "artist": "The Corrs",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1pkbD33CnsE",
+      "alternatives": []
+    },
     "632bb71a291cd812ea69": {
       "song_id": "632bb71a291cd812ea69",
       "title": "Overture from \"L'Italiana in Algeri\"",
@@ -1764,6 +1855,25 @@
       "youtube_video_id": "bXBZLwG8Xww",
       "alternatives": []
     },
+    "69a97860166067a87d46": {
+      "song_id": "69a97860166067a87d46",
+      "title": "Impromptu D899 No.3 In G Flat (Berlin concert hall)",
+      "artist": "The Royal Phiharmonic Orchestra",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "SRGLCo1LpoU",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "4 Impromptus, D. 899, Op. 90: No. 3 in G-Flat Major",
+          "artist": "Sodi Braide",
+          "confidence": 0.55
+        }
+      ]
+    },
     "6a11c5658c995b03d812": {
       "song_id": "6a11c5658c995b03d812",
       "title": "Ballade No. 1 In G Minor, Op. 23",
@@ -1810,6 +1920,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "6ruFkTtJ1NM",
+      "alternatives": []
+    },
+    "6c5449b563d7e0954ddd": {
+      "song_id": "6c5449b563d7e0954ddd",
+      "title": "Quest",
+      "artist": "Acrea",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
       "alternatives": []
     },
     "6d9eea5b3bb8d372f893": {
@@ -2196,6 +2318,18 @@
       "youtube_video_id": "c3cqjhV6JsM",
       "alternatives": []
     },
+    "830efa54b535bb6ba774": {
+      "song_id": "830efa54b535bb6ba774",
+      "title": "Piano Quartet No. 1 In G Minor, K. 478 - Allegro",
+      "artist": "Royal Philharmonic Chamber Ensemble & Ronan O'Hora",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "LERYZM_RUi8",
+      "alternatives": []
+    },
     "833117f3aed2f0652ed6": {
       "song_id": "833117f3aed2f0652ed6",
       "title": "Hyrule Nights",
@@ -2359,6 +2493,18 @@
       "youtube_video_id": "-gjo8iyD6s4",
       "alternatives": []
     },
+    "8994680a7c3be2688233": {
+      "song_id": "8994680a7c3be2688233",
+      "title": "Noches en los jardines de España: I. En el Generalife",
+      "artist": "Kazuki Yamada, Orchestre de la Suisse Romande & Mari Kodama",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "6omipzj8114",
+      "alternatives": []
+    },
     "89a05b893b32d6a6c08b": {
       "song_id": "89a05b893b32d6a6c08b",
       "title": "Messenger",
@@ -2450,6 +2596,30 @@
           "album": "ANTONIN DVORAK: SLAVONIC DANCES"
         }
       ]
+    },
+    "8eba85672d2b5295d949": {
+      "song_id": "8eba85672d2b5295d949",
+      "title": "Starlight Protocol",
+      "artist": "PulseForm",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
+    "8ec0333eedc723596d5f": {
+      "song_id": "8ec0333eedc723596d5f",
+      "title": "Vuelve (MTV Unplugged Version)",
+      "artist": "Ricky Martin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "mrOJIM6nWGY",
+      "alternatives": []
     },
     "8ecfe5bc7934c4743b8e": {
       "song_id": "8ecfe5bc7934c4743b8e",
@@ -2693,6 +2863,18 @@
       "youtube_video_id": "",
       "alternatives": []
     },
+    "a0729699ff021f4399ad": {
+      "song_id": "a0729699ff021f4399ad",
+      "title": "Piano Quartet in G Minor, K. 478, Version for Two Pianos - I. Allegro (Arranged by Claudio Colombo)",
+      "artist": "Claudio Colombo",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "zAKcpiPveNI",
+      "alternatives": []
+    },
     "a27a9ed22eaf17572c62": {
       "song_id": "a27a9ed22eaf17572c62",
       "title": "Fanfare and March",
@@ -2741,6 +2923,42 @@
       "youtube_video_id": "bFurkDf6WXg",
       "alternatives": []
     },
+    "a5fda607314a0a47b13e": {
+      "song_id": "a5fda607314a0a47b13e",
+      "title": "W.A.Mozart: Piano Quartet No. 1 in G Minor. KV.478: 3. Rondeau",
+      "artist": "Charmillion Piano Quartet, Eva-Maria Zimmermann, Etienne Abelin, Michael Schwendimann & Matthias Kuhn",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "-p6WEAxBmLo",
+      "alternatives": []
+    },
+    "a753b9ca5e61a59a8da0": {
+      "song_id": "a753b9ca5e61a59a8da0",
+      "title": "The Best Is Yet to Come (Unplugged Live)",
+      "artist": "Scorpions",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "va_jHCyaOMU",
+      "alternatives": []
+    },
+    "a78929bcfe4f5a4a1177": {
+      "song_id": "a78929bcfe4f5a4a1177",
+      "title": "Paradise (Live)",
+      "artist": "Tesla",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "7m7FpzOxbkQ",
+      "alternatives": []
+    },
     "a7a01095ff325f949dfc": {
       "song_id": "a7a01095ff325f949dfc",
       "title": "Satara (Juanito Remix)",
@@ -2763,6 +2981,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "0zGcUoRlhmw",
+      "alternatives": []
+    },
+    "a86bca2079f2ab76387b": {
+      "song_id": "a86bca2079f2ab76387b",
+      "title": "Alive (Live MTV Unplugged)",
+      "artist": "Pearl Jam",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "nL3RLO1-oQI",
       "alternatives": []
     },
     "a8831cf130641c253d06": {
@@ -2891,6 +3121,25 @@
       "genre": "",
       "youtube_video_id": "YlTIoI5kCCo",
       "alternatives": []
+    },
+    "b1f6d8e62b5ff196cdca": {
+      "song_id": "b1f6d8e62b5ff196cdca",
+      "title": "Piano Quartet in G Minor, K. 478: II. Andante",
+      "artist": "Eric Jacobsen, Simone Porter, Kyle Armbrust & Benjamin Hochman",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "tPjNB8ZQ6mU",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Piano Quartet No. 1 in G Minor, K. 478: II. Andante",
+          "artist": "Yo-Yo Ma, Emanuel Ax, Isaac Stern & Jaime Laredo",
+          "confidence": 0.55
+        }
+      ]
     },
     "b29a302b98c6865dbee0": {
       "song_id": "b29a302b98c6865dbee0",
@@ -3211,6 +3460,37 @@
       "youtube_video_id": "G1vBHnXLzIA",
       "alternatives": []
     },
+    "c0462d09aab5c90b0bd7": {
+      "song_id": "c0462d09aab5c90b0bd7",
+      "title": "4 Impromptus, Op. 90, D. 899: No. 3 in G-Flat: Andante",
+      "artist": "Wilhelm Kempff",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "-TyDBFDarD8",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "4 Impromptus, Op. 90, D. 899: No. 3 in G-Flat Major. Andante",
+          "artist": "Daniel Barenboim",
+          "confidence": 0.55
+        }
+      ]
+    },
+    "c066e193e645162ddae0": {
+      "song_id": "c066e193e645162ddae0",
+      "title": "Cut Across Shorty (Live)",
+      "artist": "Rod Stewart",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "PnQxbfmNSPg",
+      "alternatives": []
+    },
     "c2d50080463f0da90e43": {
       "song_id": "c2d50080463f0da90e43",
       "title": "Radiant Skies",
@@ -3520,6 +3800,18 @@
       "youtube_video_id": "-ifCBNL_clc",
       "alternatives": []
     },
+    "d72f86f21304f7338f52": {
+      "song_id": "d72f86f21304f7338f52",
+      "title": "A Sort of Homecoming (Michael Cassette Remix)",
+      "artist": "Paul Keeley",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "FQjIjStanI0",
+      "alternatives": []
+    },
     "d76b654988024ff8dc13": {
       "song_id": "d76b654988024ff8dc13",
       "title": "Tanzen die Sonne mitten in der Nacht",
@@ -3578,6 +3870,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "Lutfo9R7LO8",
+      "alternatives": []
+    },
+    "db7000be91b28f793c30": {
+      "song_id": "db7000be91b28f793c30",
+      "title": "Country Feedback (with Neil Young) [Live Acoustic Version]",
+      "artist": "R.E.M.",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "H47es-RsJKw",
       "alternatives": []
     },
     "dbfe46b594f7606d8bb2": {
@@ -3652,6 +3956,18 @@
       "youtube_video_id": "ZgfGw8iqnjo",
       "alternatives": []
     },
+    "de4d1777dde6e6100b84": {
+      "song_id": "de4d1777dde6e6100b84",
+      "title": "Nothing Else Matters (Live at the Masonic, San Francisco, CA - November 3rd, 2018)",
+      "artist": "Metallica",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "43cHykB2Uyc",
+      "alternatives": []
+    },
     "e1dc38067825ac819bc1": {
       "song_id": "e1dc38067825ac819bc1",
       "title": "Emotional cool worship beat",
@@ -3674,6 +3990,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "",
+      "alternatives": []
+    },
+    "e34a022fd30677ae5d53": {
+      "song_id": "e34a022fd30677ae5d53",
+      "title": "Vier Impromptus, Op. 90, D. 899: No. 3 in G-Flat Major, Andante mosso",
+      "artist": "Paul Lewis",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "YSPwOav3qzU",
       "alternatives": []
     },
     "e5102d760bf9d1c538d0": {
@@ -3844,6 +4172,18 @@
       "youtube_video_id": "CdqoNKCCt7A",
       "alternatives": []
     },
+    "ebe11c2142b9503ad1d1": {
+      "song_id": "ebe11c2142b9503ad1d1",
+      "title": "Heartbreak Hotel",
+      "artist": "Lynyrd Skynyrd",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "U2VXNGoXuAA",
+      "alternatives": []
+    },
     "ed635724cb2b9367a3b5": {
       "song_id": "ed635724cb2b9367a3b5",
       "title": "Have a Cigar",
@@ -3952,6 +4292,18 @@
       "youtube_video_id": "LegQR51RP7w",
       "alternatives": []
     },
+    "f5f827861d90fbfba02e": {
+      "song_id": "f5f827861d90fbfba02e",
+      "title": "One for All III",
+      "artist": "Ox",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ip975ZG_wsQ",
+      "alternatives": []
+    },
     "f6625f0c644180b46143": {
       "song_id": "f6625f0c644180b46143",
       "title": "I Don't Want to Know",
@@ -4006,6 +4358,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "-cLjdYbKkI8",
+      "alternatives": []
+    },
+    "f7988fcdb7eb1a356607": {
+      "song_id": "f7988fcdb7eb1a356607",
+      "title": "L'italiana in Algeri: Overture",
+      "artist": "Orchestre Symphonique de Montréal & Charles Dutoit",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "AXRibrItkb8",
       "alternatives": []
     },
     "f7b3a6ed06bffcb71f36": {
