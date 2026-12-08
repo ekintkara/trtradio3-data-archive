@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T17:57:33.355006+00:00",
+  "generated_at": "2026-12-08T17:29:40.108127+00:00",
   "radio_id": "trt",
   "month": "2026-12",
   "songs": {
@@ -38,6 +38,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "-EwDB5_EVSI",
+      "alternatives": []
+    },
+    "0209aa369075c6c391a7": {
+      "song_id": "0209aa369075c6c391a7",
+      "title": "Queen In Puerto Rico",
+      "artist": "Raluka",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "fEr_DpTJw8Y",
       "alternatives": []
     },
     "02ad76bd3a107d9e3bd6": {
@@ -169,6 +181,18 @@
         }
       ]
     },
+    "0a321af60a0b72ed2350": {
+      "song_id": "0a321af60a0b72ed2350",
+      "title": "Keyboard Suite in F Major, HWV 427: II. Allegro",
+      "artist": "Daria van den Bercken",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "qe6RkPelBJ4",
+      "alternatives": []
+    },
     "0ab1de4e96e31e835630": {
       "song_id": "0ab1de4e96e31e835630",
       "title": "Small Talk",
@@ -227,6 +251,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "y4zdDXPYo0I",
+      "alternatives": []
+    },
+    "0c863f97b2c766db40b8": {
+      "song_id": "0c863f97b2c766db40b8",
+      "title": "Only Wanna Be With You (Pokémon 25 Version)",
+      "artist": "Post Malone",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "gBGoDmLMe3U",
       "alternatives": []
     },
     "0ca67642b42eba1af158": {
@@ -347,6 +383,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "GqC8jcswnyc",
+      "alternatives": []
+    },
+    "11c783064f7c7b766753": {
+      "song_id": "11c783064f7c7b766753",
+      "title": "Goldberg Variations, BWV 988: Aria; Variations 1-13",
+      "artist": "Ming Aldrich-Gan",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "bI4pFyEx3xc",
       "alternatives": []
     },
     "124358b8913d144619da": {
@@ -493,6 +541,18 @@
       "youtube_video_id": "PFb3xzdCYmA",
       "alternatives": []
     },
+    "17654c4856ef4f2124b8": {
+      "song_id": "17654c4856ef4f2124b8",
+      "title": "Di Blessing",
+      "artist": "KayCherlow NLL & Cliff Kayden",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "5yXzZsfmPrE",
+      "alternatives": []
+    },
     "17922be80470061d1ec5": {
       "song_id": "17922be80470061d1ec5",
       "title": "California (There Is No End to Love)",
@@ -541,6 +601,25 @@
       "youtube_video_id": "1OeVZ6tZYt0",
       "alternatives": []
     },
+    "1bcc372c3286d670a082": {
+      "song_id": "1bcc372c3286d670a082",
+      "title": "Piano Concerto No. 2 in B-Flat Major, Op. 83: II. Allegro appassionato (Remastered)",
+      "artist": "Sviatoslav Richter, Chicago Symphony Orchestra & Erich Leinsdorf",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "LdRy6IRZxgA",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Piano Concerto No. 2 in B-Flat Major, Op. 83: II. Allegro appassionato",
+          "artist": "Vladimir Ashkenazy, Bernard Haitink & Vienna Philharmonic",
+          "confidence": 0.55
+        }
+      ]
+    },
     "1bfd4315d06a4d7633ac": {
       "song_id": "1bfd4315d06a4d7633ac",
       "title": "Amor Amor",
@@ -575,6 +654,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "Z9IZ9wvnjoM",
+      "alternatives": []
+    },
+    "1ceee6f44b12afad43c7": {
+      "song_id": "1ceee6f44b12afad43c7",
+      "title": "Ask the Lonely (2024 Remaster)",
+      "artist": "Journey",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
       "alternatives": []
     },
     "1d318b11d3b4af8fc57d": {
@@ -803,6 +894,30 @@
       "youtube_video_id": "",
       "alternatives": []
     },
+    "29678c553b8dfc3138c8": {
+      "song_id": "29678c553b8dfc3138c8",
+      "title": "Stone In Love (2022 Remaster)",
+      "artist": "Journey",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "4fKOzeUBIMI",
+      "alternatives": []
+    },
+    "2976132a7bab003c5090": {
+      "song_id": "2976132a7bab003c5090",
+      "title": "Opening",
+      "artist": "Philip Glass, The Philip Glass Ensemble & Michael Riesman",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "-nBE9U7q1Uc",
+      "alternatives": []
+    },
     "29b90c45f97732f8e431": {
       "song_id": "29b90c45f97732f8e431",
       "title": "Piano Concerto No. 2 in B-Flat, Op. 83: I. Allegro non troppo",
@@ -863,6 +978,18 @@
       "youtube_video_id": "SebIUdRJ_Zg",
       "alternatives": []
     },
+    "2b69ccb89b323fe99bb7": {
+      "song_id": "2b69ccb89b323fe99bb7",
+      "title": "Where Did You Sleep Last Night (Live Acoustic)",
+      "artist": "Nirvana",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "hEMm7gxBYSc",
+      "alternatives": []
+    },
     "2c4b255d681bcf0bc4c6": {
       "song_id": "2c4b255d681bcf0bc4c6",
       "title": "Exode",
@@ -885,6 +1012,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "gCRNnOinpLs",
+      "alternatives": []
+    },
+    "2d47b1f7c7edad29fdbb": {
+      "song_id": "2d47b1f7c7edad29fdbb",
+      "title": "Zivot Je Nekad Siv Nekad Zut",
+      "artist": "Bajaga & Instruktori",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
       "alternatives": []
     },
     "2d88a85ebb6a6a4b1496": {
@@ -924,6 +1063,18 @@
       "youtube_video_id": "YnUi6WyRtcM",
       "alternatives": []
     },
+    "2df38b2068122787070f": {
+      "song_id": "2df38b2068122787070f",
+      "title": "Cabana House Music",
+      "artist": "Sylvia Verhoeven",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "mmM_W470WK4",
+      "alternatives": []
+    },
     "2f14a7e34bab41d939cd": {
       "song_id": "2f14a7e34bab41d939cd",
       "title": "El Pescador",
@@ -934,6 +1085,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "3wN5YcDTx0Y",
+      "alternatives": []
+    },
+    "2f6170012848e6eaacd8": {
+      "song_id": "2f6170012848e6eaacd8",
+      "title": "Every Time I Look At You (Live)",
+      "artist": "Kiss",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
       "alternatives": []
     },
     "30feb9e8fb0d884d20ee": {
@@ -966,6 +1129,18 @@
           "confidence": 0.55
         }
       ]
+    },
+    "3239e6f28617d9dd71bd": {
+      "song_id": "3239e6f28617d9dd71bd",
+      "title": "Reload (Vocal Version Extended Mix)",
+      "artist": "Sebastian Ingrosso, Tommy Trash & John Martin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_tkf5SeDWvA",
+      "alternatives": []
     },
     "32cb5b537e62e401aa2c": {
       "song_id": "32cb5b537e62e401aa2c",
@@ -1013,6 +1188,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "eYhtuQxqMqM",
+      "alternatives": []
+    },
+    "3765f829a69e4f7e08e1": {
+      "song_id": "3765f829a69e4f7e08e1",
+      "title": "Voyage Voyage",
+      "artist": "Tallisker & Jack Sani",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "kn9kiW233E4",
+      "alternatives": []
+    },
+    "38ce9db6f19f6eba137c": {
+      "song_id": "38ce9db6f19f6eba137c",
+      "title": "Na tvojoj strani",
+      "artist": "Amorose",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "w2nActAEysM",
       "alternatives": []
     },
     "3975fe49dfb0455de663": {
@@ -1145,6 +1344,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "",
+      "alternatives": []
+    },
+    "41efd15b3d3c0c13bba1": {
+      "song_id": "41efd15b3d3c0c13bba1",
+      "title": "The Drugs Don't Work",
+      "artist": "Richard Ashcroft",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ToQ0n3itoII",
       "alternatives": []
     },
     "4205899c140239a1a821": {
@@ -1330,6 +1541,18 @@
         }
       ]
     },
+    "4a260e44acccbb02355c": {
+      "song_id": "4a260e44acccbb02355c",
+      "title": "Piano Concerto No. 2, Op. 83: I. Allegro non troppo (Live)",
+      "artist": "Francesco Piemontesi, Gewandhausorchester Leipzig & Manfred Honeck",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "FlzDESt2UiA",
+      "alternatives": []
+    },
     "4a28cb9dcc98934a9d97": {
       "song_id": "4a28cb9dcc98934a9d97",
       "title": "Maravillosa Musica Para Dormir Dos",
@@ -1421,6 +1644,18 @@
         }
       ]
     },
+    "4e7ef7477190eea6b893": {
+      "song_id": "4e7ef7477190eea6b893",
+      "title": "Harvest Moon",
+      "artist": "Neil Young",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "rock; folk rock; folk",
+      "youtube_video_id": "n2MtEsrcTTs",
+      "alternatives": []
+    },
     "4f3ef8ca72d15b8fcb04": {
       "song_id": "4f3ef8ca72d15b8fcb04",
       "title": "Echoes Through the Mist",
@@ -1433,6 +1668,18 @@
       "youtube_video_id": "Vq3CRq_fReI",
       "alternatives": []
     },
+    "509df6949ba8fd325a08": {
+      "song_id": "509df6949ba8fd325a08",
+      "title": "Nutcracker Suite (Waltz of the Flowers)",
+      "artist": "Anton Nanut & The Ljubljana Symphony Orchestra",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "qR5R0QaEU6o",
+      "alternatives": []
+    },
     "50b00f06f88b51b9c622": {
       "song_id": "50b00f06f88b51b9c622",
       "title": "Moment Scale (Remix)",
@@ -1443,6 +1690,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "K15e6hfxFdQ",
+      "alternatives": []
+    },
+    "5195bc1881b4f02f290f": {
+      "song_id": "5195bc1881b4f02f290f",
+      "title": "Storm",
+      "artist": "Dani Gonzalez",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "fc3kKh3gbDA",
       "alternatives": []
     },
     "5235bd0182f64e7f8522": {
@@ -1493,6 +1752,18 @@
       "youtube_video_id": "7B96h9Dxr3I",
       "alternatives": []
     },
+    "53c7a5fe0d8d68e62ced": {
+      "song_id": "53c7a5fe0d8d68e62ced",
+      "title": "Classic Mode",
+      "artist": "Synth.J",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "r2lihCWGQlE",
+      "alternatives": []
+    },
     "54d6dd1293cb70736459": {
       "song_id": "54d6dd1293cb70736459",
       "title": "What About Tomorrows Children (Remastered)",
@@ -1503,6 +1774,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "RPF3oUsv48U",
+      "alternatives": []
+    },
+    "556a98aea2358680ef3e": {
+      "song_id": "556a98aea2358680ef3e",
+      "title": "somebody-gotye (Extended Version)",
+      "artist": "WARD3N",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Jjn_VD3RCmA",
       "alternatives": []
     },
     "559a193104a372b9457f": {
@@ -1536,6 +1819,18 @@
         }
       ]
     },
+    "55cfdbda5937b17c6bbb": {
+      "song_id": "55cfdbda5937b17c6bbb",
+      "title": "Love, Light and Peace",
+      "artist": "Bonnie Tyler",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "YeDHosQ8bgI",
+      "alternatives": []
+    },
     "58713a8e9ef69e3799b2": {
       "song_id": "58713a8e9ef69e3799b2",
       "title": "Lost in the Echo",
@@ -1546,6 +1841,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "HOjCCawZPR0",
+      "alternatives": []
+    },
+    "59528c532cf7bffaa507": {
+      "song_id": "59528c532cf7bffaa507",
+      "title": "La Gioconda: Dance of the Hours",
+      "artist": "Ondrej Lenárd & Slovak Radio Symphony Orchestra",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "0GlEfM-SLWk",
       "alternatives": []
     },
     "596935767b3baed4c236": {
@@ -1651,6 +1958,18 @@
       "youtube_video_id": "XI0_13JTXcE",
       "alternatives": []
     },
+    "5f36ef3a42fdc84ad371": {
+      "song_id": "5f36ef3a42fdc84ad371",
+      "title": "Rock 'N' Roll All Nite (Live)",
+      "artist": "Kiss",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "DkRjgtNsJhE",
+      "alternatives": []
+    },
     "5fbf0a0928aad9a94c12": {
       "song_id": "5fbf0a0928aad9a94c12",
       "title": "Orchestral Suite No. 3 in D Major, BWV 1068: II. Air",
@@ -1747,6 +2066,18 @@
       "youtube_video_id": "1pkbD33CnsE",
       "alternatives": []
     },
+    "62f4f154a8648c36f49f": {
+      "song_id": "62f4f154a8648c36f49f",
+      "title": "I Can Wait Forever (Digitally Remastered 1999)",
+      "artist": "Air Supply",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "PQO3xCGJghg",
+      "alternatives": []
+    },
     "632bb71a291cd812ea69": {
       "song_id": "632bb71a291cd812ea69",
       "title": "Overture from \"L'Italiana in Algeri\"",
@@ -1757,6 +2088,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "LCtYnonBd6M",
+      "alternatives": []
+    },
+    "649fa7a75ddeeff60da0": {
+      "song_id": "649fa7a75ddeeff60da0",
+      "title": "Because the Night (Live)",
+      "artist": "10,000 Maniacs",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_AQByCFr0gs",
+      "alternatives": []
+    },
+    "650db178fc10e2644814": {
+      "song_id": "650db178fc10e2644814",
+      "title": "Criminal",
+      "artist": "Taylor Hanson",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "6MLrLTz-3tY",
       "alternatives": []
     },
     "652033ce8d0906d416fc": {
@@ -1817,6 +2172,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "HqoO8q13ddM",
+      "alternatives": []
+    },
+    "6818c3a1534b6c4b9417": {
+      "song_id": "6818c3a1534b6c4b9417",
+      "title": "Of a Lifetime",
+      "artist": "Journey",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
       "alternatives": []
     },
     "6824c8659d3dfdbeeed4": {
@@ -1970,6 +2337,18 @@
       "youtube_video_id": "OrmeHjUG-0k",
       "alternatives": []
     },
+    "6e9e1317d7f55cd4adb5": {
+      "song_id": "6e9e1317d7f55cd4adb5",
+      "title": "(Mucho Mambo) Sway (Radio Edit)",
+      "artist": "Shaft",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1rkZhK4FV4k",
+      "alternatives": []
+    },
     "6f6b1b68b2b3be62cb5b": {
       "song_id": "6f6b1b68b2b3be62cb5b",
       "title": "Hang on Little Tomato",
@@ -2018,6 +2397,37 @@
       "youtube_video_id": "wpLrsedP9Kk",
       "alternatives": []
     },
+    "72b4b074db032ec22bc7": {
+      "song_id": "72b4b074db032ec22bc7",
+      "title": "12 Variations On Ah, Vous Dirai-je, Maman, K. 265",
+      "artist": "Francesco Nicolosi",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "orweNLvZIRY",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Variations sur « Ah, vous dirai-je, Maman », K. 265",
+          "artist": "Janina Fialkowska",
+          "confidence": 0.55
+        },
+        {
+          "source": "shazamio",
+          "title": "12 Variations on \"Ah, vous dirai-je maman\", K.265/300e",
+          "artist": "Magdalena Baczewska",
+          "confidence": 0.55
+        },
+        {
+          "source": "shazamio",
+          "title": "12 Variations on \"Ah, vous dirai-je maman\", K.265/300e",
+          "artist": "Magdalena Baczewska",
+          "confidence": 0.55
+        }
+      ]
+    },
     "72da84513996a98247e9": {
       "song_id": "72da84513996a98247e9",
       "title": "La Festa De Comiat-Capítol Xxxii",
@@ -2040,6 +2450,18 @@
       "mbid": "",
       "genre": "funk; soul; r&b",
       "youtube_video_id": "L2dmZSHkFPs",
+      "alternatives": []
+    },
+    "7585f77f2f3ed4728a4f": {
+      "song_id": "7585f77f2f3ed4728a4f",
+      "title": "Gracefulness",
+      "artist": "François Rousselot",
+      "album": "ORCHESTRAL OSTINATI & ARPEGGIOS 2",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "LG5QPdGmucc",
       "alternatives": []
     },
     "75fa8dcdd4f1cd10efff": {
@@ -2112,6 +2534,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "",
+      "alternatives": []
+    },
+    "793e3c585938ab8053d2": {
+      "song_id": "793e3c585938ab8053d2",
+      "title": "I Would Find You",
+      "artist": "Journey",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_obHn3TMz-8",
       "alternatives": []
     },
     "79940244d7d1a8b95bcc": {
@@ -2280,6 +2714,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "DChHEf0lpEE",
+      "alternatives": []
+    },
+    "8093b6829eacc85dfed1": {
+      "song_id": "8093b6829eacc85dfed1",
+      "title": "Singularity",
+      "artist": "Kevin Holdeen",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "kQszruXQhck",
       "alternatives": []
     },
     "8238bf607e1f16f68223": {
@@ -2457,6 +2903,18 @@
       "youtube_video_id": "xgSEJB_OudY",
       "alternatives": []
     },
+    "8817f602e9c7fc13e01e": {
+      "song_id": "8817f602e9c7fc13e01e",
+      "title": "Forever Young (Live)",
+      "artist": "Rod Stewart",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "PGznEXXWdoo",
+      "alternatives": []
+    },
     "8895489fd29e4aacd0db": {
       "song_id": "8895489fd29e4aacd0db",
       "title": "The Rinsk",
@@ -2467,6 +2925,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "0LP2aqHWzA0",
+      "alternatives": []
+    },
+    "88d3543f10d0b40608ac": {
+      "song_id": "88d3543f10d0b40608ac",
+      "title": "Wind of Change (with Morten Harket) [Unplugged Live]",
+      "artist": "Scorpions",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ybikwYRVZbc",
       "alternatives": []
     },
     "88ddefd7f809e0a7fc61": {
@@ -2553,6 +3023,30 @@
       "youtube_video_id": "xyHoohNyYkw",
       "alternatives": []
     },
+    "8d6b4b23cec03fdb8893": {
+      "song_id": "8d6b4b23cec03fdb8893",
+      "title": "Bailamos",
+      "artist": "Enrique Iglesias",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "5sye_VxmNZA",
+      "alternatives": []
+    },
+    "8df6fe07804b952d0184": {
+      "song_id": "8df6fe07804b952d0184",
+      "title": "Louange à l'Éternité de Jésus (From \"Quartet for the End of Time\")",
+      "artist": "Yo-Yo Ma & Kathryn Stott",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Od5cGDOKXFk",
+      "alternatives": []
+    },
     "8e48893670943f15dff9": {
       "song_id": "8e48893670943f15dff9",
       "title": "CLANDESTINO",
@@ -2596,6 +3090,18 @@
           "album": "ANTONIN DVORAK: SLAVONIC DANCES"
         }
       ]
+    },
+    "8e91740ca71460c897bb": {
+      "song_id": "8e91740ca71460c897bb",
+      "title": "On My Own",
+      "artist": "Mara Mandeau",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "dOyEXYACMEw",
+      "alternatives": []
     },
     "8eba85672d2b5295d949": {
       "song_id": "8eba85672d2b5295d949",
@@ -2652,6 +3158,18 @@
         }
       ]
     },
+    "90bed4f107bc044aa328": {
+      "song_id": "90bed4f107bc044aa328",
+      "title": "Go Easy (from GTAVI: The Album)",
+      "artist": "Dua Lipa",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "soundtrack; synth-pop; video game music",
+      "youtube_video_id": "jiC-FwD3KwY",
+      "alternatives": []
+    },
     "910610f781b63a8737fd": {
       "song_id": "910610f781b63a8737fd",
       "title": "Senbonzakura",
@@ -2674,6 +3192,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "SyMJ4OZYgh4",
+      "alternatives": []
+    },
+    "91f2806c4b822ebc39e6": {
+      "song_id": "91f2806c4b822ebc39e6",
+      "title": "En La Mar",
+      "artist": "SOLTO (FR)",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "rnglriOLkkk",
       "alternatives": []
     },
     "9200d01972791fad5b8b": {
@@ -2719,6 +3249,30 @@
         }
       ]
     },
+    "92e6705d2d4a3d6dac58": {
+      "song_id": "92e6705d2d4a3d6dac58",
+      "title": "On The Nature Of Daylight",
+      "artist": "Max Richter, Louisa Fuller, Natalia Bonner, John Metcalfe, Philip Sheppard & Chris Worsey",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "rVN1B-tUpgs",
+      "alternatives": []
+    },
+    "94dfa125560b477601a7": {
+      "song_id": "94dfa125560b477601a7",
+      "title": "On The Nature Of Daylight",
+      "artist": "Max Richter",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "InyT9Gyoz_o",
+      "alternatives": []
+    },
     "969cc04d9bb660d036d7": {
       "song_id": "969cc04d9bb660d036d7",
       "title": "River Man",
@@ -2741,6 +3295,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "xQJJaOhM2WU",
+      "alternatives": []
+    },
+    "9848aaa707bdcb6aab77": {
+      "song_id": "9848aaa707bdcb6aab77",
+      "title": "Oro Ife",
+      "artist": "Hajjbewaji",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "5qpiJfvtyJ4",
       "alternatives": []
     },
     "9935f948ee2b9ec3e829": {
@@ -2863,6 +3429,18 @@
       "youtube_video_id": "",
       "alternatives": []
     },
+    "a0658822afa7b55620ea": {
+      "song_id": "a0658822afa7b55620ea",
+      "title": "Colette",
+      "artist": "Thomas Adès",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "BWgFMhsztMQ",
+      "alternatives": []
+    },
     "a0729699ff021f4399ad": {
       "song_id": "a0729699ff021f4399ad",
       "title": "Piano Quartet in G Minor, K. 478, Version for Two Pianos - I. Allegro (Arranged by Claudio Colombo)",
@@ -2885,6 +3463,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "KeLG3AiYhxI",
+      "alternatives": []
+    },
+    "a3b7a3205affb1133c82": {
+      "song_id": "a3b7a3205affb1133c82",
+      "title": "Alicia",
+      "artist": "Norhye",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "OryVMS_OwCw",
       "alternatives": []
     },
     "a53d779f1c0634f97de5": {
@@ -3074,6 +3664,18 @@
       "youtube_video_id": "NzbcO55Huvc",
       "alternatives": []
     },
+    "adffd314b0acd904e562": {
+      "song_id": "adffd314b0acd904e562",
+      "title": "Trust",
+      "artist": "Clementine Douglas",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ofnDWOWqt-8",
+      "alternatives": []
+    },
     "ae9fa70fa280fddcaaf2": {
       "song_id": "ae9fa70fa280fddcaaf2",
       "title": "Mr Right",
@@ -3096,6 +3698,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "f92vtpQ1i3M",
+      "alternatives": []
+    },
+    "af421a1b20a8dd9bbcdb": {
+      "song_id": "af421a1b20a8dd9bbcdb",
+      "title": "Easy (feat. Gabriella)",
+      "artist": "Kadebostany",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "8L67ojfBCuo",
       "alternatives": []
     },
     "b10121f3a7abfc656a87": {
@@ -3388,6 +4002,18 @@
       "youtube_video_id": "9uU3sjwOMc8",
       "alternatives": []
     },
+    "bcc2f97c88f34bc6f42c": {
+      "song_id": "bcc2f97c88f34bc6f42c",
+      "title": "I Want to Know What Love Is (Live at Swr1)",
+      "artist": "Foreigner",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "G5aBdJ1De5Y",
+      "alternatives": []
+    },
     "bd89209ef447e622e257": {
       "song_id": "bd89209ef447e622e257",
       "title": "Sapna Adhura Bewafa",
@@ -3491,6 +4117,30 @@
       "youtube_video_id": "PnQxbfmNSPg",
       "alternatives": []
     },
+    "c0e73902a12bcc2dd379": {
+      "song_id": "c0e73902a12bcc2dd379",
+      "title": "Variations and Fugue on a Theme by Handel, Op. 24",
+      "artist": "Claudio Arrau",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "MAln8yjQSoU",
+      "alternatives": []
+    },
+    "c231bb09c7fe8d27357d": {
+      "song_id": "c231bb09c7fe8d27357d",
+      "title": "Variations and Fugue On a Theme By George Frideric Handel in B-Flat Major, Op. 24",
+      "artist": "Ian Hobson",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "BgUgwDw_FhE",
+      "alternatives": []
+    },
     "c2d50080463f0da90e43": {
       "song_id": "c2d50080463f0da90e43",
       "title": "Radiant Skies",
@@ -3545,6 +4195,30 @@
           "confidence": 0.55
         }
       ]
+    },
+    "c54a79156c3a4e719f05": {
+      "song_id": "c54a79156c3a4e719f05",
+      "title": "Serenade pour cordes in E Major, Op. 22: II. Tempo di valse",
+      "artist": "Orchestre national Auvergne-Rhône-Alpes & Roberto Forés Veses",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "y37OXAQzMck",
+      "alternatives": []
+    },
+    "c5e5e06001b1eb3854c3": {
+      "song_id": "c5e5e06001b1eb3854c3",
+      "title": "Burning Bridges",
+      "artist": "Alivo",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "0p7thGZRzK4",
+      "alternatives": []
     },
     "c5f4ad2fcd1f6add3ee7": {
       "song_id": "c5f4ad2fcd1f6add3ee7",
@@ -3647,6 +4321,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "8CpmSSBq12s",
+      "alternatives": []
+    },
+    "c92c42125a376d29c3ce": {
+      "song_id": "c92c42125a376d29c3ce",
+      "title": "Cabana",
+      "artist": "Irama",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "BXpM2nzD7es",
+      "alternatives": []
+    },
+    "c9423da264dfdef9e405": {
+      "song_id": "c9423da264dfdef9e405",
+      "title": "Burn the Silence",
+      "artist": "DJ ELVØR",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "BXlytq9keTw",
       "alternatives": []
     },
     "cacf8c37a93c0383df91": {
@@ -3787,6 +4485,25 @@
       "genre": "",
       "youtube_video_id": "-l7xcjVRsJI",
       "alternatives": []
+    },
+    "d6c488ec82f39b534ec6": {
+      "song_id": "d6c488ec82f39b534ec6",
+      "title": "Piano Concerto No. 2 in B-Flat, Op. 83: I. Allegro non troppo",
+      "artist": "Stephen Kovacevich, London Symphony Orchestra & Sir Colin Davis",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "pnt0efUv5zU",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Piano Concerto No. 2 in B-Flat, Op. 83: I. Allegro non troppo",
+          "artist": "Berlin Philharmonic Orchestra, Claudio Abbado & Maurizio Pollini",
+          "confidence": 0.55
+        }
+      ]
     },
     "d6ec42ff938a1c4a92d2": {
       "song_id": "d6ec42ff938a1c4a92d2",
@@ -3956,6 +4673,18 @@
       "youtube_video_id": "ZgfGw8iqnjo",
       "alternatives": []
     },
+    "de4bae6ef1a9c85d8fde": {
+      "song_id": "de4bae6ef1a9c85d8fde",
+      "title": "If I Ever See Your Face Again",
+      "artist": "Morten Harket",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "EDpg34sGHPc",
+      "alternatives": []
+    },
     "de4d1777dde6e6100b84": {
       "song_id": "de4d1777dde6e6100b84",
       "title": "Nothing Else Matters (Live at the Masonic, San Francisco, CA - November 3rd, 2018)",
@@ -3966,6 +4695,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "43cHykB2Uyc",
+      "alternatives": []
+    },
+    "e0c38748c3afdc1d0ca6": {
+      "song_id": "e0c38748c3afdc1d0ca6",
+      "title": "Piano Concerto No. 2 in B-Flat Major, Op. 83: I. Allegro non troppo",
+      "artist": "Nelson Freire, Frankfurt Radio Symphony & Horst Stein",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "0CbnXQETADc",
       "alternatives": []
     },
     "e1dc38067825ac819bc1": {
@@ -4098,6 +4839,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "r6HSioHYIk8",
+      "alternatives": []
+    },
+    "e828da906b8bad1a7516": {
+      "song_id": "e828da906b8bad1a7516",
+      "title": "Liebestraume: 3 Notturnos, S541/R211, No. 3 in A Flat Major: O lieb, so lang du lieben kannst! (Poco allegro, con affetto)",
+      "artist": "Jenő Jandó",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "8cXrfM9eywk",
+      "alternatives": []
+    },
+    "e8b3af975395c6dfa5b4": {
+      "song_id": "e8b3af975395c6dfa5b4",
+      "title": "Different Trains: I. America - Before the War",
+      "artist": "Kronos Quartet",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "D_2PwYmmbXI",
       "alternatives": []
     },
     "ea2a70d90b898eb8a498": {
@@ -4244,6 +5009,18 @@
       "youtube_video_id": "1iWOaW2I71E",
       "alternatives": []
     },
+    "f0dc0354cc42e14b283b": {
+      "song_id": "f0dc0354cc42e14b283b",
+      "title": "Piano Concerto No. 2 in B-Flat, Op. 83: IV. Allegretto grazioso",
+      "artist": "Hallé, James Loughran & John Lill",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "y4YqWXmF9Dg",
+      "alternatives": []
+    },
     "f249f2541206b266ac0a": {
       "song_id": "f249f2541206b266ac0a",
       "title": "Moonlight Sonata (1st Movement)",
@@ -4290,6 +5067,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "LegQR51RP7w",
+      "alternatives": []
+    },
+    "f5e29d13fd97163ad94e": {
+      "song_id": "f5e29d13fd97163ad94e",
+      "title": "Her Smell Theme",
+      "artist": "Vincent Gallo",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "rock; electronic; downtempo",
+      "youtube_video_id": "KaVShwMxKhE",
       "alternatives": []
     },
     "f5f827861d90fbfba02e": {
@@ -4432,6 +5221,18 @@
       "youtube_video_id": "q_qTPj-pDmQ",
       "alternatives": []
     },
+    "fa0bfee9c3f40dcc9092": {
+      "song_id": "fa0bfee9c3f40dcc9092",
+      "title": "Islands In the Stream",
+      "artist": "Guylaine Tanguay & Mario Pelchat",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ae8Bc_pvJmE",
+      "alternatives": []
+    },
     "fa4f3c0c440993cfc11d": {
       "song_id": "fa4f3c0c440993cfc11d",
       "title": "Piano Concerto in A Minor, Op. 54: I. Allegro affettuoso",
@@ -4442,6 +5243,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "DqZm2hG9964",
+      "alternatives": []
+    },
+    "fa5ce2c82de81845a508": {
+      "song_id": "fa5ce2c82de81845a508",
+      "title": "Why You Follow Me",
+      "artist": "Eric Benét",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "urban ac",
+      "youtube_video_id": "XOuf1vlRbNE",
       "alternatives": []
     },
     "faa4200601aae653fa92": {
@@ -4552,6 +5365,18 @@
       "youtube_video_id": "m4emBRBJdGg",
       "alternatives": []
     },
+    "feb60794fc4abe78deb6": {
+      "song_id": "feb60794fc4abe78deb6",
+      "title": "Come Back Home",
+      "artist": "Blondie",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "IGgywUcwMwM",
+      "alternatives": []
+    },
     "ff178cfbf79f91c84c3a": {
       "song_id": "ff178cfbf79f91c84c3a",
       "title": "Piano Quintet in E-Flat, Op. 44: III. Scherzo (Molto vivace)",
@@ -4562,6 +5387,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "HuuIQiiwLBU",
+      "alternatives": []
+    },
+    "ff7083a5d20a4ebea475": {
+      "song_id": "ff7083a5d20a4ebea475",
+      "title": "Serenade for Strings in E, Op. 22: II. Tempo Di Valse",
+      "artist": "Academy of St Martin in the Fields & Neville Marriner",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Rh918ccQ8pc",
       "alternatives": []
     },
     "fff01b4d1ee769990a9f": {

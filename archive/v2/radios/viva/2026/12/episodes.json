@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T17:57:33.355006+00:00",
+  "generated_at": "2026-12-08T17:29:40.108127+00:00",
   "radio_id": "viva",
   "month": "2026-12",
   "episodes": {
+    "viva/vural-ozkan-konusuyor/2026-12-08": {
+      "episode_id": "viva/vural-ozkan-konusuyor/2026-12-08",
+      "radio_id": "viva",
+      "program_id": 12394,
+      "program_slug": "vural-ozkan-konusuyor",
+      "program_name": "Vural Özkan Konuşuyor",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-08",
+      "aired_at": "2026-12-08",
+      "track_count": 38
+    },
     "viva/vural-ozkan-konusuyor/2026-12-04": {
       "episode_id": "viva/vural-ozkan-konusuyor/2026-12-04",
       "radio_id": "viva",
@@ -39,6 +51,18 @@
       "date": "2026-12-06",
       "aired_at": "2026-12-06",
       "track_count": 25
+    },
+    "viva/turkce-muzigin-keyfi/2026-12-08": {
+      "episode_id": "viva/turkce-muzigin-keyfi/2026-12-08",
+      "radio_id": "viva",
+      "program_id": 12399,
+      "program_slug": "turkce-muzigin-keyfi",
+      "program_name": "Türkçe Müziğin Keyfi",
+      "program_start_time": "20:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-08",
+      "aired_at": "2026-12-08",
+      "track_count": 9
     },
     "viva/turkce-muzigin-keyfi/2026-12-06": {
       "episode_id": "viva/turkce-muzigin-keyfi/2026-12-06",
@@ -76,6 +100,18 @@
       "aired_at": "2026-12-04",
       "track_count": 15
     },
+    "viva/sari-seker-sema-yayinda/2026-12-08": {
+      "episode_id": "viva/sari-seker-sema-yayinda/2026-12-08",
+      "radio_id": "viva",
+      "program_id": 12398,
+      "program_slug": "sari-seker-sema-yayinda",
+      "program_name": "Sarı Şeker Sema Yayında",
+      "program_start_time": "18:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-08",
+      "aired_at": "2026-12-08",
+      "track_count": 39
+    },
     "viva/radyo-viva-top-20/2026-12-05": {
       "episode_id": "viva/radyo-viva-top-20/2026-12-05",
       "radio_id": "viva",
@@ -87,6 +123,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 21
+    },
+    "viva/muzik-viva/2026-12-08": {
+      "episode_id": "viva/muzik-viva/2026-12-08",
+      "radio_id": "viva",
+      "program_id": 12393,
+      "program_slug": "muzik-viva",
+      "program_name": "Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-08",
+      "aired_at": "2026-12-08",
+      "track_count": 148
     },
     "viva/muzik-viva/2026-12-07": {
       "episode_id": "viva/muzik-viva/2026-12-07",
@@ -159,6 +207,18 @@
       "date": "2026-12-02",
       "aired_at": "2026-12-02",
       "track_count": 75
+    },
+    "viva/esen-kayar-ile-istek-hatti/2026-12-08": {
+      "episode_id": "viva/esen-kayar-ile-istek-hatti/2026-12-08",
+      "radio_id": "viva",
+      "program_id": 12396,
+      "program_slug": "esen-kayar-ile-istek-hatti",
+      "program_name": "Esen Kayar İle İstek Hattı",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-08",
+      "aired_at": "2026-12-08",
+      "track_count": 36
     }
   }
 }
