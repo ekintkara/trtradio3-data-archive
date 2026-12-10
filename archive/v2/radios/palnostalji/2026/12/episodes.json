@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T19:44:57.988236+00:00",
+  "generated_at": "2026-12-10T21:40:57.650965+00:00",
   "radio_id": "palnostalji",
   "month": "2026-12",
   "episodes": {
+    "palnostalji/canli-yayin-palnostalji/2026-12-10": {
+      "episode_id": "palnostalji/canli-yayin-palnostalji/2026-12-10",
+      "radio_id": "palnostalji",
+      "program_id": 12916,
+      "program_slug": "canli-yayin-palnostalji",
+      "program_name": "Canlı Yayın",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 449
+    },
     "palnostalji/canli-yayin-palnostalji/2026-12-09": {
       "episode_id": "palnostalji/canli-yayin-palnostalji/2026-12-09",
       "radio_id": "palnostalji",

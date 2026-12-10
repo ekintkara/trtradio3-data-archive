@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T19:44:57.988236+00:00",
+  "generated_at": "2026-12-10T21:40:57.650965+00:00",
   "radio_id": "standardfm",
   "month": "2026-12",
   "episodes": {
+    "standardfm/oglen-klasikleri---duzenleyen-malik-avunduk/2026-12-10": {
+      "episode_id": "standardfm/oglen-klasikleri---duzenleyen-malik-avunduk/2026-12-10",
+      "radio_id": "standardfm",
+      "program_id": 1610,
+      "program_slug": "oglen-klasikleri---duzenleyen-malik-avunduk",
+      "program_name": "Öğlen Klasikleri - Düzenleyen: Malik Avunduk",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 71
+    },
     "standardfm/oglen-klasikleri---duzenleyen-malik-avunduk/2026-12-09": {
       "episode_id": "standardfm/oglen-klasikleri---duzenleyen-malik-avunduk/2026-12-09",
       "radio_id": "standardfm",
@@ -39,6 +51,18 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 22
+    },
+    "standardfm/klasik-muzik/2026-12-10": {
+      "episode_id": "standardfm/klasik-muzik/2026-12-10",
+      "radio_id": "standardfm",
+      "program_id": 1609,
+      "program_slug": "klasik-muzik",
+      "program_name": "Klasik Müzik",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 55
     },
     "standardfm/klasik-muzik/2026-12-09": {
       "episode_id": "standardfm/klasik-muzik/2026-12-09",
@@ -111,6 +135,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 22
+    },
+    "standardfm/kaybedenler-kulubu/2026-12-10": {
+      "episode_id": "standardfm/kaybedenler-kulubu/2026-12-10",
+      "radio_id": "standardfm",
+      "program_id": -43518,
+      "program_slug": "kaybedenler-kulubu",
+      "program_name": "Kaybedenler Kulübü",
+      "program_start_time": "22:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 10
     },
     "standardfm/huseyin-karaca-mete-avunduk/2026-12-06": {
       "episode_id": "standardfm/huseyin-karaca-mete-avunduk/2026-12-06",
@@ -208,6 +244,18 @@
       "aired_at": "2026-12-02",
       "track_count": 41
     },
+    "standardfm/cavit-ergun-murat-gulenc---hissizlik-ani/2026-12-10": {
+      "episode_id": "standardfm/cavit-ergun-murat-gulenc---hissizlik-ani/2026-12-10",
+      "radio_id": "standardfm",
+      "program_id": -82685,
+      "program_slug": "cavit-ergun-murat-gulenc---hissizlik-ani",
+      "program_name": "Cavit Ergün & Murat Gülenç - Hissizlik Anı",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 78
+    },
     "standardfm/cavit-ergun-murat-gulenc---hissizlik-ani/2026-12-03": {
       "episode_id": "standardfm/cavit-ergun-murat-gulenc---hissizlik-ani/2026-12-03",
       "radio_id": "standardfm",
@@ -219,6 +267,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 82
+    },
+    "standardfm/aksam-nesriyati/2026-12-10": {
+      "episode_id": "standardfm/aksam-nesriyati/2026-12-10",
+      "radio_id": "standardfm",
+      "program_id": 1611,
+      "program_slug": "aksam-nesriyati",
+      "program_name": "Akşam Neşriyatı",
+      "program_start_time": "17:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 66
     },
     "standardfm/aksam-nesriyati/2026-12-09": {
       "episode_id": "standardfm/aksam-nesriyati/2026-12-09",

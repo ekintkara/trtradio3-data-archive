@@ -1,9 +1,33 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T19:44:57.988236+00:00",
+  "generated_at": "2026-12-10T21:40:57.650965+00:00",
   "radio_id": "radyoodtu",
   "month": "2026-12",
   "episodes": {
+    "radyoodtu/rock-devri-zeren-ildogan/2026-12-10": {
+      "episode_id": "radyoodtu/rock-devri-zeren-ildogan/2026-12-10",
+      "radio_id": "radyoodtu",
+      "program_id": 78,
+      "program_slug": "rock-devri-zeren-ildogan",
+      "program_name": "Rock Devri (Zeren İldoğan)",
+      "program_start_time": "19:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 20
+    },
+    "radyoodtu/ogle-tatili/2026-12-10": {
+      "episode_id": "radyoodtu/ogle-tatili/2026-12-10",
+      "radio_id": "radyoodtu",
+      "program_id": 27,
+      "program_slug": "ogle-tatili",
+      "program_name": "Öğle Tatili",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 3360.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 2
+    },
     "radyoodtu/ogle-tatili/2026-12-09": {
       "episode_id": "radyoodtu/ogle-tatili/2026-12-09",
       "radio_id": "radyoodtu",
@@ -40,6 +64,18 @@
       "aired_at": "2026-12-06",
       "track_count": 19
     },
+    "radyoodtu/ogle-sonrasi-kusagi/2026-12-10": {
+      "episode_id": "radyoodtu/ogle-sonrasi-kusagi/2026-12-10",
+      "radio_id": "radyoodtu",
+      "program_id": 32,
+      "program_slug": "ogle-sonrasi-kusagi",
+      "program_name": "Öğle Sonrası Kuşağı",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 12060.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 11
+    },
     "radyoodtu/ogle-sonrasi-kusagi/2026-12-08": {
       "episode_id": "radyoodtu/ogle-sonrasi-kusagi/2026-12-08",
       "radio_id": "radyoodtu",
@@ -52,6 +88,18 @@
       "aired_at": "2026-12-08",
       "track_count": 75
     },
+    "radyoodtu/ofis-kackini/2026-12-10": {
+      "episode_id": "radyoodtu/ofis-kackini/2026-12-10",
+      "radio_id": "radyoodtu",
+      "program_id": 22,
+      "program_slug": "ofis-kackini",
+      "program_name": "Ofis Kaçkını",
+      "program_start_time": "10:00",
+      "recording_start_offset_sec": 2160.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 29
+    },
     "radyoodtu/ofis-kackini/2026-12-06": {
       "episode_id": "radyoodtu/ofis-kackini/2026-12-06",
       "radio_id": "radyoodtu",
@@ -63,6 +111,18 @@
       "date": "2026-12-06",
       "aired_at": "2026-12-06",
       "track_count": 34
+    },
+    "radyoodtu/odtu-gelistirme-vakfi-okullarinin-sundugu-sabah-rutini/2026-12-10": {
+      "episode_id": "radyoodtu/odtu-gelistirme-vakfi-okullarinin-sundugu-sabah-rutini/2026-12-10",
+      "radio_id": "radyoodtu",
+      "program_id": 17,
+      "program_slug": "odtu-gelistirme-vakfi-okullarinin-sundugu-sabah-rutini",
+      "program_name": "ODTÜ Geliştirme Vakfı Okulları'nın Sunduğu Sabah Rutini",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 38
     },
     "radyoodtu/odtu-gelistirme-vakfi-okullarinin-sundugu-sabah-rutini/2026-12-09": {
       "episode_id": "radyoodtu/odtu-gelistirme-vakfi-okullarinin-sundugu-sabah-rutini/2026-12-09",
@@ -112,6 +172,18 @@
       "aired_at": "2026-12-03",
       "track_count": 17
     },
+    "radyoodtu/muzik-yayini/2026-12-10": {
+      "episode_id": "radyoodtu/muzik-yayini/2026-12-10",
+      "radio_id": "radyoodtu",
+      "program_id": 52,
+      "program_slug": "muzik-yayini",
+      "program_name": "Müzik Yayını",
+      "program_start_time": "20:00",
+      "recording_start_offset_sec": 7380.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 39
+    },
     "radyoodtu/muzik-yayini/2026-12-05": {
       "episode_id": "radyoodtu/muzik-yayini/2026-12-05",
       "radio_id": "radyoodtu",
@@ -136,6 +208,18 @@
       "aired_at": "2026-12-04",
       "track_count": 31
     },
+    "radyoodtu/maximum-gencin-sundugu-40-haramiler-ege-yildizhan/2026-12-10": {
+      "episode_id": "radyoodtu/maximum-gencin-sundugu-40-haramiler-ege-yildizhan/2026-12-10",
+      "radio_id": "radyoodtu",
+      "program_id": 47,
+      "program_slug": "maximum-gencin-sundugu-40-haramiler-ege-yildizhan",
+      "program_name": "Maximum Genç'in Sunduğu 40 Haramiler (Ege Yıldızhan)",
+      "program_start_time": "18:00",
+      "recording_start_offset_sec": 960.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 13
+    },
     "radyoodtu/latin-estetik-guven-gunes/2026-12-05": {
       "episode_id": "radyoodtu/latin-estetik-guven-gunes/2026-12-05",
       "radio_id": "radyoodtu",
@@ -147,6 +231,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 13
+    },
+    "radyoodtu/ikinci-alarm/2026-12-10": {
+      "episode_id": "radyoodtu/ikinci-alarm/2026-12-10",
+      "radio_id": "radyoodtu",
+      "program_id": 12,
+      "program_slug": "ikinci-alarm",
+      "program_name": "İkinci Alarm",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 21
     },
     "radyoodtu/ikinci-alarm/2026-12-09": {
       "episode_id": "radyoodtu/ikinci-alarm/2026-12-09",
@@ -195,6 +291,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 19
+    },
+    "radyoodtu/gunes-gozlugu/2026-12-10": {
+      "episode_id": "radyoodtu/gunes-gozlugu/2026-12-10",
+      "radio_id": "radyoodtu",
+      "program_id": 5,
+      "program_slug": "gunes-gozlugu",
+      "program_name": "Güneş Gözlüğü",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 139
     },
     "radyoodtu/gunes-gozlugu/2026-12-09": {
       "episode_id": "radyoodtu/gunes-gozlugu/2026-12-09",
@@ -314,6 +422,18 @@
       "recording_start_offset_sec": 0.0,
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
+      "track_count": 21
+    },
+    "radyoodtu/arventonun-sundugu-carpi-5-sahra-topay/2026-12-10": {
+      "episode_id": "radyoodtu/arventonun-sundugu-carpi-5-sahra-topay/2026-12-10",
+      "radio_id": "radyoodtu",
+      "program_id": 42,
+      "program_slug": "arventonun-sundugu-carpi-5-sahra-topay",
+      "program_name": "Arvento'nun Sunduğu Çarpı 5 (Sahra Topay)",
+      "program_start_time": "17:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
       "track_count": 21
     },
     "radyoodtu/arventonun-sundugu-carpi-5-sahra-topay/2026-12-09": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T19:44:57.988236+00:00",
+  "generated_at": "2026-12-10T21:40:57.650965+00:00",
   "radio_id": "radioeksen",
   "month": "2026-12",
   "episodes": {
@@ -40,6 +40,18 @@
       "aired_at": "2026-12-06",
       "track_count": 12
     },
+    "radioeksen/guven-yildiz--aksam-programi/2026-12-10": {
+      "episode_id": "radioeksen/guven-yildiz--aksam-programi/2026-12-10",
+      "radio_id": "radioeksen",
+      "program_id": 1633,
+      "program_slug": "guven-yildiz--aksam-programi",
+      "program_name": "GÜVEN YILDIZ -AKŞAM PROGRAMI",
+      "program_start_time": "16:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 48
+    },
     "radioeksen/guven-yildiz--aksam-programi/2026-12-09": {
       "episode_id": "radioeksen/guven-yildiz--aksam-programi/2026-12-09",
       "radio_id": "radioeksen",
@@ -64,6 +76,18 @@
       "aired_at": "2026-12-08",
       "track_count": 54
     },
+    "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-10": {
+      "episode_id": "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-10",
+      "radio_id": "radioeksen",
+      "program_id": 1632,
+      "program_slug": "gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi",
+      "program_name": "GÜLŞAH TURGUT -PARİBU ART'IN SUNDUĞU GÜN ORTASI PROGRAMI",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 46
+    },
     "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-09": {
       "episode_id": "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-09",
       "radio_id": "radioeksen",
@@ -87,6 +111,18 @@
       "date": "2026-12-08",
       "aired_at": "2026-12-08",
       "track_count": 47
+    },
+    "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-10": {
+      "episode_id": "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-10",
+      "radio_id": "radioeksen",
+      "program_id": 1630,
+      "program_slug": "gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu",
+      "program_name": "GÜLŞAH GÜRAY -POZİTİF MÜZİK'İN SUNDUĞU SABAH ŞOVU",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 32
     },
     "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-09": {
       "episode_id": "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-09",
@@ -135,6 +171,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 25
+    },
+    "radioeksen/eksen-muzik/2026-12-10": {
+      "episode_id": "radioeksen/eksen-muzik/2026-12-10",
+      "radio_id": "radioeksen",
+      "program_id": 15044,
+      "program_slug": "eksen-muzik",
+      "program_name": "Eksen Müzik",
+      "program_start_time": "22:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 31
     },
     "radioeksen/eksen-muzik/2026-12-09": {
       "episode_id": "radioeksen/eksen-muzik/2026-12-09",
@@ -231,6 +279,18 @@
       "date": "2026-12-02",
       "aired_at": "2026-12-02",
       "track_count": 55
+    },
+    "radioeksen/baris-akpolat--sagir-sultan/2026-12-10": {
+      "episode_id": "radioeksen/baris-akpolat--sagir-sultan/2026-12-10",
+      "radio_id": "radioeksen",
+      "program_id": -40442,
+      "program_slug": "baris-akpolat--sagir-sultan",
+      "program_name": "BARIŞ AKPOLAT -SAĞIR SULTAN",
+      "program_start_time": "21:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 2
     },
     "radioeksen/aytun---tchibo-gold-selection-ile-keyifli-bir-mola/2026-12-05": {
       "episode_id": "radioeksen/aytun---tchibo-gold-selection-ile-keyifli-bir-mola/2026-12-05",

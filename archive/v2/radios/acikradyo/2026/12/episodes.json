@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T19:44:57.988236+00:00",
+  "generated_at": "2026-12-10T21:40:57.650965+00:00",
   "radio_id": "acikradyo",
   "month": "2026-12",
   "episodes": {
@@ -88,6 +88,30 @@
       "aired_at": "2026-12-09",
       "track_count": 2
     },
+    "acikradyo/sosyal-muzik/2026-12-10": {
+      "episode_id": "acikradyo/sosyal-muzik/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1754,
+      "program_slug": "sosyal-muzik",
+      "program_name": "Sosyal Müzik",
+      "program_start_time": "21:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 11
+    },
+    "acikradyo/sevgili-gunluk/2026-12-10": {
+      "episode_id": "acikradyo/sevgili-gunluk/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1741,
+      "program_slug": "sevgili-gunluk",
+      "program_name": "Sevgili Günlük",
+      "program_start_time": "10:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 5
+    },
     "acikradyo/sevgili-gunluk/2026-12-09": {
       "episode_id": "acikradyo/sevgili-gunluk/2026-12-09",
       "radio_id": "acikradyo",
@@ -112,6 +136,18 @@
       "aired_at": "2026-12-08",
       "track_count": 4
     },
+    "acikradyo/seoul-express/2026-12-10": {
+      "episode_id": "acikradyo/seoul-express/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1745,
+      "program_slug": "seoul-express",
+      "program_name": "Seoul Express",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 17
+    },
     "acikradyo/sakat-muhabbet/2026-12-09": {
       "episode_id": "acikradyo/sakat-muhabbet/2026-12-09",
       "radio_id": "acikradyo",
@@ -123,6 +159,18 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 1
+    },
+    "acikradyo/sabahlik/2026-12-10": {
+      "episode_id": "acikradyo/sabahlik/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1739,
+      "program_slug": "sabahlik",
+      "program_name": "Sabahlık",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 14
     },
     "acikradyo/sabahlik/2026-12-09": {
       "episode_id": "acikradyo/sabahlik/2026-12-09",
@@ -195,6 +243,30 @@
       "date": "2026-12-06",
       "aired_at": "2026-12-06",
       "track_count": 10
+    },
+    "acikradyo/notalarla-sohbet/2026-12-10": {
+      "episode_id": "acikradyo/notalarla-sohbet/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1747,
+      "program_slug": "notalarla-sohbet",
+      "program_name": "Notalarla Sohbet",
+      "program_start_time": "14:30",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 9
+    },
+    "acikradyo/neu/2026-12-10": {
+      "episode_id": "acikradyo/neu/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1736,
+      "program_slug": "neu",
+      "program_name": "NEU",
+      "program_start_time": "01:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 13
     },
     "acikradyo/neu/2026-12-03": {
       "episode_id": "acikradyo/neu/2026-12-03",
@@ -280,6 +352,18 @@
       "aired_at": "2026-12-06",
       "track_count": 14
     },
+    "acikradyo/life-mars/2026-12-10": {
+      "episode_id": "acikradyo/life-mars/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1755,
+      "program_slug": "life-mars",
+      "program_name": "Life on Mars",
+      "program_start_time": "22:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 20
+    },
     "acikradyo/klang/2026-12-07": {
       "episode_id": "acikradyo/klang/2026-12-07",
       "radio_id": "acikradyo",
@@ -316,6 +400,18 @@
       "aired_at": "2026-12-02",
       "track_count": 13
     },
+    "acikradyo/hukuk-guvenligi/2026-12-10": {
+      "episode_id": "acikradyo/hukuk-guvenligi/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1748,
+      "program_slug": "hukuk-guvenligi",
+      "program_name": "Hukuk Güvenliği",
+      "program_start_time": "15:30",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 3
+    },
     "acikradyo/harici-bellek/2026-12-05": {
       "episode_id": "acikradyo/harici-bellek/2026-12-05",
       "radio_id": "acikradyo",
@@ -328,6 +424,18 @@
       "aired_at": "2026-12-05",
       "track_count": 12
     },
+    "acikradyo/gunun-ve-guncelin-edebiyati/2026-12-10": {
+      "episode_id": "acikradyo/gunun-ve-guncelin-edebiyati/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1746,
+      "program_slug": "gunun-ve-guncelin-edebiyati",
+      "program_name": "Günün ve Güncelin Edebiyatı",
+      "program_start_time": "14:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 4
+    },
     "acikradyo/gezginin-sarkisi/2026-12-06": {
       "episode_id": "acikradyo/gezginin-sarkisi/2026-12-06",
       "radio_id": "acikradyo",
@@ -339,6 +447,18 @@
       "date": "2026-12-06",
       "aired_at": "2026-12-06",
       "track_count": 3
+    },
+    "acikradyo/gezegenin-gelecegi/2026-12-10": {
+      "episode_id": "acikradyo/gezegenin-gelecegi/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1751,
+      "program_slug": "gezegenin-gelecegi",
+      "program_name": "Gezegenin Geleceği",
+      "program_start_time": "18:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 2
     },
     "acikradyo/gezegenin-gelecegi/2026-12-09": {
       "episode_id": "acikradyo/gezegenin-gelecegi/2026-12-09",
@@ -364,6 +484,18 @@
       "aired_at": "2026-12-08",
       "track_count": 2
     },
+    "acikradyo/funkmatik/2026-12-10": {
+      "episode_id": "acikradyo/funkmatik/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1744,
+      "program_slug": "funkmatik",
+      "program_name": "Funkmatik",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 12
+    },
     "acikradyo/fizan-ekspresi/2026-12-05": {
       "episode_id": "acikradyo/fizan-ekspresi/2026-12-05",
       "radio_id": "acikradyo",
@@ -375,6 +507,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 9
+    },
+    "acikradyo/eldesler/2026-12-10": {
+      "episode_id": "acikradyo/eldesler/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1735,
+      "program_slug": "eldesler",
+      "program_name": "Eldesler",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 15
     },
     "acikradyo/eldesler/2026-12-03": {
       "episode_id": "acikradyo/eldesler/2026-12-03",
@@ -436,6 +580,18 @@
       "aired_at": "2026-12-05",
       "track_count": 4
     },
+    "acikradyo/dunyanin-cazi/2026-12-10": {
+      "episode_id": "acikradyo/dunyanin-cazi/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1750,
+      "program_slug": "dunyanin-cazi",
+      "program_name": "Dünyanın Cazı",
+      "program_start_time": "17:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 11
+    },
     "acikradyo/dunyanin-cazi/2026-12-09": {
       "episode_id": "acikradyo/dunyanin-cazi/2026-12-09",
       "radio_id": "acikradyo",
@@ -459,6 +615,18 @@
       "date": "2026-12-06",
       "aired_at": "2026-12-06",
       "track_count": 8
+    },
+    "acikradyo/democracy-now/2026-12-10": {
+      "episode_id": "acikradyo/democracy-now/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1738,
+      "program_slug": "democracy-now",
+      "program_name": "Democracy Now!",
+      "program_start_time": "06:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 4
     },
     "acikradyo/democracy-now/2026-12-09": {
       "episode_id": "acikradyo/democracy-now/2026-12-09",
@@ -567,6 +735,30 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 7
+    },
+    "acikradyo/audio-parazit/2026-12-10": {
+      "episode_id": "acikradyo/audio-parazit/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1753,
+      "program_slug": "audio-parazit",
+      "program_name": "Audio Parazit",
+      "program_start_time": "20:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 5
+    },
+    "acikradyo/apacik-radyo-muzikleri/2026-12-10": {
+      "episode_id": "acikradyo/apacik-radyo-muzikleri/2026-12-10",
+      "radio_id": "acikradyo",
+      "program_id": 1737,
+      "program_slug": "apacik-radyo-muzikleri",
+      "program_name": "Apaçık Radyo Müzikleri",
+      "program_start_time": "02:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-10",
+      "aired_at": "2026-12-10",
+      "track_count": 29
     },
     "acikradyo/apacik-radyo-muzikleri/2026-12-09": {
       "episode_id": "acikradyo/apacik-radyo-muzikleri/2026-12-09",
