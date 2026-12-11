@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T21:40:57.650965+00:00",
+  "generated_at": "2026-12-11T22:42:16.150016+00:00",
   "radio_id": "radyoodtu",
   "month": "2026-12",
   "episodes": {
@@ -172,6 +172,18 @@
       "aired_at": "2026-12-03",
       "track_count": 17
     },
+    "radyoodtu/muzik-yayini/2026-12-11": {
+      "episode_id": "radyoodtu/muzik-yayini/2026-12-11",
+      "radio_id": "radyoodtu",
+      "program_id": 56,
+      "program_slug": "muzik-yayini",
+      "program_name": "Müzik Yayını",
+      "program_start_time": "18:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 65
+    },
     "radyoodtu/muzik-yayini/2026-12-10": {
       "episode_id": "radyoodtu/muzik-yayini/2026-12-10",
       "radio_id": "radyoodtu",
@@ -208,6 +220,18 @@
       "aired_at": "2026-12-04",
       "track_count": 31
     },
+    "radyoodtu/maximum-gencin-sundugu-40-haramiler-tekrar/2026-12-11": {
+      "episode_id": "radyoodtu/maximum-gencin-sundugu-40-haramiler-tekrar/2026-12-11",
+      "radio_id": "radyoodtu",
+      "program_id": 54,
+      "program_slug": "maximum-gencin-sundugu-40-haramiler-tekrar",
+      "program_name": "Maximum Genç'in Sunduğu 40 Haramiler (Tekrar)",
+      "program_start_time": "14:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 21
+    },
     "radyoodtu/maximum-gencin-sundugu-40-haramiler-ege-yildizhan/2026-12-10": {
       "episode_id": "radyoodtu/maximum-gencin-sundugu-40-haramiler-ege-yildizhan/2026-12-10",
       "radio_id": "radyoodtu",
@@ -231,6 +255,30 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 13
+    },
+    "radyoodtu/karisik-kaset/2026-12-11": {
+      "episode_id": "radyoodtu/karisik-kaset/2026-12-11",
+      "radio_id": "radyoodtu",
+      "program_id": 57,
+      "program_slug": "karisik-kaset",
+      "program_name": "Karışık Kaset",
+      "program_start_time": "22:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 38
+    },
+    "radyoodtu/kaleydoskop-her-hafta-farkli-bir-dj/2026-12-11": {
+      "episode_id": "radyoodtu/kaleydoskop-her-hafta-farkli-bir-dj/2026-12-11",
+      "radio_id": "radyoodtu",
+      "program_id": 67,
+      "program_slug": "kaleydoskop-her-hafta-farkli-bir-dj",
+      "program_name": "Kaleydoskop (Her Hafta Farklı Bir DJ)",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 18
     },
     "radyoodtu/ikinci-alarm/2026-12-10": {
       "episode_id": "radyoodtu/ikinci-alarm/2026-12-10",
@@ -291,6 +339,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 19
+    },
+    "radyoodtu/gunes-gozlugu/2026-12-11": {
+      "episode_id": "radyoodtu/gunes-gozlugu/2026-12-11",
+      "radio_id": "radyoodtu",
+      "program_id": 6,
+      "program_slug": "gunes-gozlugu",
+      "program_name": "Güneş Gözlüğü",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 156
     },
     "radyoodtu/gunes-gozlugu/2026-12-10": {
       "episode_id": "radyoodtu/gunes-gozlugu/2026-12-10",
@@ -412,6 +472,18 @@
       "aired_at": "2026-12-05",
       "track_count": 40
     },
+    "radyoodtu/cumartesi-eki/2026-12-11": {
+      "episode_id": "radyoodtu/cumartesi-eki/2026-12-11",
+      "radio_id": "radyoodtu",
+      "program_id": 55,
+      "program_slug": "cumartesi-eki",
+      "program_name": "Cumartesi Eki",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 55
+    },
     "radyoodtu/caz-kulubu-oyku-goger-ve-tolga-bilge/2026-12-05": {
       "episode_id": "radyoodtu/caz-kulubu-oyku-goger-ve-tolga-bilge/2026-12-05",
       "radio_id": "radyoodtu",
@@ -423,6 +495,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 21
+    },
+    "radyoodtu/bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci/2026-12-11": {
+      "episode_id": "radyoodtu/bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci/2026-12-11",
+      "radio_id": "radyoodtu",
+      "program_id": 76,
+      "program_slug": "bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci",
+      "program_name": "Bazıları Sinema Sever (Ege Yıldızhan ve Çınar Taşcı)",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 22
     },
     "radyoodtu/arventonun-sundugu-carpi-5-sahra-topay/2026-12-10": {
       "episode_id": "radyoodtu/arventonun-sundugu-carpi-5-sahra-topay/2026-12-10",

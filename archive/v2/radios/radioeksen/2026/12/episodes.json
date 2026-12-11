@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T21:40:57.650965+00:00",
+  "generated_at": "2026-12-11T22:42:16.150016+00:00",
   "radio_id": "radioeksen",
   "month": "2026-12",
   "episodes": {
@@ -27,6 +27,30 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 48
+    },
+    "radioeksen/ozgur-can-oney--baban-da-mi-punkti/2026-12-11": {
+      "episode_id": "radioeksen/ozgur-can-oney--baban-da-mi-punkti/2026-12-11",
+      "radio_id": "radioeksen",
+      "program_id": -58413,
+      "program_slug": "ozgur-can-oney--baban-da-mi-punkti",
+      "program_name": "ÖZGÜR CAN ÖNEY -BABAN DA MI PUNK'TI?",
+      "program_start_time": "23:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 8
+    },
+    "radioeksen/nikki-wild--all-access/2026-12-11": {
+      "episode_id": "radioeksen/nikki-wild--all-access/2026-12-11",
+      "radio_id": "radioeksen",
+      "program_id": -87083,
+      "program_slug": "nikki-wild--all-access",
+      "program_name": "NIKKI WILD -ALL ACCESS",
+      "program_start_time": "22:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 2
     },
     "radioeksen/guven-yildiz--trio/2026-12-06": {
       "episode_id": "radioeksen/guven-yildiz--trio/2026-12-06",
@@ -76,6 +100,18 @@
       "aired_at": "2026-12-08",
       "track_count": 54
     },
+    "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-11": {
+      "episode_id": "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-11",
+      "radio_id": "radioeksen",
+      "program_id": 1639,
+      "program_slug": "gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi",
+      "program_name": "GÜLŞAH TURGUT -PARİBU ART'IN SUNDUĞU GÜN ORTASI PROGRAMI",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 17
+    },
     "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-10": {
       "episode_id": "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-10",
       "radio_id": "radioeksen",
@@ -111,6 +147,18 @@
       "date": "2026-12-08",
       "aired_at": "2026-12-08",
       "track_count": 47
+    },
+    "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-11": {
+      "episode_id": "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-11",
+      "radio_id": "radioeksen",
+      "program_id": 1637,
+      "program_slug": "gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu",
+      "program_name": "GÜLŞAH GÜRAY -POZİTİF MÜZİK'İN SUNDUĞU SABAH ŞOVU",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 37
     },
     "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-10": {
       "episode_id": "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-10",
@@ -171,6 +219,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 25
+    },
+    "radioeksen/eksen-muzik/2026-12-11": {
+      "episode_id": "radioeksen/eksen-muzik/2026-12-11",
+      "radio_id": "radioeksen",
+      "program_id": -40480,
+      "program_slug": "eksen-muzik",
+      "program_name": "Eksen Müzik",
+      "program_start_time": "20:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 31
     },
     "radioeksen/eksen-muzik/2026-12-10": {
       "episode_id": "radioeksen/eksen-muzik/2026-12-10",

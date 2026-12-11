@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T21:40:57.650965+00:00",
+  "generated_at": "2026-12-11T22:42:16.150016+00:00",
   "radio_id": "trt",
   "month": "2026-12",
   "episodes": {
@@ -26,6 +26,18 @@
       "recording_start_offset_sec": 0.0,
       "date": "2026-12-06",
       "aired_at": "2026-12-06",
+      "track_count": 2
+    },
+    "trt/yorumlar-yorumcular/2026-12-11": {
+      "episode_id": "trt/yorumlar-yorumcular/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -29251,
+      "program_slug": "yorumlar-yorumcular",
+      "program_name": "Yorumlar Yorumcular",
+      "program_start_time": "14:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
       "track_count": 2
     },
     "trt/yeni-muzige-dogru/2026-12-09": {
@@ -75,6 +87,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 13
+    },
+    "trt/trt-radyo-3-konserleri/2026-12-11": {
+      "episode_id": "trt/trt-radyo-3-konserleri/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -85539,
+      "program_slug": "trt-radyo-3-konserleri",
+      "program_name": "TRT Radyo 3 Konserleri",
+      "program_start_time": "20:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 1
     },
     "trt/trt-coksesli-genclik-ve-cocuk-korolari/2026-12-06": {
       "episode_id": "trt/trt-coksesli-genclik-ve-cocuk-korolari/2026-12-06",
@@ -148,6 +172,18 @@
       "aired_at": "2026-12-05",
       "track_count": 2
     },
+    "trt/sakli-notalar/2026-12-11": {
+      "episode_id": "trt/sakli-notalar/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -24156,
+      "program_slug": "sakli-notalar",
+      "program_name": "Saklı Notalar",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 2
+    },
     "trt/sahnelerimizden-esintiler/2026-12-10": {
       "episode_id": "trt/sahnelerimizden-esintiler/2026-12-10",
       "radio_id": "trt",
@@ -171,6 +207,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 7
+    },
+    "trt/radyo-3-sabah/2026-12-11": {
+      "episode_id": "trt/radyo-3-sabah/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -35607,
+      "program_slug": "radyo-3-sabah",
+      "program_name": "Radyo 3 Sabah",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 8
     },
     "trt/radyo-3-sabah/2026-12-10": {
       "episode_id": "trt/radyo-3-sabah/2026-12-10",
@@ -256,6 +304,18 @@
       "aired_at": "2026-12-03",
       "track_count": 3
     },
+    "trt/radyo-3-gunisigi/2026-12-11": {
+      "episode_id": "trt/radyo-3-gunisigi/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -41643,
+      "program_slug": "radyo-3-gunisigi",
+      "program_name": "Radyo 3 Günışığı",
+      "program_start_time": "07:05",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 11
+    },
     "trt/radyo-3-gunisigi/2026-12-04": {
       "episode_id": "trt/radyo-3-gunisigi/2026-12-04",
       "radio_id": "trt",
@@ -279,6 +339,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 4
+    },
+    "trt/pop-durock/2026-12-11": {
+      "episode_id": "trt/pop-durock/2026-12-11",
+      "radio_id": "trt",
+      "program_id": 1598,
+      "program_slug": "pop-durock",
+      "program_name": "Pop Durock",
+      "program_start_time": "18:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 18
     },
     "trt/pop-durock/2026-12-10": {
       "episode_id": "trt/pop-durock/2026-12-10",
@@ -327,6 +399,18 @@
       "date": "2026-12-08",
       "aired_at": "2026-12-08",
       "track_count": 0
+    },
+    "trt/pervane/2026-12-11": {
+      "episode_id": "trt/pervane/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -46170,
+      "program_slug": "pervane",
+      "program_name": "Pervane",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 20
     },
     "trt/opus-1/2026-12-05": {
       "episode_id": "trt/opus-1/2026-12-05",
@@ -436,6 +520,30 @@
       "aired_at": "2026-12-06",
       "track_count": 10
     },
+    "trt/mavi-nota/2026-12-11": {
+      "episode_id": "trt/mavi-nota/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -94539,
+      "program_slug": "mavi-nota",
+      "program_name": "Mavi Nota",
+      "program_start_time": "23:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 1
+    },
+    "trt/maestronun-gunlugu/2026-12-11": {
+      "episode_id": "trt/maestronun-gunlugu/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -95249,
+      "program_slug": "maestronun-gunlugu",
+      "program_name": "Maestro'nun Günlüğü",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 0
+    },
     "trt/laterna/2026-12-05": {
       "episode_id": "trt/laterna/2026-12-05",
       "radio_id": "trt",
@@ -460,6 +568,30 @@
       "aired_at": "2026-12-06",
       "track_count": 12
     },
+    "trt/kucuk-konser/2026-12-11": {
+      "episode_id": "trt/kucuk-konser/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -83346,
+      "program_slug": "kucuk-konser",
+      "program_name": "Küçük Konser",
+      "program_start_time": "21:30",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 1
+    },
+    "trt/klasik-muzikle-dunya-turu/2026-12-11": {
+      "episode_id": "trt/klasik-muzikle-dunya-turu/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -78904,
+      "program_slug": "klasik-muzikle-dunya-turu",
+      "program_name": "Klasik Müzikle Dünya Turu",
+      "program_start_time": "09:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 10
+    },
     "trt/klasik-muzikle-dunya-turu/2026-12-04": {
       "episode_id": "trt/klasik-muzikle-dunya-turu/2026-12-04",
       "radio_id": "trt",
@@ -471,6 +603,42 @@
       "date": "2026-12-04",
       "aired_at": "2026-12-04",
       "track_count": 1
+    },
+    "trt/ileri-frekans/2026-12-11": {
+      "episode_id": "trt/ileri-frekans/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -45410,
+      "program_slug": "ileri-frekans",
+      "program_name": "İleri Frekans",
+      "program_start_time": "17:05",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 2
+    },
+    "trt/iklimlere-yolculuk/2026-12-11": {
+      "episode_id": "trt/iklimlere-yolculuk/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -74699,
+      "program_slug": "iklimlere-yolculuk",
+      "program_name": "İklimlere Yolculuk",
+      "program_start_time": "12:05",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 13
+    },
+    "trt/iklim-kusagi-konusuyor/2026-12-11": {
+      "episode_id": "trt/iklim-kusagi-konusuyor/2026-12-11",
+      "radio_id": "trt",
+      "program_id": 1773,
+      "program_slug": "iklim-kusagi-konusuyor",
+      "program_name": "İklim Kuşağı Konuşuyor",
+      "program_start_time": "18:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 0
     },
     "trt/gunumuzu-dinlemek/2026-12-08": {
       "episode_id": "trt/gunumuzu-dinlemek/2026-12-08",
@@ -543,6 +711,18 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 3
+    },
+    "trt/gece-ve-muzik/2026-12-11": {
+      "episode_id": "trt/gece-ve-muzik/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -71341,
+      "program_slug": "gece-ve-muzik",
+      "program_name": "Gece ve Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 15
     },
     "trt/gece-ve-muzik/2026-12-10": {
       "episode_id": "trt/gece-ve-muzik/2026-12-10",
@@ -700,6 +880,18 @@
       "aired_at": "2026-12-08",
       "track_count": 5
     },
+    "trt/ebu-euroclassic-notturno/2026-12-11": {
+      "episode_id": "trt/ebu-euroclassic-notturno/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -35522,
+      "program_slug": "ebu-euroclassic-notturno",
+      "program_name": "Ebu Euroclassıc Notturno",
+      "program_start_time": "01:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 27
+    },
     "trt/ebu-euroclassic-notturno/2026-12-10": {
       "episode_id": "trt/ebu-euroclassic-notturno/2026-12-10",
       "radio_id": "trt",
@@ -820,6 +1012,18 @@
       "aired_at": "2026-12-08",
       "track_count": 0
     },
+    "trt/dunya-sahne-ve-studyolarindan/2026-12-11": {
+      "episode_id": "trt/dunya-sahne-ve-studyolarindan/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -61363,
+      "program_slug": "dunya-sahne-ve-studyolarindan",
+      "program_name": "Dünya Sahne Ve Stüdyolarından",
+      "program_start_time": "10:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 5
+    },
     "trt/dort-dortluk-dans/2026-12-10": {
       "episode_id": "trt/dort-dortluk-dans/2026-12-10",
       "radio_id": "trt",
@@ -903,6 +1107,18 @@
       "date": "2026-12-08",
       "aired_at": "2026-12-08",
       "track_count": 1
+    },
+    "trt/caz-kulubu/2026-12-11": {
+      "episode_id": "trt/caz-kulubu/2026-12-11",
+      "radio_id": "trt",
+      "program_id": -71131,
+      "program_slug": "caz-kulubu",
+      "program_name": "Caz Kulübü",
+      "program_start_time": "19:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 4
     },
     "trt/caz-fora/2026-12-10": {
       "episode_id": "trt/caz-fora/2026-12-10",
@@ -1023,6 +1239,18 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 14
+    },
+    "trt/atmosfer/2026-12-11": {
+      "episode_id": "trt/atmosfer/2026-12-11",
+      "radio_id": "trt",
+      "program_id": 1500,
+      "program_slug": "atmosfer",
+      "program_name": "Atmosfer",
+      "program_start_time": "16:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-11",
+      "aired_at": "2026-12-11",
+      "track_count": 4
     }
   }
 }
