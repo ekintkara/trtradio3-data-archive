@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T22:42:16.150016+00:00",
+  "generated_at": "2026-12-12T21:20:20.894465+00:00",
   "radio_id": "alemfm",
   "month": "2026-12",
   "episodes": {
@@ -231,6 +231,30 @@
       "date": "2026-12-08",
       "aired_at": "2026-12-08",
       "track_count": 11
+    },
+    "alemfm/canli-yayin-alemfm/2026-12-12": {
+      "episode_id": "alemfm/canli-yayin-alemfm/2026-12-12",
+      "radio_id": "alemfm",
+      "program_id": 7292,
+      "program_slug": "canli-yayin-alemfm",
+      "program_name": "Canlı Yayın",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-12",
+      "aired_at": "2026-12-12",
+      "track_count": 359
+    },
+    "alemfm/alemin-en-iyileri/2026-12-12": {
+      "episode_id": "alemfm/alemin-en-iyileri/2026-12-12",
+      "radio_id": "alemfm",
+      "program_id": 7447,
+      "program_slug": "alemin-en-iyileri",
+      "program_name": "Alem’in En İyileri",
+      "program_start_time": "02:00",
+      "recording_start_offset_sec": 51660.0,
+      "date": "2026-12-12",
+      "aired_at": "2026-12-12",
+      "track_count": 122
     },
     "alemfm/alemin-en-iyileri/2026-12-11": {
       "episode_id": "alemfm/alemin-en-iyileri/2026-12-11",

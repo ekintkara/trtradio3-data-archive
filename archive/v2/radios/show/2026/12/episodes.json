@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T22:42:16.150016+00:00",
+  "generated_at": "2026-12-12T21:20:20.894465+00:00",
   "radio_id": "show",
   "month": "2026-12",
   "episodes": {
@@ -76,6 +76,18 @@
       "aired_at": "2026-12-03",
       "track_count": 31
     },
+    "show/pop-mix/2026-12-12": {
+      "episode_id": "show/pop-mix/2026-12-12",
+      "radio_id": "show",
+      "program_id": 7452,
+      "program_slug": "pop-mix",
+      "program_name": "Pop Mix",
+      "program_start_time": "20:00",
+      "recording_start_offset_sec": 12060.0,
+      "date": "2026-12-12",
+      "aired_at": "2026-12-12",
+      "track_count": 12
+    },
     "show/pop-mix/2026-12-11": {
       "episode_id": "show/pop-mix/2026-12-11",
       "radio_id": "show",
@@ -123,6 +135,18 @@
       "date": "2026-12-08",
       "aired_at": "2026-12-08",
       "track_count": 10
+    },
+    "show/muzik-show/2026-12-12": {
+      "episode_id": "show/muzik-show/2026-12-12",
+      "radio_id": "show",
+      "program_id": 7448,
+      "program_slug": "muzik-show",
+      "program_name": "Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 21960.0,
+      "date": "2026-12-12",
+      "aired_at": "2026-12-12",
+      "track_count": 19
     },
     "show/muzik-show/2026-12-11": {
       "episode_id": "show/muzik-show/2026-12-11",
@@ -244,6 +268,18 @@
       "aired_at": "2026-12-02",
       "track_count": 83
     },
+    "show/ilk-20/2026-12-12": {
+      "episode_id": "show/ilk-20/2026-12-12",
+      "radio_id": "show",
+      "program_id": 7450,
+      "program_slug": "ilk-20",
+      "program_name": "İlk 20",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-12",
+      "aired_at": "2026-12-12",
+      "track_count": 44
+    },
     "show/ilk-20/2026-12-05": {
       "episode_id": "show/ilk-20/2026-12-05",
       "radio_id": "show",
@@ -255,6 +291,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 48
+    },
+    "show/hit-muzik/2026-12-12": {
+      "episode_id": "show/hit-muzik/2026-12-12",
+      "radio_id": "show",
+      "program_id": 7451,
+      "program_slug": "hit-muzik",
+      "program_name": "Hit Müzik",
+      "program_start_time": "17:00",
+      "recording_start_offset_sec": 4860.0,
+      "date": "2026-12-12",
+      "aired_at": "2026-12-12",
+      "track_count": 44
     },
     "show/hit-muzik/2026-12-11": {
       "episode_id": "show/hit-muzik/2026-12-11",
@@ -387,6 +435,18 @@
       "date": "2026-12-08",
       "aired_at": "2026-12-08",
       "track_count": 21
+    },
+    "show/canli-yayin-show/2026-12-12": {
+      "episode_id": "show/canli-yayin-show/2026-12-12",
+      "radio_id": "show",
+      "program_id": 7293,
+      "program_slug": "canli-yayin-show",
+      "program_name": "Canlı Yayın",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-12",
+      "aired_at": "2026-12-12",
+      "track_count": 550
     },
     "show/ariza-show/2026-12-11": {
       "episode_id": "show/ariza-show/2026-12-11",

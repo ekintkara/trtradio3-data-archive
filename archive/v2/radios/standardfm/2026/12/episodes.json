@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T22:42:16.150016+00:00",
+  "generated_at": "2026-12-12T21:20:20.894465+00:00",
   "radio_id": "standardfm",
   "month": "2026-12",
   "episodes": {
@@ -63,6 +63,18 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 22
+    },
+    "standardfm/klasik-muzik/2026-12-12": {
+      "episode_id": "standardfm/klasik-muzik/2026-12-12",
+      "radio_id": "standardfm",
+      "program_id": 1617,
+      "program_slug": "klasik-muzik",
+      "program_name": "Klasik Müzik",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-12",
+      "aired_at": "2026-12-12",
+      "track_count": 54
     },
     "standardfm/klasik-muzik/2026-12-11": {
       "episode_id": "standardfm/klasik-muzik/2026-12-11",
@@ -195,6 +207,18 @@
       "date": "2026-12-11",
       "aired_at": "2026-12-11",
       "track_count": 41
+    },
+    "standardfm/gece-yayini/2026-12-12": {
+      "episode_id": "standardfm/gece-yayini/2026-12-12",
+      "radio_id": "standardfm",
+      "program_id": 1616,
+      "program_slug": "gece-yayini",
+      "program_name": "Gece Yayını",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-12",
+      "aired_at": "2026-12-12",
+      "track_count": 85
     },
     "standardfm/gece-yayini/2026-12-11": {
       "episode_id": "standardfm/gece-yayini/2026-12-11",
