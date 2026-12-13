@@ -1,9 +1,33 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T21:20:20.894465+00:00",
+  "generated_at": "2026-12-13T20:39:58.957023+00:00",
   "radio_id": "standardfm",
   "month": "2026-12",
   "episodes": {
+    "standardfm/tim-hallam---dirty-werk/2026-12-13": {
+      "episode_id": "standardfm/tim-hallam---dirty-werk/2026-12-13",
+      "radio_id": "standardfm",
+      "program_id": -96062,
+      "program_slug": "tim-hallam---dirty-werk",
+      "program_name": "Tim Hallam - \"Dirty Werk\"",
+      "program_start_time": "19:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 11
+    },
+    "standardfm/tayhan-toraman---muzdarip/2026-12-13": {
+      "episode_id": "standardfm/tayhan-toraman---muzdarip/2026-12-13",
+      "radio_id": "standardfm",
+      "program_id": -3094,
+      "program_slug": "tayhan-toraman---muzdarip",
+      "program_name": "Tayhan Toraman - Muzdarip",
+      "program_start_time": "18:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 19
+    },
     "standardfm/oglen-klasikleri---duzenleyen-malik-avunduk/2026-12-11": {
       "episode_id": "standardfm/oglen-klasikleri---duzenleyen-malik-avunduk/2026-12-11",
       "radio_id": "standardfm",
@@ -63,6 +87,30 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 22
+    },
+    "standardfm/muzaffer-gumussu---toprak-sirlari/2026-12-13": {
+      "episode_id": "standardfm/muzaffer-gumussu---toprak-sirlari/2026-12-13",
+      "radio_id": "standardfm",
+      "program_id": -38407,
+      "program_slug": "muzaffer-gumussu---toprak-sirlari",
+      "program_name": "Muzaffer Gümüşsu - Toprak Sırları",
+      "program_start_time": "21:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 24
+    },
+    "standardfm/klasik-muzik/2026-12-13": {
+      "episode_id": "standardfm/klasik-muzik/2026-12-13",
+      "radio_id": "standardfm",
+      "program_id": -64735,
+      "program_slug": "klasik-muzik",
+      "program_name": "Klasik Müzik",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 49
     },
     "standardfm/klasik-muzik/2026-12-12": {
       "episode_id": "standardfm/klasik-muzik/2026-12-12",
@@ -184,6 +232,18 @@
       "aired_at": "2026-12-10",
       "track_count": 10
     },
+    "standardfm/huseyin-karaca-mete-avunduk/2026-12-13": {
+      "episode_id": "standardfm/huseyin-karaca-mete-avunduk/2026-12-13",
+      "radio_id": "standardfm",
+      "program_id": -72439,
+      "program_slug": "huseyin-karaca-mete-avunduk",
+      "program_name": "Hüseyin Karaca & Mete Avunduk",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 101
+    },
     "standardfm/huseyin-karaca-mete-avunduk/2026-12-06": {
       "episode_id": "standardfm/huseyin-karaca-mete-avunduk/2026-12-06",
       "radio_id": "standardfm",
@@ -207,6 +267,18 @@
       "date": "2026-12-11",
       "aired_at": "2026-12-11",
       "track_count": 41
+    },
+    "standardfm/gece-yayini/2026-12-13": {
+      "episode_id": "standardfm/gece-yayini/2026-12-13",
+      "radio_id": "standardfm",
+      "program_id": -23042,
+      "program_slug": "gece-yayini",
+      "program_name": "Gece Yayını",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 86
     },
     "standardfm/gece-yayini/2026-12-12": {
       "episode_id": "standardfm/gece-yayini/2026-12-12",
@@ -339,6 +411,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 82
+    },
+    "standardfm/beril-azizoglu---reggaelation-selections/2026-12-13": {
+      "episode_id": "standardfm/beril-azizoglu---reggaelation-selections/2026-12-13",
+      "radio_id": "standardfm",
+      "program_id": -95676,
+      "program_slug": "beril-azizoglu---reggaelation-selections",
+      "program_name": "Beril Azizoğlu - Reggaelation Selections",
+      "program_start_time": "20:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 6
     },
     "standardfm/aksam-nesriyati/2026-12-11": {
       "episode_id": "standardfm/aksam-nesriyati/2026-12-11",

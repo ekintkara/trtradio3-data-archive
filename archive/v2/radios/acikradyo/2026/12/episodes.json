@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T21:20:20.894465+00:00",
+  "generated_at": "2026-12-13T20:39:58.957023+00:00",
   "radio_id": "acikradyo",
   "month": "2026-12",
   "episodes": {
+    "acikradyo/zifir/2026-12-13": {
+      "episode_id": "acikradyo/zifir/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1815,
+      "program_slug": "zifir",
+      "program_name": "Zifir",
+      "program_start_time": "23:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 2
+    },
     "acikradyo/yorunge/2026-12-12": {
       "episode_id": "acikradyo/yorunge/2026-12-12",
       "radio_id": "acikradyo",
@@ -99,6 +111,18 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 13
+    },
+    "acikradyo/uc-melek/2026-12-13": {
+      "episode_id": "acikradyo/uc-melek/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1798,
+      "program_slug": "uc-melek",
+      "program_name": "13 Melek",
+      "program_start_time": "01:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 5
     },
     "acikradyo/uc-melek/2026-12-06": {
       "episode_id": "acikradyo/uc-melek/2026-12-06",
@@ -208,6 +232,18 @@
       "aired_at": "2026-12-10",
       "track_count": 17
     },
+    "acikradyo/sarhos-atlar-zamani/2026-12-13": {
+      "episode_id": "acikradyo/sarhos-atlar-zamani/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1814,
+      "program_slug": "sarhos-atlar-zamani",
+      "program_name": "Sarhoş Atlar Zamanı",
+      "program_start_time": "22:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 8
+    },
     "acikradyo/sakat-muhabbet/2026-12-09": {
       "episode_id": "acikradyo/sakat-muhabbet/2026-12-09",
       "radio_id": "acikradyo",
@@ -304,6 +340,18 @@
       "aired_at": "2026-12-08",
       "track_count": 3
     },
+    "acikradyo/rio-de-la-plata/2026-12-13": {
+      "episode_id": "acikradyo/rio-de-la-plata/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1808,
+      "program_slug": "rio-de-la-plata",
+      "program_name": "Rio de la Plata",
+      "program_start_time": "16:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 16
+    },
     "acikradyo/rio-de-la-plata/2026-12-06": {
       "episode_id": "acikradyo/rio-de-la-plata/2026-12-06",
       "radio_id": "acikradyo",
@@ -375,6 +423,30 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 12
+    },
+    "acikradyo/neden-bunlari-dinliyorum/2026-12-13": {
+      "episode_id": "acikradyo/neden-bunlari-dinliyorum/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1813,
+      "program_slug": "neden-bunlari-dinliyorum",
+      "program_name": "Neden Bunları Dinliyorum?",
+      "program_start_time": "21:00",
+      "recording_start_offset_sec": 360.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 7
+    },
+    "acikradyo/musiki-arsivi/2026-12-13": {
+      "episode_id": "acikradyo/musiki-arsivi/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1807,
+      "program_slug": "musiki-arsivi",
+      "program_name": "Musıkî Arşivi",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 3
     },
     "acikradyo/musiki-arsivi/2026-12-06": {
       "episode_id": "acikradyo/musiki-arsivi/2026-12-06",
@@ -460,6 +532,30 @@
       "aired_at": "2026-12-04",
       "track_count": 12
     },
+    "acikradyo/mekanlar-ve-caglar-icinde-ses/2026-12-13": {
+      "episode_id": "acikradyo/mekanlar-ve-caglar-icinde-ses/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1803,
+      "program_slug": "mekanlar-ve-caglar-icinde-ses",
+      "program_name": "Mekânlar ve Çağlar İçinde Ses",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 29
+    },
+    "acikradyo/manin-tinisi/2026-12-13": {
+      "episode_id": "acikradyo/manin-tinisi/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1805,
+      "program_slug": "manin-tinisi",
+      "program_name": "Ma'nın Tınısı",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 2
+    },
     "acikradyo/manin-tinisi/2026-12-06": {
       "episode_id": "acikradyo/manin-tinisi/2026-12-06",
       "radio_id": "acikradyo",
@@ -471,6 +567,18 @@
       "date": "2026-12-06",
       "aired_at": "2026-12-06",
       "track_count": 5
+    },
+    "acikradyo/lovaj/2026-12-13": {
+      "episode_id": "acikradyo/lovaj/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1797,
+      "program_slug": "lovaj",
+      "program_name": "Lovaj",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 17
     },
     "acikradyo/lovaj/2026-12-06": {
       "episode_id": "acikradyo/lovaj/2026-12-06",
@@ -628,6 +736,30 @@
       "aired_at": "2026-12-10",
       "track_count": 4
     },
+    "acikradyo/gidilmeyen-yol/2026-12-13": {
+      "episode_id": "acikradyo/gidilmeyen-yol/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1810,
+      "program_slug": "gidilmeyen-yol",
+      "program_name": "Gidilmeyen Yol",
+      "program_start_time": "18:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 8
+    },
+    "acikradyo/gezginin-sarkisi/2026-12-13": {
+      "episode_id": "acikradyo/gezginin-sarkisi/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1809,
+      "program_slug": "gezginin-sarkisi",
+      "program_name": "Gezginin Şarkısı",
+      "program_start_time": "17:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 6
+    },
     "acikradyo/gezginin-sarkisi/2026-12-06": {
       "episode_id": "acikradyo/gezginin-sarkisi/2026-12-06",
       "radio_id": "acikradyo",
@@ -760,6 +892,18 @@
       "aired_at": "2026-12-02",
       "track_count": 1
     },
+    "acikradyo/egenin-koprusu/2026-12-13": {
+      "episode_id": "acikradyo/egenin-koprusu/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1811,
+      "program_slug": "egenin-koprusu",
+      "program_name": "Ege'nin Köprüsü",
+      "program_start_time": "19:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 5
+    },
     "acikradyo/eclectic-dreams/2026-12-11": {
       "episode_id": "acikradyo/eclectic-dreams/2026-12-11",
       "radio_id": "acikradyo",
@@ -843,6 +987,18 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 4
+    },
+    "acikradyo/dilden-dile-titresimler/2026-12-13": {
+      "episode_id": "acikradyo/dilden-dile-titresimler/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1806,
+      "program_slug": "dilden-dile-titresimler",
+      "program_name": "Dilden Dile Titreşimler",
+      "program_start_time": "14:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 3
     },
     "acikradyo/dilden-dile-titresimler/2026-12-06": {
       "episode_id": "acikradyo/dilden-dile-titresimler/2026-12-06",
@@ -928,6 +1084,18 @@
       "aired_at": "2026-12-03",
       "track_count": 2
     },
+    "acikradyo/come-sunday/2026-12-13": {
+      "episode_id": "acikradyo/come-sunday/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1800,
+      "program_slug": "come-sunday",
+      "program_name": "Come Sunday",
+      "program_start_time": "09:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 8
+    },
     "acikradyo/come-sunday/2026-12-06": {
       "episode_id": "acikradyo/come-sunday/2026-12-06",
       "radio_id": "acikradyo",
@@ -964,6 +1132,18 @@
       "aired_at": "2026-12-05",
       "track_count": 11
     },
+    "acikradyo/botanitopya/2026-12-13": {
+      "episode_id": "acikradyo/botanitopya/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1802,
+      "program_slug": "botanitopya",
+      "program_name": "Botanitopya",
+      "program_start_time": "10:30",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 5
+    },
     "acikradyo/botanitopya/2026-12-06": {
       "episode_id": "acikradyo/botanitopya/2026-12-06",
       "radio_id": "acikradyo",
@@ -975,6 +1155,18 @@
       "date": "2026-12-06",
       "aired_at": "2026-12-06",
       "track_count": 7
+    },
+    "acikradyo/bir-varmis-hic-yokmus/2026-12-13": {
+      "episode_id": "acikradyo/bir-varmis-hic-yokmus/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1801,
+      "program_slug": "bir-varmis-hic-yokmus",
+      "program_name": "Bir Varmış, Hiç Yokmuş",
+      "program_start_time": "10:00",
+      "recording_start_offset_sec": 360.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 1
     },
     "acikradyo/bir-varmis-hic-yokmus/2026-12-06": {
       "episode_id": "acikradyo/bir-varmis-hic-yokmus/2026-12-06",
@@ -1011,6 +1203,18 @@
       "date": "2026-12-10",
       "aired_at": "2026-12-10",
       "track_count": 5
+    },
+    "acikradyo/apacik-radyo-muzikleri/2026-12-13": {
+      "episode_id": "acikradyo/apacik-radyo-muzikleri/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1799,
+      "program_slug": "apacik-radyo-muzikleri",
+      "program_name": "Apaçık Radyo Müzikleri",
+      "program_start_time": "02:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 60
     },
     "acikradyo/apacik-radyo-muzikleri/2026-12-12": {
       "episode_id": "acikradyo/apacik-radyo-muzikleri/2026-12-12",
@@ -1204,6 +1408,18 @@
       "aired_at": "2026-12-09",
       "track_count": 7
     },
+    "acikradyo/agora/2026-12-13": {
+      "episode_id": "acikradyo/agora/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1804,
+      "program_slug": "agora",
+      "program_name": "Agora",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 3
+    },
     "acikradyo/agora/2026-12-06": {
       "episode_id": "acikradyo/agora/2026-12-06",
       "radio_id": "acikradyo",
@@ -1215,6 +1431,18 @@
       "date": "2026-12-06",
       "aired_at": "2026-12-06",
       "track_count": 9
+    },
+    "acikradyo/afrikon/2026-12-13": {
+      "episode_id": "acikradyo/afrikon/2026-12-13",
+      "radio_id": "acikradyo",
+      "program_id": 1812,
+      "program_slug": "afrikon",
+      "program_name": "Afrikon",
+      "program_start_time": "20:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-13",
+      "aired_at": "2026-12-13",
+      "track_count": 5
     },
     "acikradyo/adagiodan-prestoya/2026-12-11": {
       "episode_id": "acikradyo/adagiodan-prestoya/2026-12-11",
