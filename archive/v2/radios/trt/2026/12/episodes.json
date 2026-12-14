@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T20:39:58.957023+00:00",
+  "generated_at": "2026-12-14T23:58:46.821303+00:00",
   "radio_id": "trt",
   "month": "2026-12",
   "episodes": {
@@ -364,6 +364,30 @@
       "aired_at": "2026-12-03",
       "track_count": 4
     },
+    "trt/pop-studyosu/2026-12-14": {
+      "episode_id": "trt/pop-studyosu/2026-12-14",
+      "radio_id": "trt",
+      "program_id": -1284,
+      "program_slug": "pop-studyosu",
+      "program_name": "Pop Stüdyosu",
+      "program_start_time": "21:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-14",
+      "aired_at": "2026-12-14",
+      "track_count": 14
+    },
+    "trt/pop-durock/2026-12-14": {
+      "episode_id": "trt/pop-durock/2026-12-14",
+      "radio_id": "trt",
+      "program_id": 147,
+      "program_slug": "pop-durock",
+      "program_name": "Pop Durock",
+      "program_start_time": "18:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-14",
+      "aired_at": "2026-12-14",
+      "track_count": 16
+    },
     "trt/pop-durock/2026-12-11": {
       "episode_id": "trt/pop-durock/2026-12-11",
       "radio_id": "trt",
@@ -627,6 +651,42 @@
       "date": "2026-12-04",
       "aired_at": "2026-12-04",
       "track_count": 1
+    },
+    "trt/klang/2026-12-14": {
+      "episode_id": "trt/klang/2026-12-14",
+      "radio_id": "trt",
+      "program_id": 1646,
+      "program_slug": "klang",
+      "program_name": "Klang",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-14",
+      "aired_at": "2026-12-14",
+      "track_count": 0
+    },
+    "trt/kitapligimdaki-muzik/2026-12-14": {
+      "episode_id": "trt/kitapligimdaki-muzik/2026-12-14",
+      "radio_id": "trt",
+      "program_id": -12097,
+      "program_slug": "kitapligimdaki-muzik",
+      "program_name": "Kitaplığımdaki Müzik",
+      "program_start_time": "16:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-14",
+      "aired_at": "2026-12-14",
+      "track_count": 3
+    },
+    "trt/incelikler-atlasi/2026-12-14": {
+      "episode_id": "trt/incelikler-atlasi/2026-12-14",
+      "radio_id": "trt",
+      "program_id": -85389,
+      "program_slug": "incelikler-atlasi",
+      "program_name": "İncelikler Atlası",
+      "program_start_time": "20:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-14",
+      "aired_at": "2026-12-14",
+      "track_count": 9
     },
     "trt/ileri-frekans/2026-12-11": {
       "episode_id": "trt/ileri-frekans/2026-12-11",
@@ -1072,6 +1132,18 @@
       "aired_at": "2026-12-02",
       "track_count": 5
     },
+    "trt/duslerin-notalari/2026-12-14": {
+      "episode_id": "trt/duslerin-notalari/2026-12-14",
+      "radio_id": "trt",
+      "program_id": -34888,
+      "program_slug": "duslerin-notalari",
+      "program_name": "Düşlerin Notaları",
+      "program_start_time": "22:05",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-14",
+      "aired_at": "2026-12-14",
+      "track_count": 5
+    },
     "trt/dunyanin-cazi/2026-12-08": {
       "episode_id": "trt/dunyanin-cazi/2026-12-08",
       "radio_id": "trt",
@@ -1228,6 +1300,18 @@
       "aired_at": "2026-12-10",
       "track_count": 6
     },
+    "trt/caz-ekspres/2026-12-14": {
+      "episode_id": "trt/caz-ekspres/2026-12-14",
+      "radio_id": "trt",
+      "program_id": -75102,
+      "program_slug": "caz-ekspres",
+      "program_name": "Caz Ekspres",
+      "program_start_time": "23:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-14",
+      "aired_at": "2026-12-14",
+      "track_count": 3
+    },
     "trt/caz-almanak/2026-12-09": {
       "episode_id": "trt/caz-almanak/2026-12-09",
       "radio_id": "trt",
@@ -1311,6 +1395,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 1
+    },
+    "trt/baska-yollar/2026-12-14": {
+      "episode_id": "trt/baska-yollar/2026-12-14",
+      "radio_id": "trt",
+      "program_id": -40775,
+      "program_slug": "baska-yollar",
+      "program_name": "Başka Yollar",
+      "program_start_time": "19:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-14",
+      "aired_at": "2026-12-14",
+      "track_count": 11
     },
     "trt/barok-saati/2026-12-05": {
       "episode_id": "trt/barok-saati/2026-12-05",
