@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T01:46:36.366012+00:00",
+  "generated_at": "2026-12-16T16:31:05.993049+00:00",
   "radio_id": "show",
   "month": "2026-12",
   "episodes": {
@@ -15,6 +15,18 @@
       "date": "2026-12-14",
       "aired_at": "2026-12-14",
       "track_count": 34
+    },
+    "show/show-radyoda-yeni-gun/2026-12-16": {
+      "episode_id": "show/show-radyoda-yeni-gun/2026-12-16",
+      "radio_id": "show",
+      "program_id": 12558,
+      "program_slug": "show-radyoda-yeni-gun",
+      "program_name": "Show Radyo'da Yeni Gün",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-16",
+      "aired_at": "2026-12-16",
+      "track_count": 31
     },
     "show/show-radyoda-yeni-gun/2026-12-11": {
       "episode_id": "show/show-radyoda-yeni-gun/2026-12-11",
@@ -182,7 +194,7 @@
       "recording_start_offset_sec": 60.0,
       "date": "2026-12-16",
       "aired_at": "2026-12-16",
-      "track_count": 110
+      "track_count": 168
     },
     "show/muzik-show/2026-12-14": {
       "episode_id": "show/muzik-show/2026-12-14",
@@ -364,6 +376,18 @@
       "aired_at": "2026-12-05",
       "track_count": 48
     },
+    "show/hit-muzik/2026-12-16": {
+      "episode_id": "show/hit-muzik/2026-12-16",
+      "radio_id": "show",
+      "program_id": 12561,
+      "program_slug": "hit-muzik",
+      "program_name": "Hit Müzik",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-16",
+      "aired_at": "2026-12-16",
+      "track_count": 64
+    },
     "show/hit-muzik/2026-12-14": {
       "episode_id": "show/hit-muzik/2026-12-14",
       "radio_id": "show",
@@ -484,6 +508,18 @@
       "aired_at": "2026-12-04",
       "track_count": 12
     },
+    "show/gunun-en-iyileri/2026-12-16": {
+      "episode_id": "show/gunun-en-iyileri/2026-12-16",
+      "radio_id": "show",
+      "program_id": 12560,
+      "program_slug": "gunun-en-iyileri",
+      "program_name": "Günün En İyileri",
+      "program_start_time": "14:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-16",
+      "aired_at": "2026-12-16",
+      "track_count": 24
+    },
     "show/gunun-en-iyileri/2026-12-14": {
       "episode_id": "show/gunun-en-iyileri/2026-12-14",
       "radio_id": "show",
@@ -555,6 +591,18 @@
       "date": "2026-12-12",
       "aired_at": "2026-12-12",
       "track_count": 550
+    },
+    "show/ariza-show/2026-12-16": {
+      "episode_id": "show/ariza-show/2026-12-16",
+      "radio_id": "show",
+      "program_id": 12562,
+      "program_slug": "ariza-show",
+      "program_name": "Arıza Show",
+      "program_start_time": "18:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-16",
+      "aired_at": "2026-12-16",
+      "track_count": 21
     },
     "show/ariza-show/2026-12-14": {
       "episode_id": "show/ariza-show/2026-12-14",

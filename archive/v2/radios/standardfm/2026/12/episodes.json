@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T01:46:36.366012+00:00",
+  "generated_at": "2026-12-16T16:31:05.993049+00:00",
   "radio_id": "standardfm",
   "month": "2026-12",
   "episodes": {
@@ -39,6 +39,18 @@
       "date": "2026-12-14",
       "aired_at": "2026-12-14",
       "track_count": 52
+    },
+    "standardfm/oglen-klasikleri---duzenleyen-malik-avunduk/2026-12-16": {
+      "episode_id": "standardfm/oglen-klasikleri---duzenleyen-malik-avunduk/2026-12-16",
+      "radio_id": "standardfm",
+      "program_id": 1607,
+      "program_slug": "oglen-klasikleri---duzenleyen-malik-avunduk",
+      "program_name": "Öğlen Klasikleri - Düzenleyen: Malik Avunduk",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-16",
+      "aired_at": "2026-12-16",
+      "track_count": 76
     },
     "standardfm/oglen-klasikleri---duzenleyen-malik-avunduk/2026-12-14": {
       "episode_id": "standardfm/oglen-klasikleri---duzenleyen-malik-avunduk/2026-12-14",
@@ -135,6 +147,18 @@
       "date": "2026-12-14",
       "aired_at": "2026-12-14",
       "track_count": 9
+    },
+    "standardfm/klasik-muzik/2026-12-16": {
+      "episode_id": "standardfm/klasik-muzik/2026-12-16",
+      "radio_id": "standardfm",
+      "program_id": 1606,
+      "program_slug": "klasik-muzik",
+      "program_name": "Klasik Müzik",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-16",
+      "aired_at": "2026-12-16",
+      "track_count": 45
     },
     "standardfm/klasik-muzik/2026-12-14": {
       "episode_id": "standardfm/klasik-muzik/2026-12-14",
@@ -326,7 +350,7 @@
       "recording_start_offset_sec": 60.0,
       "date": "2026-12-16",
       "aired_at": "2026-12-16",
-      "track_count": 59
+      "track_count": 80
     },
     "standardfm/gece-yayini/2026-12-14": {
       "episode_id": "standardfm/gece-yayini/2026-12-14",
@@ -495,6 +519,18 @@
       "date": "2026-12-13",
       "aired_at": "2026-12-13",
       "track_count": 6
+    },
+    "standardfm/aksam-nesriyati/2026-12-16": {
+      "episode_id": "standardfm/aksam-nesriyati/2026-12-16",
+      "radio_id": "standardfm",
+      "program_id": 1608,
+      "program_slug": "aksam-nesriyati",
+      "program_name": "Akşam Neşriyatı",
+      "program_start_time": "17:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-16",
+      "aired_at": "2026-12-16",
+      "track_count": 33
     },
     "standardfm/aksam-nesriyati/2026-12-14": {
       "episode_id": "standardfm/aksam-nesriyati/2026-12-14",
