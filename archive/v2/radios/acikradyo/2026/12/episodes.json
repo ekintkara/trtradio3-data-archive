@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T23:58:46.821303+00:00",
+  "generated_at": "2026-12-16T01:46:36.366012+00:00",
   "radio_id": "acikradyo",
   "month": "2026-12",
   "episodes": {
@@ -724,6 +724,18 @@
       "aired_at": "2026-12-07",
       "track_count": 1
     },
+    "acikradyo/kes-bic/2026-12-16": {
+      "episode_id": "acikradyo/kes-bic/2026-12-16",
+      "radio_id": "acikradyo",
+      "program_id": 1714,
+      "program_slug": "kes-bic",
+      "program_name": "Kes / Biç",
+      "program_start_time": "01:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-16",
+      "aired_at": "2026-12-16",
+      "track_count": 15
+    },
     "acikradyo/kes-bic/2026-12-09": {
       "episode_id": "acikradyo/kes-bic/2026-12-09",
       "radio_id": "acikradyo",
@@ -999,6 +1011,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 13
+    },
+    "acikradyo/egzotik-yeralti/2026-12-16": {
+      "episode_id": "acikradyo/egzotik-yeralti/2026-12-16",
+      "radio_id": "acikradyo",
+      "program_id": 1713,
+      "program_slug": "egzotik-yeralti",
+      "program_name": "Egzotik Yeraltı",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-16",
+      "aired_at": "2026-12-16",
+      "track_count": 7
     },
     "acikradyo/egzotik-yeralti/2026-12-09": {
       "episode_id": "acikradyo/egzotik-yeralti/2026-12-09",
@@ -1407,6 +1431,18 @@
       "date": "2026-12-10",
       "aired_at": "2026-12-10",
       "track_count": 5
+    },
+    "acikradyo/apacik-radyo-muzikleri/2026-12-16": {
+      "episode_id": "acikradyo/apacik-radyo-muzikleri/2026-12-16",
+      "radio_id": "acikradyo",
+      "program_id": 1715,
+      "program_slug": "apacik-radyo-muzikleri",
+      "program_name": "Apaçık Radyo Müzikleri",
+      "program_start_time": "02:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-16",
+      "aired_at": "2026-12-16",
+      "track_count": 37
     },
     "acikradyo/apacik-radyo-muzikleri/2026-12-14": {
       "episode_id": "acikradyo/apacik-radyo-muzikleri/2026-12-14",
