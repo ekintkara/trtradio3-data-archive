@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T12:08:11.075506+00:00",
+  "generated_at": "2026-12-18T11:49:12.718008+00:00",
   "radio_id": "radyoodtu",
   "month": "2026-12",
   "episodes": {
@@ -400,6 +400,18 @@
       "aired_at": "2026-12-04",
       "track_count": 31
     },
+    "radyoodtu/maximum-gencin-sundugu-40-haramiler-tekrar/2026-12-18": {
+      "episode_id": "radyoodtu/maximum-gencin-sundugu-40-haramiler-tekrar/2026-12-18",
+      "radio_id": "radyoodtu",
+      "program_id": 54,
+      "program_slug": "maximum-gencin-sundugu-40-haramiler-tekrar",
+      "program_name": "Maximum Genç'in Sunduğu 40 Haramiler (Tekrar)",
+      "program_start_time": "14:00",
+      "recording_start_offset_sec": 300.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 13
+    },
     "radyoodtu/maximum-gencin-sundugu-40-haramiler-tekrar/2026-12-11": {
       "episode_id": "radyoodtu/maximum-gencin-sundugu-40-haramiler-tekrar/2026-12-11",
       "radio_id": "radyoodtu",
@@ -579,6 +591,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 19
+    },
+    "radyoodtu/gunes-gozlugu/2026-12-18": {
+      "episode_id": "radyoodtu/gunes-gozlugu/2026-12-18",
+      "radio_id": "radyoodtu",
+      "program_id": 6,
+      "program_slug": "gunes-gozlugu",
+      "program_name": "Güneş Gözlüğü",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 126
     },
     "radyoodtu/gunes-gozlugu/2026-12-17": {
       "episode_id": "radyoodtu/gunes-gozlugu/2026-12-17",
@@ -831,6 +855,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 21
+    },
+    "radyoodtu/bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci/2026-12-18": {
+      "episode_id": "radyoodtu/bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci/2026-12-18",
+      "radio_id": "radyoodtu",
+      "program_id": 76,
+      "program_slug": "bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci",
+      "program_name": "Bazıları Sinema Sever (Ege Yıldızhan ve Çınar Taşcı)",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 15
     },
     "radyoodtu/bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci/2026-12-11": {
       "episode_id": "radyoodtu/bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci/2026-12-11",

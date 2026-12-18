@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T12:08:11.075506+00:00",
+  "generated_at": "2026-12-18T11:49:12.718008+00:00",
   "radio_id": "show",
   "month": "2026-12",
   "episodes": {
@@ -14,6 +14,18 @@
       "recording_start_offset_sec": 0.0,
       "date": "2026-12-14",
       "aired_at": "2026-12-14",
+      "track_count": 34
+    },
+    "show/show-radyoda-yeni-gun/2026-12-18": {
+      "episode_id": "show/show-radyoda-yeni-gun/2026-12-18",
+      "radio_id": "show",
+      "program_id": 13074,
+      "program_slug": "show-radyoda-yeni-gun",
+      "program_name": "Show Radyo'da Yeni Gün",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
       "track_count": 34
     },
     "show/show-radyoda-yeni-gun/2026-12-17": {
@@ -195,6 +207,18 @@
       "date": "2026-12-08",
       "aired_at": "2026-12-08",
       "track_count": 10
+    },
+    "show/muzik-show/2026-12-18": {
+      "episode_id": "show/muzik-show/2026-12-18",
+      "radio_id": "show",
+      "program_id": 13073,
+      "program_slug": "muzik-show",
+      "program_name": "Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 161
     },
     "show/muzik-show/2026-12-17": {
       "episode_id": "show/muzik-show/2026-12-17",
@@ -400,6 +424,18 @@
       "aired_at": "2026-12-05",
       "track_count": 48
     },
+    "show/hit-muzik/2026-12-18": {
+      "episode_id": "show/hit-muzik/2026-12-18",
+      "radio_id": "show",
+      "program_id": 13075,
+      "program_slug": "hit-muzik",
+      "program_name": "Hit Müzik",
+      "program_start_time": "09:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 105
+    },
     "show/hit-muzik/2026-12-17": {
       "episode_id": "show/hit-muzik/2026-12-17",
       "radio_id": "show",
@@ -543,6 +579,18 @@
       "date": "2026-12-04",
       "aired_at": "2026-12-04",
       "track_count": 12
+    },
+    "show/gunun-en-iyileri/2026-12-18": {
+      "episode_id": "show/gunun-en-iyileri/2026-12-18",
+      "radio_id": "show",
+      "program_id": 13076,
+      "program_slug": "gunun-en-iyileri",
+      "program_name": "Günün En İyileri",
+      "program_start_time": "14:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 21
     },
     "show/gunun-en-iyileri/2026-12-17": {
       "episode_id": "show/gunun-en-iyileri/2026-12-17",

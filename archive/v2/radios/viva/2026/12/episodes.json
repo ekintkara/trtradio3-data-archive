@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T12:08:11.075506+00:00",
+  "generated_at": "2026-12-18T11:49:12.718008+00:00",
   "radio_id": "viva",
   "month": "2026-12",
   "episodes": {
+    "viva/vural-ozkan-konusuyor/2026-12-18": {
+      "episode_id": "viva/vural-ozkan-konusuyor/2026-12-18",
+      "radio_id": "viva",
+      "program_id": 13082,
+      "program_slug": "vural-ozkan-konusuyor",
+      "program_name": "Vural Özkan Konuşuyor",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 37
+    },
     "viva/vural-ozkan-konusuyor/2026-12-17": {
       "episode_id": "viva/vural-ozkan-konusuyor/2026-12-17",
       "radio_id": "viva",
@@ -123,6 +135,18 @@
       "date": "2026-12-06",
       "aired_at": "2026-12-06",
       "track_count": 25
+    },
+    "viva/turkce-muzigin-keyfi/2026-12-18": {
+      "episode_id": "viva/turkce-muzigin-keyfi/2026-12-18",
+      "radio_id": "viva",
+      "program_id": 13083,
+      "program_slug": "turkce-muzigin-keyfi",
+      "program_name": "Türkçe Müziğin Keyfi",
+      "program_start_time": "09:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 122
     },
     "viva/turkce-muzigin-keyfi/2026-12-17": {
       "episode_id": "viva/turkce-muzigin-keyfi/2026-12-17",
@@ -351,6 +375,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 21
+    },
+    "viva/muzik-viva/2026-12-18": {
+      "episode_id": "viva/muzik-viva/2026-12-18",
+      "radio_id": "viva",
+      "program_id": 13081,
+      "program_slug": "muzik-viva",
+      "program_name": "Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 151
     },
     "viva/muzik-viva/2026-12-17": {
       "episode_id": "viva/muzik-viva/2026-12-17",

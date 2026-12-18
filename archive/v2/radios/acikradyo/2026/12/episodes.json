@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T12:08:11.075506+00:00",
+  "generated_at": "2026-12-18T11:49:12.718008+00:00",
   "radio_id": "acikradyo",
   "month": "2026-12",
   "episodes": {
@@ -50,6 +50,18 @@
       "recording_start_offset_sec": 0.0,
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
+      "track_count": 2
+    },
+    "acikradyo/yeryuzu-tanigi/2026-12-18": {
+      "episode_id": "acikradyo/yeryuzu-tanigi/2026-12-18",
+      "radio_id": "acikradyo",
+      "program_id": 1764,
+      "program_slug": "yeryuzu-tanigi",
+      "program_name": "Yeryüzü Tanığı",
+      "program_start_time": "10:30",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
       "track_count": 2
     },
     "acikradyo/yeryuzu-tanigi/2026-12-11": {
@@ -232,6 +244,18 @@
       "aired_at": "2026-12-11",
       "track_count": 10
     },
+    "acikradyo/sevgili-gunluk/2026-12-18": {
+      "episode_id": "acikradyo/sevgili-gunluk/2026-12-18",
+      "radio_id": "acikradyo",
+      "program_id": 1763,
+      "program_slug": "sevgili-gunluk",
+      "program_name": "Sevgili Günlük",
+      "program_start_time": "10:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 3
+    },
     "acikradyo/sevgili-gunluk/2026-12-17": {
       "episode_id": "acikradyo/sevgili-gunluk/2026-12-17",
       "radio_id": "acikradyo",
@@ -375,6 +399,18 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 1
+    },
+    "acikradyo/sabahlik/2026-12-18": {
+      "episode_id": "acikradyo/sabahlik/2026-12-18",
+      "radio_id": "acikradyo",
+      "program_id": 1761,
+      "program_slug": "sabahlik",
+      "program_name": "Sabahlık",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 19
     },
     "acikradyo/sabahlik/2026-12-17": {
       "episode_id": "acikradyo/sabahlik/2026-12-17",
@@ -531,6 +567,18 @@
       "date": "2026-12-14",
       "aired_at": "2026-12-14",
       "track_count": 11
+    },
+    "acikradyo/once-saglik/2026-12-18": {
+      "episode_id": "acikradyo/once-saglik/2026-12-18",
+      "radio_id": "acikradyo",
+      "program_id": 1767,
+      "program_slug": "once-saglik",
+      "program_name": "Önce Sağlık",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 6
     },
     "acikradyo/once-saglik/2026-12-11": {
       "episode_id": "acikradyo/once-saglik/2026-12-11",
@@ -711,6 +759,18 @@
       "date": "2026-12-11",
       "aired_at": "2026-12-11",
       "track_count": 13
+    },
+    "acikradyo/metalyer/2026-12-18": {
+      "episode_id": "acikradyo/metalyer/2026-12-18",
+      "radio_id": "acikradyo",
+      "program_id": 1757,
+      "program_slug": "metalyer",
+      "program_name": "Metalyer",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 12
     },
     "acikradyo/metalyer/2026-12-11": {
       "episode_id": "acikradyo/metalyer/2026-12-11",
@@ -904,6 +964,18 @@
       "aired_at": "2026-12-10",
       "track_count": 3
     },
+    "acikradyo/hikayenin-her-hali/2026-12-18": {
+      "episode_id": "acikradyo/hikayenin-her-hali/2026-12-18",
+      "radio_id": "acikradyo",
+      "program_id": 1765,
+      "program_slug": "hikayenin-her-hali",
+      "program_name": "Hikâyenin Her Hali",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 7
+    },
     "acikradyo/hikayenin-her-hali/2026-12-11": {
       "episode_id": "acikradyo/hikayenin-her-hali/2026-12-11",
       "radio_id": "acikradyo",
@@ -915,6 +987,18 @@
       "date": "2026-12-11",
       "aired_at": "2026-12-11",
       "track_count": 6
+    },
+    "acikradyo/headroom/2026-12-18": {
+      "episode_id": "acikradyo/headroom/2026-12-18",
+      "radio_id": "acikradyo",
+      "program_id": 1766,
+      "program_slug": "headroom",
+      "program_name": "Headroom",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 11
     },
     "acikradyo/headroom/2026-12-11": {
       "episode_id": "acikradyo/headroom/2026-12-11",
@@ -1228,6 +1312,18 @@
       "aired_at": "2026-12-13",
       "track_count": 5
     },
+    "acikradyo/eclectic-dreams/2026-12-18": {
+      "episode_id": "acikradyo/eclectic-dreams/2026-12-18",
+      "radio_id": "acikradyo",
+      "program_id": 1758,
+      "program_slug": "eclectic-dreams",
+      "program_name": "Eclectic Dreams",
+      "program_start_time": "01:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 5
+    },
     "acikradyo/eclectic-dreams/2026-12-11": {
       "episode_id": "acikradyo/eclectic-dreams/2026-12-11",
       "radio_id": "acikradyo",
@@ -1371,6 +1467,18 @@
       "date": "2026-12-06",
       "aired_at": "2026-12-06",
       "track_count": 8
+    },
+    "acikradyo/democracy-now/2026-12-18": {
+      "episode_id": "acikradyo/democracy-now/2026-12-18",
+      "radio_id": "acikradyo",
+      "program_id": 1760,
+      "program_slug": "democracy-now",
+      "program_name": "Democracy Now!",
+      "program_start_time": "06:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 4
     },
     "acikradyo/democracy-now/2026-12-17": {
       "episode_id": "acikradyo/democracy-now/2026-12-17",
@@ -1635,6 +1743,18 @@
       "date": "2026-12-10",
       "aired_at": "2026-12-10",
       "track_count": 5
+    },
+    "acikradyo/apacik-radyo-muzikleri/2026-12-18": {
+      "episode_id": "acikradyo/apacik-radyo-muzikleri/2026-12-18",
+      "radio_id": "acikradyo",
+      "program_id": 1759,
+      "program_slug": "apacik-radyo-muzikleri",
+      "program_name": "Apaçık Radyo Müzikleri",
+      "program_start_time": "02:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 40
     },
     "acikradyo/apacik-radyo-muzikleri/2026-12-17": {
       "episode_id": "acikradyo/apacik-radyo-muzikleri/2026-12-17",
@@ -2019,6 +2139,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 11
+    },
+    "acikradyo/acik-gazete/2026-12-18": {
+      "episode_id": "acikradyo/acik-gazete/2026-12-18",
+      "radio_id": "acikradyo",
+      "program_id": 1762,
+      "program_slug": "acik-gazete",
+      "program_name": "Açık Gazete",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-18",
+      "aired_at": "2026-12-18",
+      "track_count": 15
     },
     "acikradyo/acik-gazete/2026-12-14": {
       "episode_id": "acikradyo/acik-gazete/2026-12-14",
