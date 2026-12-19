@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T11:49:12.718008+00:00",
+  "generated_at": "2026-12-19T11:16:37.928344+00:00",
   "radio_id": "radyoodtu",
   "month": "2026-12",
   "episodes": {
@@ -436,6 +436,18 @@
       "aired_at": "2026-12-10",
       "track_count": 13
     },
+    "radyoodtu/latin-estetik-guven-gunes/2026-12-19": {
+      "episode_id": "radyoodtu/latin-estetik-guven-gunes/2026-12-19",
+      "radio_id": "radyoodtu",
+      "program_id": 61,
+      "program_slug": "latin-estetik-guven-gunes",
+      "program_name": "Latin Estetik (Güven Güneş)",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-19",
+      "aired_at": "2026-12-19",
+      "track_count": 7
+    },
     "radyoodtu/latin-estetik-guven-gunes/2026-12-12": {
       "episode_id": "radyoodtu/latin-estetik-guven-gunes/2026-12-12",
       "radio_id": "radyoodtu",
@@ -591,6 +603,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 19
+    },
+    "radyoodtu/gunes-gozlugu/2026-12-19": {
+      "episode_id": "radyoodtu/gunes-gozlugu/2026-12-19",
+      "radio_id": "radyoodtu",
+      "program_id": 7,
+      "program_slug": "gunes-gozlugu",
+      "program_name": "Güneş Gözlüğü",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-19",
+      "aired_at": "2026-12-19",
+      "track_count": 129
     },
     "radyoodtu/gunes-gozlugu/2026-12-18": {
       "episode_id": "radyoodtu/gunes-gozlugu/2026-12-18",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T11:49:12.718008+00:00",
+  "generated_at": "2026-12-19T11:16:37.928344+00:00",
   "radio_id": "alemfm",
   "month": "2026-12",
   "episodes": {
@@ -351,6 +351,18 @@
       "date": "2026-12-08",
       "aired_at": "2026-12-08",
       "track_count": 11
+    },
+    "alemfm/canli-yayin-alemfm/2026-12-19": {
+      "episode_id": "alemfm/canli-yayin-alemfm/2026-12-19",
+      "radio_id": "alemfm",
+      "program_id": 7292,
+      "program_slug": "canli-yayin-alemfm",
+      "program_name": "Canlı Yayın",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-19",
+      "aired_at": "2026-12-19",
+      "track_count": 209
     },
     "alemfm/canli-yayin-alemfm/2026-12-12": {
       "episode_id": "alemfm/canli-yayin-alemfm/2026-12-12",
