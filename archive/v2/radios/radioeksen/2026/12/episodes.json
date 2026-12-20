@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T11:16:37.928344+00:00",
+  "generated_at": "2026-12-20T11:25:59.599148+00:00",
   "radio_id": "radioeksen",
   "month": "2026-12",
   "episodes": {
@@ -15,6 +15,18 @@
       "date": "2026-12-12",
       "aired_at": "2026-12-12",
       "track_count": 11
+    },
+    "radioeksen/radyo-eksen--oldies/2026-12-20": {
+      "episode_id": "radioeksen/radyo-eksen--oldies/2026-12-20",
+      "radio_id": "radioeksen",
+      "program_id": 1642,
+      "program_slug": "radyo-eksen--oldies",
+      "program_name": "RADYO EKSEN -OLDIES",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-20",
+      "aired_at": "2026-12-20",
+      "track_count": 48
     },
     "radioeksen/radyo-eksen--oldies/2026-12-19": {
       "episode_id": "radioeksen/radyo-eksen--oldies/2026-12-19",
@@ -99,6 +111,18 @@
       "date": "2026-12-11",
       "aired_at": "2026-12-11",
       "track_count": 2
+    },
+    "radioeksen/guven-yildiz--trio/2026-12-20": {
+      "episode_id": "radioeksen/guven-yildiz--trio/2026-12-20",
+      "radio_id": "radioeksen",
+      "program_id": -90435,
+      "program_slug": "guven-yildiz--trio",
+      "program_name": "GÜVEN YILDIZ -TRIO",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-20",
+      "aired_at": "2026-12-20",
+      "track_count": 12
     },
     "radioeksen/guven-yildiz--trio/2026-12-13": {
       "episode_id": "radioeksen/guven-yildiz--trio/2026-12-13",
@@ -411,6 +435,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 25
+    },
+    "radioeksen/eksen-muzik/2026-12-20": {
+      "episode_id": "radioeksen/eksen-muzik/2026-12-20",
+      "radio_id": "radioeksen",
+      "program_id": -47869,
+      "program_slug": "eksen-muzik",
+      "program_name": "Eksen Müzik",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-20",
+      "aired_at": "2026-12-20",
+      "track_count": 38
     },
     "radioeksen/eksen-muzik/2026-12-19": {
       "episode_id": "radioeksen/eksen-muzik/2026-12-19",

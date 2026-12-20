@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T11:16:37.928344+00:00",
+  "generated_at": "2026-12-20T11:25:59.599148+00:00",
   "radio_id": "radyoodtu",
   "month": "2026-12",
   "episodes": {
@@ -27,6 +27,18 @@
       "date": "2026-12-10",
       "aired_at": "2026-12-10",
       "track_count": 20
+    },
+    "radyoodtu/ogle-tatili/2026-12-20": {
+      "episode_id": "radyoodtu/ogle-tatili/2026-12-20",
+      "radio_id": "radyoodtu",
+      "program_id": 23,
+      "program_slug": "ogle-tatili",
+      "program_name": "Öğle Tatili",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-20",
+      "aired_at": "2026-12-20",
+      "track_count": 17
     },
     "radyoodtu/ogle-tatili/2026-12-17": {
       "episode_id": "radyoodtu/ogle-tatili/2026-12-17",
@@ -124,6 +136,18 @@
       "aired_at": "2026-12-06",
       "track_count": 19
     },
+    "radyoodtu/ogle-sonrasi-kusagi/2026-12-20": {
+      "episode_id": "radyoodtu/ogle-sonrasi-kusagi/2026-12-20",
+      "radio_id": "radyoodtu",
+      "program_id": 28,
+      "program_slug": "ogle-sonrasi-kusagi",
+      "program_name": "Öğle Sonrası Kuşağı",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-20",
+      "aired_at": "2026-12-20",
+      "track_count": 22
+    },
     "radyoodtu/ogle-sonrasi-kusagi/2026-12-16": {
       "episode_id": "radyoodtu/ogle-sonrasi-kusagi/2026-12-16",
       "radio_id": "radyoodtu",
@@ -184,6 +208,18 @@
       "aired_at": "2026-12-08",
       "track_count": 75
     },
+    "radyoodtu/ofis-kackini/2026-12-20": {
+      "episode_id": "radyoodtu/ofis-kackini/2026-12-20",
+      "radio_id": "radyoodtu",
+      "program_id": 18,
+      "program_slug": "ofis-kackini",
+      "program_name": "Ofis Kaçkını",
+      "program_start_time": "10:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-20",
+      "aired_at": "2026-12-20",
+      "track_count": 26
+    },
     "radyoodtu/ofis-kackini/2026-12-14": {
       "episode_id": "radyoodtu/ofis-kackini/2026-12-14",
       "radio_id": "radyoodtu",
@@ -231,6 +267,18 @@
       "date": "2026-12-06",
       "aired_at": "2026-12-06",
       "track_count": 34
+    },
+    "radyoodtu/odtu-gelistirme-vakfi-okullarinin-sundugu-sabah-rutini/2026-12-20": {
+      "episode_id": "radyoodtu/odtu-gelistirme-vakfi-okullarinin-sundugu-sabah-rutini/2026-12-20",
+      "radio_id": "radyoodtu",
+      "program_id": 13,
+      "program_slug": "odtu-gelistirme-vakfi-okullarinin-sundugu-sabah-rutini",
+      "program_name": "ODTÜ Geliştirme Vakfı Okulları'nın Sunduğu Sabah Rutini",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-20",
+      "aired_at": "2026-12-20",
+      "track_count": 30
     },
     "radyoodtu/odtu-gelistirme-vakfi-okullarinin-sundugu-sabah-rutini/2026-12-17": {
       "episode_id": "radyoodtu/odtu-gelistirme-vakfi-okullarinin-sundugu-sabah-rutini/2026-12-17",
@@ -496,6 +544,18 @@
       "aired_at": "2026-12-11",
       "track_count": 18
     },
+    "radyoodtu/ikinci-alarm/2026-12-20": {
+      "episode_id": "radyoodtu/ikinci-alarm/2026-12-20",
+      "radio_id": "radyoodtu",
+      "program_id": 8,
+      "program_slug": "ikinci-alarm",
+      "program_name": "İkinci Alarm",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-20",
+      "aired_at": "2026-12-20",
+      "track_count": 18
+    },
     "radyoodtu/ikinci-alarm/2026-12-17": {
       "episode_id": "radyoodtu/ikinci-alarm/2026-12-17",
       "radio_id": "radyoodtu",
@@ -603,6 +663,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 19
+    },
+    "radyoodtu/gunes-gozlugu/2026-12-20": {
+      "episode_id": "radyoodtu/gunes-gozlugu/2026-12-20",
+      "radio_id": "radyoodtu",
+      "program_id": 1,
+      "program_slug": "gunes-gozlugu",
+      "program_name": "Güneş Gözlüğü",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-20",
+      "aired_at": "2026-12-20",
+      "track_count": 113
     },
     "radyoodtu/gunes-gozlugu/2026-12-19": {
       "episode_id": "radyoodtu/gunes-gozlugu/2026-12-19",
