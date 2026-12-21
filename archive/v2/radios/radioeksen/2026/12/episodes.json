@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T11:25:59.599148+00:00",
+  "generated_at": "2026-12-21T13:53:09.890247+00:00",
   "radio_id": "radioeksen",
   "month": "2026-12",
   "episodes": {
@@ -148,6 +148,18 @@
       "aired_at": "2026-12-06",
       "track_count": 12
     },
+    "radioeksen/guven-yildiz--aksam-programi/2026-12-21": {
+      "episode_id": "radioeksen/guven-yildiz--aksam-programi/2026-12-21",
+      "radio_id": "radioeksen",
+      "program_id": -17291,
+      "program_slug": "guven-yildiz--aksam-programi",
+      "program_name": "GÜVEN YILDIZ -AKŞAM PROGRAMI",
+      "program_start_time": "16:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-21",
+      "aired_at": "2026-12-21",
+      "track_count": 13
+    },
     "radioeksen/guven-yildiz--aksam-programi/2026-12-16": {
       "episode_id": "radioeksen/guven-yildiz--aksam-programi/2026-12-16",
       "radio_id": "radioeksen",
@@ -207,6 +219,18 @@
       "date": "2026-12-08",
       "aired_at": "2026-12-08",
       "track_count": 54
+    },
+    "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-21": {
+      "episode_id": "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-21",
+      "radio_id": "radioeksen",
+      "program_id": -98516,
+      "program_slug": "gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi",
+      "program_name": "GÜLŞAH TURGUT -PARİBU ART'IN SUNDUĞU GÜN ORTASI PROGRAMI",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-21",
+      "aired_at": "2026-12-21",
+      "track_count": 41
     },
     "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-18": {
       "episode_id": "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-18",
@@ -315,6 +339,18 @@
       "date": "2026-12-12",
       "aired_at": "2026-12-12",
       "track_count": 1
+    },
+    "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-21": {
+      "episode_id": "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-21",
+      "radio_id": "radioeksen",
+      "program_id": -95510,
+      "program_slug": "gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu",
+      "program_name": "GÜLŞAH GÜRAY -POZİTİF MÜZİK'İN SUNDUĞU SABAH ŞOVU",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-21",
+      "aired_at": "2026-12-21",
+      "track_count": 45
     },
     "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-18": {
       "episode_id": "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-18",
@@ -435,6 +471,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 25
+    },
+    "radioeksen/eksen-muzik/2026-12-21": {
+      "episode_id": "radioeksen/eksen-muzik/2026-12-21",
+      "radio_id": "radioeksen",
+      "program_id": -42800,
+      "program_slug": "eksen-muzik",
+      "program_name": "Eksen Müzik",
+      "program_start_time": "10:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-21",
+      "aired_at": "2026-12-21",
+      "track_count": 42
     },
     "radioeksen/eksen-muzik/2026-12-20": {
       "episode_id": "radioeksen/eksen-muzik/2026-12-20",

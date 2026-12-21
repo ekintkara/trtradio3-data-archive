@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T11:25:59.599148+00:00",
+  "generated_at": "2026-12-21T13:53:09.890247+00:00",
   "radio_id": "trt",
   "month": "2026-12",
   "episodes": {
@@ -352,6 +352,18 @@
       "aired_at": "2026-12-05",
       "track_count": 7
     },
+    "trt/radyo-3-sabah/2026-12-21": {
+      "episode_id": "trt/radyo-3-sabah/2026-12-21",
+      "radio_id": "trt",
+      "program_id": -11373,
+      "program_slug": "radyo-3-sabah",
+      "program_name": "Radyo 3 Sabah",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-21",
+      "aired_at": "2026-12-21",
+      "track_count": 12
+    },
     "trt/radyo-3-sabah/2026-12-20": {
       "episode_id": "trt/radyo-3-sabah/2026-12-20",
       "radio_id": "trt",
@@ -639,6 +651,18 @@
       "date": "2026-12-08",
       "aired_at": "2026-12-08",
       "track_count": 0
+    },
+    "trt/piyano-forte/2026-12-21": {
+      "episode_id": "trt/piyano-forte/2026-12-21",
+      "radio_id": "trt",
+      "program_id": -22982,
+      "program_slug": "piyano-forte",
+      "program_name": "Piyano Forte",
+      "program_start_time": "09:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-21",
+      "aired_at": "2026-12-21",
+      "track_count": 10
     },
     "trt/pervane/2026-12-11": {
       "episode_id": "trt/pervane/2026-12-11",
@@ -988,6 +1012,18 @@
       "aired_at": "2026-12-04",
       "track_count": 1
     },
+    "trt/klasik-dunya/2026-12-21": {
+      "episode_id": "trt/klasik-dunya/2026-12-21",
+      "radio_id": "trt",
+      "program_id": -11595,
+      "program_slug": "klasik-dunya",
+      "program_name": "Klasik Dünya",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-21",
+      "aired_at": "2026-12-21",
+      "track_count": 7
+    },
     "trt/klang/2026-12-14": {
       "episode_id": "trt/klang/2026-12-14",
       "radio_id": "trt",
@@ -999,6 +1035,18 @@
       "date": "2026-12-14",
       "aired_at": "2026-12-14",
       "track_count": 0
+    },
+    "trt/kitapligimdaki-muzik/2026-12-21": {
+      "episode_id": "trt/kitapligimdaki-muzik/2026-12-21",
+      "radio_id": "trt",
+      "program_id": -12097,
+      "program_slug": "kitapligimdaki-muzik",
+      "program_name": "Kitaplığımdaki Müzik",
+      "program_start_time": "16:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-21",
+      "aired_at": "2026-12-21",
+      "track_count": 9
     },
     "trt/kitapligimdaki-muzik/2026-12-14": {
       "episode_id": "trt/kitapligimdaki-muzik/2026-12-14",
@@ -1155,6 +1203,18 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 3
+    },
+    "trt/gece-ve-muzik/2026-12-21": {
+      "episode_id": "trt/gece-ve-muzik/2026-12-21",
+      "radio_id": "trt",
+      "program_id": -12662,
+      "program_slug": "gece-ve-muzik",
+      "program_name": "Gece ve Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-21",
+      "aired_at": "2026-12-21",
+      "track_count": 11
     },
     "trt/gece-ve-muzik/2026-12-20": {
       "episode_id": "trt/gece-ve-muzik/2026-12-20",
@@ -1432,6 +1492,18 @@
       "aired_at": "2026-12-20",
       "track_count": 5
     },
+    "trt/ebu-euroclassic-notturno/2026-12-21": {
+      "episode_id": "trt/ebu-euroclassic-notturno/2026-12-21",
+      "radio_id": "trt",
+      "program_id": -2246,
+      "program_slug": "ebu-euroclassic-notturno",
+      "program_name": "Ebu Euroclassıc Notturno",
+      "program_start_time": "01:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-21",
+      "aired_at": "2026-12-21",
+      "track_count": 36
+    },
     "trt/ebu-euroclassic-notturno/2026-12-20": {
       "episode_id": "trt/ebu-euroclassic-notturno/2026-12-20",
       "radio_id": "trt",
@@ -1635,6 +1707,18 @@
       "date": "2026-12-02",
       "aired_at": "2026-12-02",
       "track_count": 5
+    },
+    "trt/duygularin-muzigi/2026-12-21": {
+      "episode_id": "trt/duygularin-muzigi/2026-12-21",
+      "radio_id": "trt",
+      "program_id": -99427,
+      "program_slug": "duygularin-muzigi",
+      "program_name": "Duyguların Müziği",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-21",
+      "aired_at": "2026-12-21",
+      "track_count": 22
     },
     "trt/duslerin-notalari/2026-12-14": {
       "episode_id": "trt/duslerin-notalari/2026-12-14",
@@ -1900,6 +1984,18 @@
       "aired_at": "2026-12-09",
       "track_count": 5
     },
+    "trt/calgi-seruveni/2026-12-21": {
+      "episode_id": "trt/calgi-seruveni/2026-12-21",
+      "radio_id": "trt",
+      "program_id": -19819,
+      "program_slug": "calgi-seruveni",
+      "program_name": "Çalgı Serüveni",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-21",
+      "aired_at": "2026-12-21",
+      "track_count": 6
+    },
     "trt/buyuk-senfoniler/2026-12-16": {
       "episode_id": "trt/buyuk-senfoniler/2026-12-16",
       "radio_id": "trt",
@@ -2067,6 +2163,18 @@
       "date": "2026-12-11",
       "aired_at": "2026-12-11",
       "track_count": 4
+    },
+    "trt/armonik-tinilar/2026-12-21": {
+      "episode_id": "trt/armonik-tinilar/2026-12-21",
+      "radio_id": "trt",
+      "program_id": -43417,
+      "program_slug": "armonik-tinilar",
+      "program_name": "Armonik Tınılar",
+      "program_start_time": "14:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-21",
+      "aired_at": "2026-12-21",
+      "track_count": 1
     },
     "trt/alfarock/2026-12-12": {
       "episode_id": "trt/alfarock/2026-12-12",
