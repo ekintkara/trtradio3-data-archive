@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T13:14:47.977012+00:00",
+  "generated_at": "2026-12-23T12:55:22.852086+00:00",
   "radio_id": "trt",
   "month": "2026-12",
   "episodes": {
@@ -75,6 +75,18 @@
       "date": "2026-12-11",
       "aired_at": "2026-12-11",
       "track_count": 2
+    },
+    "trt/yeni-muzige-dogru/2026-12-23": {
+      "episode_id": "trt/yeni-muzige-dogru/2026-12-23",
+      "radio_id": "trt",
+      "program_id": -70235,
+      "program_slug": "yeni-muzige-dogru",
+      "program_name": "Yeni Müziğe Doğru",
+      "program_start_time": "14:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-23",
+      "aired_at": "2026-12-23",
+      "track_count": 4
     },
     "trt/yeni-muzige-dogru/2026-12-16": {
       "episode_id": "trt/yeni-muzige-dogru/2026-12-16",
@@ -196,6 +208,18 @@
       "aired_at": "2026-12-06",
       "track_count": 1
     },
+    "trt/trt-ankara-radyosu-coksesli-korosu/2026-12-23": {
+      "episode_id": "trt/trt-ankara-radyosu-coksesli-korosu/2026-12-23",
+      "radio_id": "trt",
+      "program_id": -42839,
+      "program_slug": "trt-ankara-radyosu-coksesli-korosu",
+      "program_name": "TRT Ankara Radyosu Çoksesli Korosu",
+      "program_start_time": "09:30",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-23",
+      "aired_at": "2026-12-23",
+      "track_count": 1
+    },
     "trt/trt-ankara-radyosu-coksesli-korosu/2026-12-16": {
       "episode_id": "trt/trt-ankara-radyosu-coksesli-korosu/2026-12-16",
       "radio_id": "trt",
@@ -219,6 +243,18 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 1
+    },
+    "trt/troubadour/2026-12-23": {
+      "episode_id": "trt/troubadour/2026-12-23",
+      "radio_id": "trt",
+      "program_id": -94503,
+      "program_slug": "troubadour",
+      "program_name": "Troubadour",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-23",
+      "aired_at": "2026-12-23",
+      "track_count": 7
     },
     "trt/troubadour/2026-12-16": {
       "episode_id": "trt/troubadour/2026-12-16",
@@ -363,6 +399,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 7
+    },
+    "trt/radyo-3-sabah/2026-12-23": {
+      "episode_id": "trt/radyo-3-sabah/2026-12-23",
+      "radio_id": "trt",
+      "program_id": -24889,
+      "program_slug": "radyo-3-sabah",
+      "program_name": "Radyo 3 Sabah",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-23",
+      "aired_at": "2026-12-23",
+      "track_count": 6
     },
     "trt/radyo-3-sabah/2026-12-22": {
       "episode_id": "trt/radyo-3-sabah/2026-12-22",
@@ -1288,6 +1336,18 @@
       "aired_at": "2026-12-09",
       "track_count": 3
     },
+    "trt/gece-ve-muzik/2026-12-23": {
+      "episode_id": "trt/gece-ve-muzik/2026-12-23",
+      "radio_id": "trt",
+      "program_id": -67328,
+      "program_slug": "gece-ve-muzik",
+      "program_name": "Gece ve Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-23",
+      "aired_at": "2026-12-23",
+      "track_count": 14
+    },
     "trt/gece-ve-muzik/2026-12-22": {
       "episode_id": "trt/gece-ve-muzik/2026-12-22",
       "radio_id": "trt",
@@ -1587,6 +1647,18 @@
       "date": "2026-12-20",
       "aired_at": "2026-12-20",
       "track_count": 5
+    },
+    "trt/ebu-euroclassic-notturno/2026-12-23": {
+      "episode_id": "trt/ebu-euroclassic-notturno/2026-12-23",
+      "radio_id": "trt",
+      "program_id": -67718,
+      "program_slug": "ebu-euroclassic-notturno",
+      "program_name": "Ebu Euroclassıc Notturno",
+      "program_start_time": "01:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-23",
+      "aired_at": "2026-12-23",
+      "track_count": 29
     },
     "trt/ebu-euroclassic-notturno/2026-12-22": {
       "episode_id": "trt/ebu-euroclassic-notturno/2026-12-22",
@@ -1912,6 +1984,18 @@
       "aired_at": "2026-12-05",
       "track_count": 14
     },
+    "trt/dogunun-bati-yuzu/2026-12-23": {
+      "episode_id": "trt/dogunun-bati-yuzu/2026-12-23",
+      "radio_id": "trt",
+      "program_id": -40777,
+      "program_slug": "dogunun-bati-yuzu",
+      "program_name": "Doğunun Batı Yüzü",
+      "program_start_time": "10:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-23",
+      "aired_at": "2026-12-23",
+      "track_count": 4
+    },
     "trt/dogunun-bati-yuzu/2026-12-16": {
       "episode_id": "trt/dogunun-bati-yuzu/2026-12-16",
       "radio_id": "trt",
@@ -2104,6 +2188,18 @@
       "aired_at": "2026-12-09",
       "track_count": 5
     },
+    "trt/calgilar-ve-ezgiler/2026-12-23": {
+      "episode_id": "trt/calgilar-ve-ezgiler/2026-12-23",
+      "radio_id": "trt",
+      "program_id": -6179,
+      "program_slug": "calgilar-ve-ezgiler",
+      "program_name": "Çalgılar Ve Ezgiler",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-23",
+      "aired_at": "2026-12-23",
+      "track_count": 0
+    },
     "trt/calgilar-ve-ezgiler/2026-12-16": {
       "episode_id": "trt/calgilar-ve-ezgiler/2026-12-16",
       "radio_id": "trt",
@@ -2140,6 +2236,18 @@
       "aired_at": "2026-12-21",
       "track_count": 6
     },
+    "trt/buyuk-senfoniler/2026-12-23": {
+      "episode_id": "trt/buyuk-senfoniler/2026-12-23",
+      "radio_id": "trt",
+      "program_id": 1593,
+      "program_slug": "buyuk-senfoniler",
+      "program_name": "Büyük Senfoniler",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-23",
+      "aired_at": "2026-12-23",
+      "track_count": 5
+    },
     "trt/buyuk-senfoniler/2026-12-16": {
       "episode_id": "trt/buyuk-senfoniler/2026-12-16",
       "radio_id": "trt",
@@ -2163,6 +2271,18 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 8
+    },
+    "trt/bursadan-senfonik-tinilar/2026-12-23": {
+      "episode_id": "trt/bursadan-senfonik-tinilar/2026-12-23",
+      "radio_id": "trt",
+      "program_id": -3385,
+      "program_slug": "bursadan-senfonik-tinilar",
+      "program_name": "Bursa'dan Senfonik Tınılar",
+      "program_start_time": "09:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-23",
+      "aired_at": "2026-12-23",
+      "track_count": 1
     },
     "trt/bursadan-senfonik-tinilar/2026-12-16": {
       "episode_id": "trt/bursadan-senfonik-tinilar/2026-12-16",

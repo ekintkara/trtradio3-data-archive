@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T13:14:47.977012+00:00",
+  "generated_at": "2026-12-23T12:55:22.852086+00:00",
   "radio_id": "trt",
   "month": "2026-12",
   "songs": {
@@ -244,6 +244,18 @@
       "youtube_video_id": "m2YxHhrNpUY",
       "alternatives": []
     },
+    "02e56317007c92d1a405": {
+      "song_id": "02e56317007c92d1a405",
+      "title": "Communication Creeping",
+      "artist": "Foxy Dolls",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "59d-hGVG88k",
+      "alternatives": []
+    },
     "034a4123b3742c0875f6": {
       "song_id": "034a4123b3742c0875f6",
       "title": "Holding Back the Years (Single Version) [2008 Remastered]",
@@ -292,6 +304,25 @@
       "youtube_video_id": "tOKmtKCMXlo",
       "alternatives": []
     },
+    "0397fe208bcb25b91725": {
+      "song_id": "0397fe208bcb25b91725",
+      "title": "Concerto for 2 Keyboards in C Major, BWV 1061: I. (Allegro)",
+      "artist": "Bartlett and Robertson",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1E0jw6xGacg",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Concerto for 2 Pianos in C Major, BWV 1061: I. (Unmarked Tempo)",
+          "artist": "Güher Pekinel, Howard Griffiths, Süher Pekinel & Zurich Chamber Orchestra",
+          "confidence": 0.55
+        }
+      ]
+    },
     "03b57366803ff9764530": {
       "song_id": "03b57366803ff9764530",
       "title": "Shibuya Blue Nightfall City Pop",
@@ -304,6 +335,18 @@
       "youtube_video_id": "GQ7OrHMTfkA",
       "alternatives": []
     },
+    "03cce06fa77eb94b9de9": {
+      "song_id": "03cce06fa77eb94b9de9",
+      "title": "So What",
+      "artist": "BTS",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "dance-pop; k-pop",
+      "youtube_video_id": "zdLvqiOmWq4",
+      "alternatives": []
+    },
     "03f7f3d2f63071d057b0": {
       "song_id": "03f7f3d2f63071d057b0",
       "title": "Little Bird",
@@ -314,6 +357,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "V2nZ3iKsfPA",
+      "alternatives": []
+    },
+    "045d2ef3321e495ac367": {
+      "song_id": "045d2ef3321e495ac367",
+      "title": "Symphony No. 5 in C-Sharp Minor: Ia. In gemessenem Schritt",
+      "artist": "Berlin Philharmonic Orchestra & Claudio Abbado",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "w0ShIlQpmIg",
       "alternatives": []
     },
     "0462969b9b9070fa6c58": {
@@ -757,6 +812,18 @@
       "youtube_video_id": "y4zdDXPYo0I",
       "alternatives": []
     },
+    "0b9f5fea45f7aa3638c4": {
+      "song_id": "0b9f5fea45f7aa3638c4",
+      "title": "Dance Me to the End of Love (Bonus)",
+      "artist": "The Civil Wars",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "YiRhLs4xk80",
+      "alternatives": []
+    },
     "0ba96e85de8d89c155a1": {
       "song_id": "0ba96e85de8d89c155a1",
       "title": "Another Suitcase in Another Hall",
@@ -1115,6 +1182,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "GqC8jcswnyc",
+      "alternatives": []
+    },
+    "110de10dd41c62a62d15": {
+      "song_id": "110de10dd41c62a62d15",
+      "title": "Я тяну тебя",
+      "artist": "DIMATII",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "QfYGshrlTew",
       "alternatives": []
     },
     "11430d575d3ea248a6f4": {
@@ -1592,6 +1671,18 @@
       "youtube_video_id": "PFb3xzdCYmA",
       "alternatives": []
     },
+    "175de539fb46a7a363ec": {
+      "song_id": "175de539fb46a7a363ec",
+      "title": "Piano Concerto No. 23 in A, K. 488: 3. Allegro assai",
+      "artist": "Mitsuko Uchida, English Chamber Orchestra & Jeffrey Tate",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "zcsIEkfqAao",
+      "alternatives": []
+    },
     "17654c4856ef4f2124b8": {
       "song_id": "17654c4856ef4f2124b8",
       "title": "Di Blessing",
@@ -1830,6 +1921,18 @@
       "mbid": "",
       "genre": "soul; pop; vocal",
       "youtube_video_id": "4hfAdDFYJxg",
+      "alternatives": []
+    },
+    "1b098c68e73de5b86616": {
+      "song_id": "1b098c68e73de5b86616",
+      "title": "Nothing Else Matters",
+      "artist": "Lucie Silvas",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "pop; ballad; adult contemporary",
+      "youtube_video_id": "QohUdrgbD2k",
       "alternatives": []
     },
     "1b54e46f4288b673cda3": {
@@ -2284,6 +2387,18 @@
       "youtube_video_id": "AR75TQMXito",
       "alternatives": []
     },
+    "21689d9f7f4edbc9e373": {
+      "song_id": "21689d9f7f4edbc9e373",
+      "title": "Etude Op. 10 No. 1",
+      "artist": "Joacowel",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "UM6reYetEdk",
+      "alternatives": []
+    },
     "21f8a143bd7f61c07c6e": {
       "song_id": "21f8a143bd7f61c07c6e",
       "title": "Catalan Folksong",
@@ -2294,6 +2409,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "4GoL9AAQyBs",
+      "alternatives": []
+    },
+    "226e5fa6bd0538c41bb8": {
+      "song_id": "226e5fa6bd0538c41bb8",
+      "title": "Carol: Alleluya: A nywe werke",
+      "artist": "Anonymous 4",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1xBk1_nwXnY",
       "alternatives": []
     },
     "229e160d1c036ba1dd72": {
@@ -2318,6 +2445,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "A7HPdgizehc",
+      "alternatives": []
+    },
+    "22ec41be4b0392803521": {
+      "song_id": "22ec41be4b0392803521",
+      "title": "Monstercat Silk Showcase 606 (Hosted by a.M.R)",
+      "artist": "Monstercat Silk Showcase",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "LKdoid6g1MY",
       "alternatives": []
     },
     "22fd205f0c9ca23492f6": {
@@ -2436,6 +2575,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "URsEP8tBJWU",
+      "alternatives": []
+    },
+    "244f9e2c0d28949b4a13": {
+      "song_id": "244f9e2c0d28949b4a13",
+      "title": "Universal Child",
+      "artist": "Annie Lennox",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "pop; christmas; christmas music",
+      "youtube_video_id": "0nInCpOvDC8",
       "alternatives": []
     },
     "2485be5c3367b4123570": {
@@ -2743,6 +2894,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "-nBE9U7q1Uc",
+      "alternatives": []
+    },
+    "29765126c99f5b2c09a3": {
+      "song_id": "29765126c99f5b2c09a3",
+      "title": "Tears in Heaven",
+      "artist": "Boyce Avenue",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "yhAlVxcE3QA",
       "alternatives": []
     },
     "29b90c45f97732f8e431": {
@@ -3607,6 +3770,18 @@
       "youtube_video_id": "NF_4YBZDA64",
       "alternatives": []
     },
+    "3692f1c4aeff45a70e43": {
+      "song_id": "3692f1c4aeff45a70e43",
+      "title": "Flute Music For Yoga",
+      "artist": "Suskera",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "iiTHdXzCnBs",
+      "alternatives": []
+    },
     "36bee4023bdcdf2496b7": {
       "song_id": "36bee4023bdcdf2496b7",
       "title": "Odysseus",
@@ -3879,6 +4054,18 @@
         }
       ]
     },
+    "3ae514d053af5de153a4": {
+      "song_id": "3ae514d053af5de153a4",
+      "title": "Cafe Time No.1",
+      "artist": "Alone a day",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "DU7MHoTIhyc",
+      "alternatives": []
+    },
     "3b0eb4d362f262bdfe58": {
       "song_id": "3b0eb4d362f262bdfe58",
       "title": "Piano Concerto No. 4 in G Major, Op. 58: III. Rondo (Vivace)",
@@ -3915,6 +4102,18 @@
       "youtube_video_id": "",
       "alternatives": []
     },
+    "3be601186637ba1284f4": {
+      "song_id": "3be601186637ba1284f4",
+      "title": "Symphony No. 29 in A Major, K. 201: I. Allegro moderato",
+      "artist": "Scottish Chamber Orchestra & Sir Charles Mackerras",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "NbmCqu1q6cE",
+      "alternatives": []
+    },
     "3bf6291f59e33edd6857": {
       "song_id": "3bf6291f59e33edd6857",
       "title": "Let's Get Married",
@@ -3925,6 +4124,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "Mo1HaVN1Pt0",
+      "alternatives": []
+    },
+    "3bff52fb31d43a7455a7": {
+      "song_id": "3bff52fb31d43a7455a7",
+      "title": "A Thousand Years (feat. Marina & Wakabayashi)",
+      "artist": "Ange le Carre",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "mBozCW8W9Sc",
       "alternatives": []
     },
     "3c38595075db27fafd80": {
@@ -3985,6 +4196,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "KaTBPz5g-ZQ",
+      "alternatives": []
+    },
+    "3ca858020da91c5d1c28": {
+      "song_id": "3ca858020da91c5d1c28",
+      "title": "Cinematheque",
+      "artist": "Robert Leslie Bennett & Gregg Lehrman",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "88Tqkgu4lg4",
       "alternatives": []
     },
     "3cacb53709db3be561df": {
@@ -4119,6 +4342,18 @@
       "youtube_video_id": "4mxMKIO7g6g",
       "alternatives": []
     },
+    "3f4fb2f8b58e9c77e83c": {
+      "song_id": "3f4fb2f8b58e9c77e83c",
+      "title": "[William Tell] Overture",
+      "artist": "Marcello Rota & Czech National Symphony Orchestra",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "-WRmTc-0fLY",
+      "alternatives": []
+    },
     "3f6bc8c1fd31a1fc1885": {
       "song_id": "3f6bc8c1fd31a1fc1885",
       "title": "Lost Boys",
@@ -4129,6 +4364,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "4KXnboPN1p4",
+      "alternatives": []
+    },
+    "3f7d7a44b4a0b4c799d7": {
+      "song_id": "3f7d7a44b4a0b4c799d7",
+      "title": "エチュード 作品10-4　火のでるような演奏ヴァージョン",
+      "artist": "のだめカンタービレ",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "p_qedjLpjNI",
       "alternatives": []
     },
     "3fb95521a3307966a885": {
@@ -4213,6 +4460,18 @@
       "mbid": "",
       "genre": "instrumental; jazz; smooth jazz",
       "youtube_video_id": "",
+      "alternatives": []
+    },
+    "4141e3ece358df52814c": {
+      "song_id": "4141e3ece358df52814c",
+      "title": "Études Op. 10: XII. C Minor",
+      "artist": "Georg Klingemann",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "oOOFxDbq3RE",
       "alternatives": []
     },
     "414b1b8195eb83a9d9f8": {
@@ -4467,6 +4726,18 @@
       "youtube_video_id": "rn8ZONDOfCE",
       "alternatives": []
     },
+    "44f8085566fb0e170e3e": {
+      "song_id": "44f8085566fb0e170e3e",
+      "title": "Studio \"Rivoluzionario\"",
+      "artist": "Pianista Walter Steinman",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "2Yv7-dMO4IY",
+      "alternatives": []
+    },
     "450f69319fec106e244d": {
       "song_id": "450f69319fec106e244d",
       "title": "Gritando",
@@ -4489,6 +4760,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "9kKF8T8ulto",
+      "alternatives": []
+    },
+    "4522dbdf69ea15dd77bd": {
+      "song_id": "4522dbdf69ea15dd77bd",
+      "title": "Etude No. 1 in C Major, \"Waterfall\", Op. 10",
+      "artist": "Thomas Leyer",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "5O3ZATtqbj8",
       "alternatives": []
     },
     "454cdd9d46c618acdef2": {
@@ -4689,6 +4972,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "",
+      "alternatives": []
+    },
+    "47b651786b6bb1e72250": {
+      "song_id": "47b651786b6bb1e72250",
+      "title": "Symphony No. 5 in C-Sharp Minor: IV. Adagietto",
+      "artist": "New York Philharmonic & Zubin Mehta",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "bU_eI_f5ROY",
       "alternatives": []
     },
     "47dddf55bbce9ab3b097": {
@@ -5169,6 +5464,18 @@
       "youtube_video_id": "",
       "alternatives": []
     },
+    "4d95ce5476426f46f3dc": {
+      "song_id": "4d95ce5476426f46f3dc",
+      "title": "Symphony No. 3 in C Minor, Op. 43 \"The Divine Poem\": Introduction - I. Luttes",
+      "artist": "The Philadelphia Orchestra & Riccardo Muti",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "GbIOoz5glOg",
+      "alternatives": []
+    },
     "4d9bb054e62c5c4fb034": {
       "song_id": "4d9bb054e62c5c4fb034",
       "title": "I Miss You (Instrumental Version)",
@@ -5433,6 +5740,18 @@
       "youtube_video_id": "SM2o3oiARus",
       "alternatives": []
     },
+    "51a91ccb76cb2f9b5eb8": {
+      "song_id": "51a91ccb76cb2f9b5eb8",
+      "title": "Symphony No. 3 in C Minor, Op. 43 \"The Divine Poem: II. Voluptés",
+      "artist": "The Philadelphia Orchestra & Riccardo Muti",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_FeX75VnPC8",
+      "alternatives": []
+    },
     "52013b518ab56e02f50c": {
       "song_id": "52013b518ab56e02f50c",
       "title": "Soul Bath",
@@ -5664,6 +5983,18 @@
           "confidence": 0.55
         }
       ]
+    },
+    "55c0d08d27b58aeb870f": {
+      "song_id": "55c0d08d27b58aeb870f",
+      "title": "Every Breath You Take (feat. Liza Anne)",
+      "artist": "Aaron Krause",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "RBeFu5E4sLI",
+      "alternatives": []
     },
     "55cfdbda5937b17c6bbb": {
       "song_id": "55cfdbda5937b17c6bbb",
@@ -6080,6 +6411,18 @@
       "youtube_video_id": "fICpqMxaBFM",
       "alternatives": []
     },
+    "5d3d9fc95a1106ec0eb8": {
+      "song_id": "5d3d9fc95a1106ec0eb8",
+      "title": "Etude No. 4 in C Sharp Minor, Op. 10",
+      "artist": "Thomas Leyer",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "oOOFxDbq3RE",
+      "alternatives": []
+    },
     "5d84232cd1ba7aa8ef50": {
       "song_id": "5d84232cd1ba7aa8ef50",
       "title": "I Can (Instrumental)",
@@ -6385,6 +6728,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "oCEpoDHOiW0",
+      "alternatives": []
+    },
+    "623261a9f60bb0017890": {
+      "song_id": "623261a9f60bb0017890",
+      "title": "Var VI - Høyr Kor Englehæren",
+      "artist": "Wolfgang Plagge",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_mMI1lHmfnA",
       "alternatives": []
     },
     "623930238fb6753bd66f": {
@@ -6745,6 +7100,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "ZyTH303-iU0",
+      "alternatives": []
+    },
+    "66e9b19cd2390edc51eb": {
+      "song_id": "66e9b19cd2390edc51eb",
+      "title": "Empty Courtyard",
+      "artist": "Valenwood Caelum Catalyst",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "2w3d-QCwr_M",
       "alternatives": []
     },
     "670ef0a5e63ad59dc48a": {
@@ -7315,6 +7682,18 @@
       "youtube_video_id": "",
       "alternatives": []
     },
+    "6f461648a4fb52b07bde": {
+      "song_id": "6f461648a4fb52b07bde",
+      "title": "Etudes, Op. 10: III. Etude in E Major",
+      "artist": "Elisso Wirssaladze",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "59qufECl4iQ",
+      "alternatives": []
+    },
     "6f6b1b68b2b3be62cb5b": {
       "song_id": "6f6b1b68b2b3be62cb5b",
       "title": "Hang on Little Tomato",
@@ -7337,6 +7716,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "k3WPgJMSjV4",
+      "alternatives": []
+    },
+    "6f93af605bdf7df4dfca": {
+      "song_id": "6f93af605bdf7df4dfca",
+      "title": "Miroirs, M. 43: No. 4, Alborada del gracioso",
+      "artist": "Seong-Jin Cho",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "J2Ck2nVyc_Y",
       "alternatives": []
     },
     "6f9e9a1ae2faab887792": {
@@ -7634,6 +8025,18 @@
       "youtube_video_id": "8AvZZUwoeWI",
       "alternatives": []
     },
+    "734abdfa9478340f550d": {
+      "song_id": "734abdfa9478340f550d",
+      "title": "Put the Bucket Down (Bright-Side Mix)",
+      "artist": "Peter Gabriel",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "WmXXYjOs4LU",
+      "alternatives": []
+    },
     "73a2fa40b92a4719d9f0": {
       "song_id": "73a2fa40b92a4719d9f0",
       "title": "Kelebek",
@@ -7778,6 +8181,18 @@
       "youtube_video_id": "3Wo0MTbfD3s",
       "alternatives": []
     },
+    "752c56d8ef7876adba5c": {
+      "song_id": "752c56d8ef7876adba5c",
+      "title": "Chasing Storms",
+      "artist": "FEXDISISA HUKMINDA",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
     "754f6d4a747abd26b261": {
       "song_id": "754f6d4a747abd26b261",
       "title": "Over the Rainbow",
@@ -7812,6 +8227,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "LG5QPdGmucc",
+      "alternatives": []
+    },
+    "759a8d37634c2e308d8c": {
+      "song_id": "759a8d37634c2e308d8c",
+      "title": "Always Be My Baby",
+      "artist": "Mathew V",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "GHvsWbC_zX8",
       "alternatives": []
     },
     "75a2b4047bc9dc825563": {
@@ -8131,6 +8558,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "5RNy_1odv20",
+      "alternatives": []
+    },
+    "7a7b5eeb915869510a7c": {
+      "song_id": "7a7b5eeb915869510a7c",
+      "title": "Tchaikovsky The Sleeping Beauty \"Grand adage a la rose\" (for four hands)",
+      "artist": "Your lie in April -Twinkle little star",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "sHrhm1uR13U",
       "alternatives": []
     },
     "7a9255abd2f929fb981c": {
@@ -8690,6 +9129,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "FadYI6ivCAU",
+      "alternatives": []
+    },
+    "8210f92ed1d9555eba42": {
+      "song_id": "8210f92ed1d9555eba42",
+      "title": "Blurred Signal",
+      "artist": "Amour Propre",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_TWPVzoKRSg",
       "alternatives": []
     },
     "8238bf607e1f16f68223": {
@@ -10058,6 +10509,18 @@
       "youtube_video_id": "InyT9Gyoz_o",
       "alternatives": []
     },
+    "95282803cce93db62e3a": {
+      "song_id": "95282803cce93db62e3a",
+      "title": "The Windmills Of Your Mind",
+      "artist": "Sting",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "b7IrhYGbMww",
+      "alternatives": []
+    },
     "955b88446631463097b6": {
       "song_id": "955b88446631463097b6",
       "title": "Chopin Preludes OP. 28",
@@ -11033,6 +11496,18 @@
       "youtube_video_id": "uTjOXAzUTQA",
       "alternatives": []
     },
+    "a567f772c3f7f5c4b67a": {
+      "song_id": "a567f772c3f7f5c4b67a",
+      "title": "7 Years",
+      "artist": "Jasmine Thompson",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "pop",
+      "youtube_video_id": "kNMtUEbfvqU",
+      "alternatives": []
+    },
     "a5752fdb102c7e4154cd": {
       "song_id": "a5752fdb102c7e4154cd",
       "title": "Chopin Ballade No.1 g moll Op. 23",
@@ -11744,6 +12219,18 @@
       "youtube_video_id": "5l11uny5ARk",
       "alternatives": []
     },
+    "aece2b3fc19f5e668377": {
+      "song_id": "aece2b3fc19f5e668377",
+      "title": "Aurora",
+      "artist": "Aneon",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "60PKFELLdu8",
+      "alternatives": []
+    },
     "aee233aebcaa2fc82b60": {
       "song_id": "aee233aebcaa2fc82b60",
       "title": "Oh What a Beautiful Morning",
@@ -11929,6 +12416,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "p_1kbjw9XXA",
+      "alternatives": []
+    },
+    "b2bb78e4db0b21395a3c": {
+      "song_id": "b2bb78e4db0b21395a3c",
+      "title": "Violin Concerto No. 3 in G Major, K. 216: III. Rondeau. Allegro",
+      "artist": "Arabella Steinbacher, Festival Strings Lucerne & Daniel Dodds",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "2hKyqutV-5o",
       "alternatives": []
     },
     "b2e195c8c0b33093a250": {
@@ -12545,6 +13044,18 @@
       "youtube_video_id": "Vdm2tMIa6kc",
       "alternatives": []
     },
+    "bd0740608ba16bb5256a": {
+      "song_id": "bd0740608ba16bb5256a",
+      "title": "Fantaisie-Impromptu In C Sharp Minor, Op. 66",
+      "artist": "Sophie Maria Prince",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "fWcOrW2HK_M",
+      "alternatives": []
+    },
     "bd4bac0897b1755f8bbc": {
       "song_id": "bd4bac0897b1755f8bbc",
       "title": "unsure",
@@ -12912,6 +13423,18 @@
       "youtube_video_id": "BgUgwDw_FhE",
       "alternatives": []
     },
+    "c27ab9dc4115fcbe0c8d": {
+      "song_id": "c27ab9dc4115fcbe0c8d",
+      "title": "Sonata No. 16 in C Major for Piano, K. 545, \"Sonata facile\": Allegro",
+      "artist": "Henrik Måwe",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "8uFuDKd1h_4",
+      "alternatives": []
+    },
     "c295b2db760b4c4ac2f4": {
       "song_id": "c295b2db760b4c4ac2f4",
       "title": "La Serenissima",
@@ -12982,6 +13505,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "Ggt6aEqfoqA",
+      "alternatives": []
+    },
+    "c36b3ca103e1a5cd960f": {
+      "song_id": "c36b3ca103e1a5cd960f",
+      "title": "Symphony No. 3 in C Minor, Op. 43 \"The Divine Poem: III. Jeu divin",
+      "artist": "The Philadelphia Orchestra & Riccardo Muti",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "5HQSmAI_JEg",
       "alternatives": []
     },
     "c37165b458420796a0a3": {
@@ -13111,6 +13646,18 @@
       "youtube_video_id": "QCqjAvHVIVQ",
       "alternatives": []
     },
+    "c4f8f3b5ca5f29d0b4d9": {
+      "song_id": "c4f8f3b5ca5f29d0b4d9",
+      "title": "Monody",
+      "artist": "Pause",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "su_jMeXtNCI",
+      "alternatives": []
+    },
     "c5009d70695115653e5e": {
       "song_id": "c5009d70695115653e5e",
       "title": "L'Orfeo, SV 318, Prologue: Ritornello - Dal mio permesso amato",
@@ -13221,6 +13768,18 @@
       "youtube_video_id": "i-EvULoRt-Q",
       "alternatives": []
     },
+    "c652a111531a352b5744": {
+      "song_id": "c652a111531a352b5744",
+      "title": "Cry",
+      "artist": "James Blunt",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "oCXMq3JPEm8",
+      "alternatives": []
+    },
     "c66baccd4dc7b33a3803": {
       "song_id": "c66baccd4dc7b33a3803",
       "title": "Impromptu for 12 Fingers (from Schubert's \"Impromptu in G Major, Op. 90, No.3\")",
@@ -13243,6 +13802,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "LAcoMBiOr18",
+      "alternatives": []
+    },
+    "c6b845d8b08257286d83": {
+      "song_id": "c6b845d8b08257286d83",
+      "title": "Double Concerto in G Major, Op. 17: III. Finale. Rondo allegretto",
+      "artist": "Reinhard Goebel, Mirijam Contzen, Herbert Schuch & WDR Symphony Orchestra Cologne",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "GaECVJYhAdQ",
       "alternatives": []
     },
     "c6c91e0c7d82a11ff86d": {
@@ -13327,6 +13898,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "p-wwPjoE4YQ",
+      "alternatives": []
+    },
+    "c812438320d2b6ad1658": {
+      "song_id": "c812438320d2b6ad1658",
+      "title": "Raksha",
+      "artist": "retox44",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ALMWZI2PQoc",
       "alternatives": []
     },
     "c8160e9bb735c9d8d8ec": {
@@ -13783,6 +14366,18 @@
       "youtube_video_id": "11pDD3IznNM",
       "alternatives": []
     },
+    "cd237a85fb0babef63e7": {
+      "song_id": "cd237a85fb0babef63e7",
+      "title": "Guillaume Tell (William Tell): Overture",
+      "artist": "Uppsala Chamber Orchestra, Lars Frykholm & Paul Magi",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "2iPIf0bTU4c",
+      "alternatives": []
+    },
     "cd67db23d2e603398aed": {
       "song_id": "cd67db23d2e603398aed",
       "title": "Kimseye Etmem Şikayet",
@@ -13922,6 +14517,18 @@
       "youtube_video_id": "hEU8uwmLmNU",
       "alternatives": []
     },
+    "cff335f70b6202b022ed": {
+      "song_id": "cff335f70b6202b022ed",
+      "title": "Carol: Nowel: Owt of your slepe aryse",
+      "artist": "Anonymous 4",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "HFe8iYPZ7BI",
+      "alternatives": []
+    },
     "d02b5c901762ac166b64": {
       "song_id": "d02b5c901762ac166b64",
       "title": "Piano Concerto No. 2 in F Minor, Op. 21: II. Larghetto",
@@ -14012,6 +14619,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "-eyji6vnSs4",
+      "alternatives": []
+    },
+    "d1f084500316ceb1650a": {
+      "song_id": "d1f084500316ceb1650a",
+      "title": "Tokyo Glitch (High-Vibe)",
+      "artist": "SmokyCarl Ensemble",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "oCov35vmOcc",
       "alternatives": []
     },
     "d1f89fb72ef44833fb88": {
@@ -14110,6 +14729,18 @@
       "youtube_video_id": "bg7RjxsghNY",
       "alternatives": []
     },
+    "d2711cc110e69bc58b55": {
+      "song_id": "d2711cc110e69bc58b55",
+      "title": "True Colors",
+      "artist": "Eva Cassidy",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ZdYj89Mx6ik",
+      "alternatives": []
+    },
     "d2c3a584adc45c83b663": {
       "song_id": "d2c3a584adc45c83b663",
       "title": "BANG BANG",
@@ -14134,6 +14765,25 @@
       "youtube_video_id": "BopRl0_DqpQ",
       "alternatives": []
     },
+    "d30c70c314929abfdd2b": {
+      "song_id": "d30c70c314929abfdd2b",
+      "title": "Études, Op. 10: No. 3, Etude in E Major",
+      "artist": "Joseph Kim",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "iX_kLzvkovs",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "Études, Op. 10: No. 3 in E Major. Lento, ma non troppo",
+          "artist": "Vladimir Horowitz",
+          "confidence": 0.55
+        }
+      ]
+    },
     "d392be77cd7a33f4ea7e": {
       "song_id": "d392be77cd7a33f4ea7e",
       "title": "WHERE IS MY HUSBAND!",
@@ -14144,6 +14794,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "rK5TyISxZ_M",
+      "alternatives": []
+    },
+    "d3bdadae685c51eebde8": {
+      "song_id": "d3bdadae685c51eebde8",
+      "title": "Variations on the Name Abegg, Op. 1",
+      "artist": "Evgeny Kissin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "JUkx8j1-lK4",
+      "alternatives": []
+    },
+    "d3e27807a9a17447cb47": {
+      "song_id": "d3e27807a9a17447cb47",
+      "title": "Ständchen, D. 889 (Arr. for Piano by Franz Liszt)",
+      "artist": "Jaci Toffano",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "JcIyNCkK6Mk",
       "alternatives": []
     },
     "d41afa3543e20bc77239": {
@@ -14983,6 +15657,18 @@
       "youtube_video_id": "xnP7qKxwzjg",
       "alternatives": []
     },
+    "e050ae9db7b3c89f2d83": {
+      "song_id": "e050ae9db7b3c89f2d83",
+      "title": "Only You",
+      "artist": "Becky Hill",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "mtu5XPpKLAI",
+      "alternatives": []
+    },
     "e05be6f77db7cdb94e0a": {
       "song_id": "e05be6f77db7cdb94e0a",
       "title": "SOLDIER OF FORTUNE",
@@ -15290,6 +15976,18 @@
       "youtube_video_id": "519yuRHApfY",
       "alternatives": []
     },
+    "e6070fd4d0552de6a0bc": {
+      "song_id": "e6070fd4d0552de6a0bc",
+      "title": "Across the Universe",
+      "artist": "Fiona Apple",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "rock; alternative rock; singer-songwriter",
+      "youtube_video_id": "CmlnO1EwCT4",
+      "alternatives": []
+    },
     "e60e8de5d6be18ef5292": {
       "song_id": "e60e8de5d6be18ef5292",
       "title": "Sun Buga Sun Bari Dan Shattima",
@@ -15337,6 +16035,25 @@
       "genre": "",
       "youtube_video_id": "0xKIp1D6WIU",
       "alternatives": []
+    },
+    "e69ff4b2f4e17ef6fa46": {
+      "song_id": "e69ff4b2f4e17ef6fa46",
+      "title": "12 Études, Op. 10: No. 1 in C Major",
+      "artist": "Maurizio Pollini",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "weXwhsrJC8o",
+      "alternatives": [
+        {
+          "source": "shazamio",
+          "title": "12 Études, Op. 10: No. 3 in E Major \"Tristesse\"",
+          "artist": "Yunchan Lim",
+          "confidence": 0.55
+        }
+      ]
     },
     "e6e48560311d6a13cd98": {
       "song_id": "e6e48560311d6a13cd98",
@@ -15722,6 +16439,18 @@
       "youtube_video_id": "4PWpq3X9K-Y",
       "alternatives": []
     },
+    "ee77251cc1dc8752b2c1": {
+      "song_id": "ee77251cc1dc8752b2c1",
+      "title": "Piano Sonata No. 7 in C, K. 309: I. Allegro con spirito",
+      "artist": "Mitsuko Uchida",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "0LL4YjbMcBc",
+      "alternatives": []
+    },
     "ee77288680f109be5286": {
       "song_id": "ee77288680f109be5286",
       "title": "Rhapsody in Blue (Orch. by Ferde Grofé)",
@@ -15909,6 +16638,18 @@
       "youtube_video_id": "eM213aMKTHg",
       "alternatives": []
     },
+    "efd2ff2b626bbab65804": {
+      "song_id": "efd2ff2b626bbab65804",
+      "title": "Concerto for Two Pianos in C Major, BWV 1061: III. Fuga",
+      "artist": "Anton Dikov, Elena Dikova, Andrey Andreev & Bulgarian National Radio Symphony Orchestra",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
     "efd78fcbeea8b5ac012c": {
       "song_id": "efd78fcbeea8b5ac012c",
       "title": "Love Don't Live Here Anymore",
@@ -15957,6 +16698,18 @@
       "youtube_video_id": "J7JB0FeuROI",
       "alternatives": []
     },
+    "f04e5e41744bdc0858b7": {
+      "song_id": "f04e5e41744bdc0858b7",
+      "title": "Song for Jesse",
+      "artist": "Nick Cave & Warren Ellis",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "soundtrack",
+      "youtube_video_id": "J7O46j8IS0c",
+      "alternatives": []
+    },
     "f0dc0354cc42e14b283b": {
       "song_id": "f0dc0354cc42e14b283b",
       "title": "Piano Concerto No. 2 in B-Flat, Op. 83: IV. Allegretto grazioso",
@@ -15979,6 +16732,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "DqpPRj6UZqc",
+      "alternatives": []
+    },
+    "f1425b7b502eada0900c": {
+      "song_id": "f1425b7b502eada0900c",
+      "title": "Carmen: \"L'amour est un oiseau rebelle\"",
+      "artist": "Ari Rasilainen, Jouko Harjanne & Norwegian Radio Orchestra",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "NoWIILsnDmU",
       "alternatives": []
     },
     "f147c53b8f7ffe915ec3": {
