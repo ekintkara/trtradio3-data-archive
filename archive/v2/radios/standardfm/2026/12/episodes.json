@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T12:55:22.852086+00:00",
+  "generated_at": "2026-12-24T12:59:45.395596+00:00",
   "radio_id": "standardfm",
   "month": "2026-12",
   "episodes": {
@@ -39,6 +39,18 @@
       "date": "2026-12-14",
       "aired_at": "2026-12-14",
       "track_count": 52
+    },
+    "standardfm/oglen-klasikleri---duzenleyen-malik-avunduk/2026-12-24": {
+      "episode_id": "standardfm/oglen-klasikleri---duzenleyen-malik-avunduk/2026-12-24",
+      "radio_id": "standardfm",
+      "program_id": 1610,
+      "program_slug": "oglen-klasikleri---duzenleyen-malik-avunduk",
+      "program_name": "Öğlen Klasikleri - Düzenleyen: Malik Avunduk",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-24",
+      "aired_at": "2026-12-24",
+      "track_count": 54
     },
     "standardfm/oglen-klasikleri---duzenleyen-malik-avunduk/2026-12-23": {
       "episode_id": "standardfm/oglen-klasikleri---duzenleyen-malik-avunduk/2026-12-23",
@@ -207,6 +219,18 @@
       "date": "2026-12-14",
       "aired_at": "2026-12-14",
       "track_count": 9
+    },
+    "standardfm/klasik-muzik/2026-12-24": {
+      "episode_id": "standardfm/klasik-muzik/2026-12-24",
+      "radio_id": "standardfm",
+      "program_id": 1609,
+      "program_slug": "klasik-muzik",
+      "program_name": "Klasik Müzik",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-24",
+      "aired_at": "2026-12-24",
+      "track_count": 58
     },
     "standardfm/klasik-muzik/2026-12-23": {
       "episode_id": "standardfm/klasik-muzik/2026-12-23",
@@ -711,6 +735,18 @@
       "date": "2026-12-02",
       "aired_at": "2026-12-02",
       "track_count": 41
+    },
+    "standardfm/cavit-ergun-murat-gulenc---hissizlik-ani/2026-12-24": {
+      "episode_id": "standardfm/cavit-ergun-murat-gulenc---hissizlik-ani/2026-12-24",
+      "radio_id": "standardfm",
+      "program_id": -82685,
+      "program_slug": "cavit-ergun-murat-gulenc---hissizlik-ani",
+      "program_name": "Cavit Ergün & Murat Gülenç - Hissizlik Anı",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 60.0,
+      "date": "2026-12-24",
+      "aired_at": "2026-12-24",
+      "track_count": 78
     },
     "standardfm/cavit-ergun-murat-gulenc---hissizlik-ani/2026-12-17": {
       "episode_id": "standardfm/cavit-ergun-murat-gulenc---hissizlik-ani/2026-12-17",
