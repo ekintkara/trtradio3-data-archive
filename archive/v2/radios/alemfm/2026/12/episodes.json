@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T12:59:45.395596+00:00",
+  "generated_at": "2026-12-25T12:52:48.434562+00:00",
   "radio_id": "alemfm",
   "month": "2026-12",
   "episodes": {
@@ -195,6 +195,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 32
+    },
+    "alemfm/fatih-yildirim-umut-bezgin-kafa-acan-uzman/2026-12-25": {
+      "episode_id": "alemfm/fatih-yildirim-umut-bezgin-kafa-acan-uzman/2026-12-25",
+      "radio_id": "alemfm",
+      "program_id": 13067,
+      "program_slug": "fatih-yildirim-umut-bezgin-kafa-acan-uzman",
+      "program_name": "Fatih Yıldırım & Umut Bezgin - Kafa Açan Uzman",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-25",
+      "aired_at": "2026-12-25",
+      "track_count": 13
     },
     "alemfm/fatih-yildirim-umut-bezgin-kafa-acan-uzman/2026-12-24": {
       "episode_id": "alemfm/fatih-yildirim-umut-bezgin-kafa-acan-uzman/2026-12-24",
@@ -459,6 +471,18 @@
       "date": "2026-12-12",
       "aired_at": "2026-12-12",
       "track_count": 359
+    },
+    "alemfm/alemin-en-iyileri/2026-12-25": {
+      "episode_id": "alemfm/alemin-en-iyileri/2026-12-25",
+      "radio_id": "alemfm",
+      "program_id": 13068,
+      "program_slug": "alemin-en-iyileri",
+      "program_name": "Alem’in En İyileri",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-25",
+      "aired_at": "2026-12-25",
+      "track_count": 170
     },
     "alemfm/alemin-en-iyileri/2026-12-24": {
       "episode_id": "alemfm/alemin-en-iyileri/2026-12-24",

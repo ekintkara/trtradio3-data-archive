@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T12:59:45.395596+00:00",
+  "generated_at": "2026-12-25T12:52:48.434562+00:00",
   "radio_id": "radioeksen",
   "month": "2026-12",
   "episodes": {
@@ -232,6 +232,18 @@
       "aired_at": "2026-12-08",
       "track_count": 54
     },
+    "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-25": {
+      "episode_id": "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-25",
+      "radio_id": "radioeksen",
+      "program_id": 1639,
+      "program_slug": "gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi",
+      "program_name": "GÜLŞAH TURGUT -PARİBU ART'IN SUNDUĞU GÜN ORTASI PROGRAMI",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-25",
+      "aired_at": "2026-12-25",
+      "track_count": 45
+    },
     "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-24": {
       "episode_id": "radioeksen/gulsah-turgut--paribu-artin-sundugu-gun-ortasi-programi/2026-12-24",
       "radio_id": "radioeksen",
@@ -387,6 +399,18 @@
       "date": "2026-12-12",
       "aired_at": "2026-12-12",
       "track_count": 1
+    },
+    "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-25": {
+      "episode_id": "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-25",
+      "radio_id": "radioeksen",
+      "program_id": 1637,
+      "program_slug": "gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu",
+      "program_name": "GÜLŞAH GÜRAY -POZİTİF MÜZİK'İN SUNDUĞU SABAH ŞOVU",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-25",
+      "aired_at": "2026-12-25",
+      "track_count": 45
     },
     "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-24": {
       "episode_id": "radioeksen/gulsah-guray--pozitif-muzikin-sundugu-sabah-sovu/2026-12-24",
@@ -555,6 +579,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 25
+    },
+    "radioeksen/eksen-muzik/2026-12-25": {
+      "episode_id": "radioeksen/eksen-muzik/2026-12-25",
+      "radio_id": "radioeksen",
+      "program_id": 1638,
+      "program_slug": "eksen-muzik",
+      "program_name": "Eksen Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-25",
+      "aired_at": "2026-12-25",
+      "track_count": 146
     },
     "radioeksen/eksen-muzik/2026-12-24": {
       "episode_id": "radioeksen/eksen-muzik/2026-12-24",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T12:59:45.395596+00:00",
+  "generated_at": "2026-12-25T12:52:48.434562+00:00",
   "radio_id": "radyoodtu",
   "month": "2026-12",
   "episodes": {
@@ -832,6 +832,18 @@
       "aired_at": "2026-12-03",
       "track_count": 19
     },
+    "radyoodtu/gunes-gozlugu/2026-12-25": {
+      "episode_id": "radyoodtu/gunes-gozlugu/2026-12-25",
+      "radio_id": "radyoodtu",
+      "program_id": 6,
+      "program_slug": "gunes-gozlugu",
+      "program_name": "Güneş Gözlüğü",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 120.0,
+      "date": "2026-12-25",
+      "aired_at": "2026-12-25",
+      "track_count": 125
+    },
     "radyoodtu/gunes-gozlugu/2026-12-24": {
       "episode_id": "radyoodtu/gunes-gozlugu/2026-12-24",
       "radio_id": "radyoodtu",
@@ -1132,6 +1144,18 @@
       "aired_at": "2026-12-05",
       "track_count": 40
     },
+    "radyoodtu/cumartesi-eki/2026-12-25": {
+      "episode_id": "radyoodtu/cumartesi-eki/2026-12-25",
+      "radio_id": "radyoodtu",
+      "program_id": 55,
+      "program_slug": "cumartesi-eki",
+      "program_name": "Cumartesi Eki",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 2220.0,
+      "date": "2026-12-25",
+      "aired_at": "2026-12-25",
+      "track_count": 4
+    },
     "radyoodtu/cumartesi-eki/2026-12-11": {
       "episode_id": "radyoodtu/cumartesi-eki/2026-12-11",
       "radio_id": "radyoodtu",
@@ -1167,6 +1191,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 21
+    },
+    "radyoodtu/bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci/2026-12-25": {
+      "episode_id": "radyoodtu/bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci/2026-12-25",
+      "radio_id": "radyoodtu",
+      "program_id": 76,
+      "program_slug": "bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci",
+      "program_name": "Bazıları Sinema Sever (Ege Yıldızhan ve Çınar Taşcı)",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-25",
+      "aired_at": "2026-12-25",
+      "track_count": 16
     },
     "radyoodtu/bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci/2026-12-18": {
       "episode_id": "radyoodtu/bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci/2026-12-18",
