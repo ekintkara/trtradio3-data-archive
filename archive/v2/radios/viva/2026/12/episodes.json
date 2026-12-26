@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T12:52:48.434562+00:00",
+  "generated_at": "2026-12-26T12:10:57.260462+00:00",
   "radio_id": "viva",
   "month": "2026-12",
   "episodes": {
@@ -915,6 +915,18 @@
       "date": "2026-12-08",
       "aired_at": "2026-12-08",
       "track_count": 36
+    },
+    "viva/canli-yayin-viva/2026-12-26": {
+      "episode_id": "viva/canli-yayin-viva/2026-12-26",
+      "radio_id": "viva",
+      "program_id": 7295,
+      "program_slug": "canli-yayin-viva",
+      "program_name": "Canlı Yayın",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 120.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
+      "track_count": 316
     },
     "viva/canli-yayin-viva/2026-12-19": {
       "episode_id": "viva/canli-yayin-viva/2026-12-19",

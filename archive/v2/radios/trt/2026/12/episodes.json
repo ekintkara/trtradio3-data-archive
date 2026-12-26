@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T12:52:48.434562+00:00",
+  "generated_at": "2026-12-26T12:10:57.260462+00:00",
   "radio_id": "trt",
   "month": "2026-12",
   "episodes": {
@@ -316,6 +316,18 @@
       "aired_at": "2026-12-10",
       "track_count": 9
     },
+    "trt/sibiryadan-karpatlara/2026-12-26": {
+      "episode_id": "trt/sibiryadan-karpatlara/2026-12-26",
+      "radio_id": "trt",
+      "program_id": -18829,
+      "program_slug": "sibiryadan-karpatlara",
+      "program_name": "Sibirya'dan Karpatlar'a",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
+      "track_count": 0
+    },
     "trt/sibiryadan-karpatlara/2026-12-05": {
       "episode_id": "trt/sibiryadan-karpatlara/2026-12-05",
       "radio_id": "trt",
@@ -326,6 +338,18 @@
       "recording_start_offset_sec": 0.0,
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
+      "track_count": 0
+    },
+    "trt/ses-orgusu/2026-12-26": {
+      "episode_id": "trt/ses-orgusu/2026-12-26",
+      "radio_id": "trt",
+      "program_id": -53210,
+      "program_slug": "ses-orgusu",
+      "program_name": "Ses Örgüsü",
+      "program_start_time": "14:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
       "track_count": 0
     },
     "trt/ses-orgusu/2026-12-19": {
@@ -447,6 +471,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 7
+    },
+    "trt/radyo-3-sabah/2026-12-26": {
+      "episode_id": "trt/radyo-3-sabah/2026-12-26",
+      "radio_id": "trt",
+      "program_id": -74698,
+      "program_slug": "radyo-3-sabah",
+      "program_name": "Radyo 3 Sabah",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
+      "track_count": 11
     },
     "trt/radyo-3-sabah/2026-12-25": {
       "episode_id": "trt/radyo-3-sabah/2026-12-25",
@@ -832,6 +868,18 @@
       "aired_at": "2026-12-11",
       "track_count": 20
     },
+    "trt/opus-1/2026-12-26": {
+      "episode_id": "trt/opus-1/2026-12-26",
+      "radio_id": "trt",
+      "program_id": 1489,
+      "program_slug": "opus-1",
+      "program_name": "Opus 1",
+      "program_start_time": "11:15",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
+      "track_count": 13
+    },
     "trt/opus-1/2026-12-19": {
       "episode_id": "trt/opus-1/2026-12-19",
       "radio_id": "trt",
@@ -1144,6 +1192,18 @@
       "aired_at": "2026-12-11",
       "track_count": 0
     },
+    "trt/laterna/2026-12-26": {
+      "episode_id": "trt/laterna/2026-12-26",
+      "radio_id": "trt",
+      "program_id": -16362,
+      "program_slug": "laterna",
+      "program_name": "Laterna",
+      "program_start_time": "09:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
+      "track_count": 7
+    },
     "trt/laterna/2026-12-19": {
       "episode_id": "trt/laterna/2026-12-19",
       "radio_id": "trt",
@@ -1432,6 +1492,18 @@
       "aired_at": "2026-12-10",
       "track_count": 5
     },
+    "trt/gorkemli-stil/2026-12-26": {
+      "episode_id": "trt/gorkemli-stil/2026-12-26",
+      "radio_id": "trt",
+      "program_id": -92692,
+      "program_slug": "gorkemli-stil",
+      "program_name": "Görkemli Stil",
+      "program_start_time": "10:30",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
+      "track_count": 7
+    },
     "trt/gorkemli-stil/2026-12-19": {
       "episode_id": "trt/gorkemli-stil/2026-12-19",
       "radio_id": "trt",
@@ -1479,6 +1551,18 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 3
+    },
+    "trt/gece-ve-muzik/2026-12-26": {
+      "episode_id": "trt/gece-ve-muzik/2026-12-26",
+      "radio_id": "trt",
+      "program_id": -36535,
+      "program_slug": "gece-ve-muzik",
+      "program_name": "Gece ve Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 120.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
+      "track_count": 13
     },
     "trt/gece-ve-muzik/2026-12-25": {
       "episode_id": "trt/gece-ve-muzik/2026-12-25",
@@ -1828,6 +1912,18 @@
       "aired_at": "2026-12-20",
       "track_count": 5
     },
+    "trt/ebu-euroclassic-notturno/2026-12-26": {
+      "episode_id": "trt/ebu-euroclassic-notturno/2026-12-26",
+      "radio_id": "trt",
+      "program_id": -310,
+      "program_slug": "ebu-euroclassic-notturno",
+      "program_name": "Ebu Euroclassıc Notturno",
+      "program_start_time": "01:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
+      "track_count": 17
+    },
     "trt/ebu-euroclassic-notturno/2026-12-25": {
       "episode_id": "trt/ebu-euroclassic-notturno/2026-12-25",
       "radio_id": "trt",
@@ -2116,6 +2212,18 @@
       "aired_at": "2026-12-14",
       "track_count": 5
     },
+    "trt/dunyayi-dinliyorum/2026-12-26": {
+      "episode_id": "trt/dunyayi-dinliyorum/2026-12-26",
+      "radio_id": "trt",
+      "program_id": 1788,
+      "program_slug": "dunyayi-dinliyorum",
+      "program_name": "Dünyayı Dinliyorum",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
+      "track_count": 0
+    },
     "trt/dunyayi-cevirenler/2026-12-22": {
       "episode_id": "trt/dunyayi-cevirenler/2026-12-22",
       "radio_id": "trt",
@@ -2187,6 +2295,18 @@
       "date": "2026-12-10",
       "aired_at": "2026-12-10",
       "track_count": 17
+    },
+    "trt/doksandan-sonra/2026-12-26": {
+      "episode_id": "trt/doksandan-sonra/2026-12-26",
+      "radio_id": "trt",
+      "program_id": -63242,
+      "program_slug": "doksandan-sonra",
+      "program_name": "Doksandan Sonra",
+      "program_start_time": "12:05",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
+      "track_count": 12
     },
     "trt/doksandan-sonra/2026-12-05": {
       "episode_id": "trt/doksandan-sonra/2026-12-05",
@@ -2572,6 +2692,18 @@
       "aired_at": "2026-12-10",
       "track_count": 12
     },
+    "trt/basrolde-kadinlar/2026-12-26": {
+      "episode_id": "trt/basrolde-kadinlar/2026-12-26",
+      "radio_id": "trt",
+      "program_id": -24951,
+      "program_slug": "basrolde-kadinlar",
+      "program_name": "Başrolde Kadınlar",
+      "program_start_time": "10:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
+      "track_count": 1
+    },
     "trt/basrolde-kadinlar/2026-12-19": {
       "episode_id": "trt/basrolde-kadinlar/2026-12-19",
       "radio_id": "trt",
@@ -2607,6 +2739,18 @@
       "date": "2026-12-14",
       "aired_at": "2026-12-14",
       "track_count": 11
+    },
+    "trt/barok-saati/2026-12-26": {
+      "episode_id": "trt/barok-saati/2026-12-26",
+      "radio_id": "trt",
+      "program_id": -58948,
+      "program_slug": "barok-saati",
+      "program_name": "Barok Saati",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
+      "track_count": 4
     },
     "trt/barok-saati/2026-12-19": {
       "episode_id": "trt/barok-saati/2026-12-19",

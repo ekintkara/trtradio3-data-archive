@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T12:52:48.434562+00:00",
+  "generated_at": "2026-12-26T12:10:57.260462+00:00",
   "radio_id": "pal",
   "month": "2026-12",
   "episodes": {
+    "pal/canli-yayin-pal/2026-12-26": {
+      "episode_id": "pal/canli-yayin-pal/2026-12-26",
+      "radio_id": "pal",
+      "program_id": 7294,
+      "program_slug": "canli-yayin-pal",
+      "program_name": "Canlı Yayın",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 120.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
+      "track_count": 378
+    },
     "pal/canli-yayin-pal/2026-12-25": {
       "episode_id": "pal/canli-yayin-pal/2026-12-25",
       "radio_id": "pal",

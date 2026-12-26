@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T12:52:48.434562+00:00",
+  "generated_at": "2026-12-26T12:10:57.260462+00:00",
   "radio_id": "radioeksen",
   "month": "2026-12",
   "episodes": {
@@ -15,6 +15,18 @@
       "date": "2026-12-12",
       "aired_at": "2026-12-12",
       "track_count": 11
+    },
+    "radioeksen/radyo-eksen--oldies/2026-12-26": {
+      "episode_id": "radioeksen/radyo-eksen--oldies/2026-12-26",
+      "radio_id": "radioeksen",
+      "program_id": -27441,
+      "program_slug": "radyo-eksen--oldies",
+      "program_name": "RADYO EKSEN -OLDIES",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
+      "track_count": 48
     },
     "radioeksen/radyo-eksen--oldies/2026-12-20": {
       "episode_id": "radioeksen/radyo-eksen--oldies/2026-12-20",
@@ -579,6 +591,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 25
+    },
+    "radioeksen/eksen-muzik/2026-12-26": {
+      "episode_id": "radioeksen/eksen-muzik/2026-12-26",
+      "radio_id": "radioeksen",
+      "program_id": -34635,
+      "program_slug": "eksen-muzik",
+      "program_name": "Eksen Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-26",
+      "aired_at": "2026-12-26",
+      "track_count": 183
     },
     "radioeksen/eksen-muzik/2026-12-25": {
       "episode_id": "radioeksen/eksen-muzik/2026-12-25",
