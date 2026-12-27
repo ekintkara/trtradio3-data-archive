@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T12:10:57.260462+00:00",
+  "generated_at": "2026-12-27T12:24:40.252706+00:00",
   "radio_id": "radioeksen",
   "month": "2026-12",
   "episodes": {
@@ -123,6 +123,18 @@
       "date": "2026-12-11",
       "aired_at": "2026-12-11",
       "track_count": 2
+    },
+    "radioeksen/guven-yildiz--trio/2026-12-27": {
+      "episode_id": "radioeksen/guven-yildiz--trio/2026-12-27",
+      "radio_id": "radioeksen",
+      "program_id": -90435,
+      "program_slug": "guven-yildiz--trio",
+      "program_name": "GÜVEN YILDIZ -TRIO",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-27",
+      "aired_at": "2026-12-27",
+      "track_count": 11
     },
     "radioeksen/guven-yildiz--trio/2026-12-20": {
       "episode_id": "radioeksen/guven-yildiz--trio/2026-12-20",
@@ -591,6 +603,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 25
+    },
+    "radioeksen/eksen-muzik/2026-12-27": {
+      "episode_id": "radioeksen/eksen-muzik/2026-12-27",
+      "radio_id": "radioeksen",
+      "program_id": -47869,
+      "program_slug": "eksen-muzik",
+      "program_name": "Eksen Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-27",
+      "aired_at": "2026-12-27",
+      "track_count": 142
     },
     "radioeksen/eksen-muzik/2026-12-26": {
       "episode_id": "radioeksen/eksen-muzik/2026-12-26",

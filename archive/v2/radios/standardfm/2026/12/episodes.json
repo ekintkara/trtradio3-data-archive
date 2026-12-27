@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T12:10:57.260462+00:00",
+  "generated_at": "2026-12-27T12:24:40.252706+00:00",
   "radio_id": "standardfm",
   "month": "2026-12",
   "episodes": {
@@ -231,6 +231,18 @@
       "date": "2026-12-14",
       "aired_at": "2026-12-14",
       "track_count": 9
+    },
+    "standardfm/klasik-muzik/2026-12-27": {
+      "episode_id": "standardfm/klasik-muzik/2026-12-27",
+      "radio_id": "standardfm",
+      "program_id": -64735,
+      "program_slug": "klasik-muzik",
+      "program_name": "Klasik Müzik",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-27",
+      "aired_at": "2026-12-27",
+      "track_count": 56
     },
     "standardfm/klasik-muzik/2026-12-26": {
       "episode_id": "standardfm/klasik-muzik/2026-12-26",
@@ -508,6 +520,18 @@
       "aired_at": "2026-12-10",
       "track_count": 10
     },
+    "standardfm/huseyin-karaca-mete-avunduk/2026-12-27": {
+      "episode_id": "standardfm/huseyin-karaca-mete-avunduk/2026-12-27",
+      "radio_id": "standardfm",
+      "program_id": -72439,
+      "program_slug": "huseyin-karaca-mete-avunduk",
+      "program_name": "Hüseyin Karaca & Mete Avunduk",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-27",
+      "aired_at": "2026-12-27",
+      "track_count": 60
+    },
     "standardfm/huseyin-karaca-mete-avunduk/2026-12-20": {
       "episode_id": "standardfm/huseyin-karaca-mete-avunduk/2026-12-20",
       "radio_id": "standardfm",
@@ -555,6 +579,18 @@
       "date": "2026-12-11",
       "aired_at": "2026-12-11",
       "track_count": 41
+    },
+    "standardfm/gece-yayini/2026-12-27": {
+      "episode_id": "standardfm/gece-yayini/2026-12-27",
+      "radio_id": "standardfm",
+      "program_id": -23042,
+      "program_slug": "gece-yayini",
+      "program_name": "Gece Yayını",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 120.0,
+      "date": "2026-12-27",
+      "aired_at": "2026-12-27",
+      "track_count": 97
     },
     "standardfm/gece-yayini/2026-12-26": {
       "episode_id": "standardfm/gece-yayini/2026-12-26",
