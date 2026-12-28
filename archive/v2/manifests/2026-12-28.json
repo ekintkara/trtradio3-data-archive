@@ -1,0 +1,302 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-28T15:12:00.730757+00:00",
+  "date": "2026-12-28",
+  "radios": [
+    "acikradyo",
+    "alemfm",
+    "joyfm",
+    "joyturk",
+    "metrofm",
+    "pal",
+    "palnostalji",
+    "radioeksen",
+    "radyo7",
+    "radyoodtu",
+    "show",
+    "show90lar",
+    "standardfm",
+    "superfm",
+    "trt",
+    "trtfm",
+    "virginradio",
+    "viva"
+  ],
+  "files": [
+    {
+      "path": "radios/acikradyo/2026/12/episodes.json",
+      "bytes": 121630,
+      "sha256": "a95e30266ead4df0a1ace6f733bd0eb27897da60ab7067b073fe9ad19732278c"
+    },
+    {
+      "path": "radios/acikradyo/2026/12/songs.json",
+      "bytes": 730597,
+      "sha256": "bf69c5070b6109b04e7f7710dd8dde329c0cd271bc986ae043691dff65cc3533"
+    },
+    {
+      "path": "radios/acikradyo/2026/12/plays.jsonl",
+      "bytes": 849199,
+      "sha256": "ca53186cb21a57d72defa618eddd1da8d0d966589dd76ba9f86d1515e378ddc7"
+    },
+    {
+      "path": "radios/standardfm/2026/12/episodes.json",
+      "bytes": 37387,
+      "sha256": "462bc329fc2f1710bd8a81cbe569b876cb45bd6c707918c26a2f856a335197b3"
+    },
+    {
+      "path": "radios/standardfm/2026/12/songs.json",
+      "bytes": 1104647,
+      "sha256": "82893e1921bdf8c84ff44ada97a78452e139c0190c5900ec6849513c73b3f04d"
+    },
+    {
+      "path": "radios/standardfm/2026/12/plays.jsonl",
+      "bytes": 1423513,
+      "sha256": "adf0be8e325809eeea7b23a9468e769e79931668cd507c884906513835cec0e3"
+    },
+    {
+      "path": "radios/alemfm/2026/12/episodes.json",
+      "bytes": 31275,
+      "sha256": "9a414ee5cad25ed2561c99a7edcc7d998a86a742eabf81ab8392c94b6f850886"
+    },
+    {
+      "path": "radios/alemfm/2026/12/songs.json",
+      "bytes": 477299,
+      "sha256": "0bde68b0d4b00f2f0e295cb290dc3bed0941986f2b3242b897a5ae88a97fa651"
+    },
+    {
+      "path": "radios/alemfm/2026/12/plays.jsonl",
+      "bytes": 925221,
+      "sha256": "a31af5c4bb08ac0982e24cbeec9333cf4be4f589338ac1774e9f8ad4f41ec34d"
+    },
+    {
+      "path": "radios/trt/2026/12/episodes.json",
+      "bytes": 105111,
+      "sha256": "450a322f355265660a2f474e3afc211214615dd397e957f62ff9c0f83c8a7f18"
+    },
+    {
+      "path": "radios/trt/2026/12/songs.json",
+      "bytes": 630684,
+      "sha256": "e49cad1ceacc2706d2055181739aa5ed8dfa2a957d153fa4e5ce1222062f2c08"
+    },
+    {
+      "path": "radios/trt/2026/12/plays.jsonl",
+      "bytes": 553282,
+      "sha256": "bd2b144ba3b4f8eb21ac0f8fa1115f99ffa0768ef17911f1212451e5786168e3"
+    },
+    {
+      "path": "radios/show/2026/12/episodes.json",
+      "bytes": 37972,
+      "sha256": "9e6eaf0041f22c5df4b16cfb3c6ad5e7a339865987d43afffc6fa81f67ba2d9d"
+    },
+    {
+      "path": "radios/show/2026/12/songs.json",
+      "bytes": 260654,
+      "sha256": "da4cd547d9946194c490a625997c1564427f9e163350a1d1131618caadbf1716"
+    },
+    {
+      "path": "radios/show/2026/12/plays.jsonl",
+      "bytes": 2185307,
+      "sha256": "80a4632d1d6b7b135931ae3e8541991551466bfcb96bdb973ad98051b3a7d61a"
+    },
+    {
+      "path": "radios/radyoodtu/2026/12/episodes.json",
+      "bytes": 56097,
+      "sha256": "667a3039989a1eb95984bd64d4ce17f6e6d6fe63074dc038a6d7a97efe958562"
+    },
+    {
+      "path": "radios/radyoodtu/2026/12/songs.json",
+      "bytes": 758760,
+      "sha256": "3ff226dc0e42a8f9a2da815c0b6a24752aa0bb3174b25fce8becc59af6a48380"
+    },
+    {
+      "path": "radios/radyoodtu/2026/12/plays.jsonl",
+      "bytes": 1690962,
+      "sha256": "b2202c30ef709a2f42309aa764aa3d09cfa177d0488e1f5bcb75b647bda7d6da"
+    },
+    {
+      "path": "radios/joyfm/2026/12/episodes.json",
+      "bytes": 560,
+      "sha256": "805ac8f406c86501ece53bec9b874a85f00e2d657811389490bf34df5ad0f6a1"
+    },
+    {
+      "path": "radios/joyfm/2026/12/songs.json",
+      "bytes": 51422,
+      "sha256": "51cf81e75987afe0ee183051787186bfc38835901b67e11e516cf8957f353260"
+    },
+    {
+      "path": "radios/joyfm/2026/12/plays.jsonl",
+      "bytes": 46571,
+      "sha256": "269f7915cc386e278cd04731a5d147cc82ea75f56e4250f604a95d605765f75e"
+    },
+    {
+      "path": "radios/joyturk/2026/12/episodes.json",
+      "bytes": 573,
+      "sha256": "c47848a45a1f094a0443e9a1b75caa3cd2356e3fdb24b46001e33c38236a4a36"
+    },
+    {
+      "path": "radios/joyturk/2026/12/songs.json",
+      "bytes": 46354,
+      "sha256": "4a2a1063180b8ab6cf0388a04511dcebc7ef36392de26b7b1cbf3664feb36db3"
+    },
+    {
+      "path": "radios/joyturk/2026/12/plays.jsonl",
+      "bytes": 47494,
+      "sha256": "0e0d3b10709a06f2a5a1d315ca9ca539538d462f7841c5accde764ee3ff48060"
+    },
+    {
+      "path": "radios/metrofm/2026/12/episodes.json",
+      "bytes": 574,
+      "sha256": "436d3c27aff7bf85783f85c8aef903f4d00addfb6a895ae663619709f632bef6"
+    },
+    {
+      "path": "radios/metrofm/2026/12/songs.json",
+      "bytes": 42874,
+      "sha256": "a16604154491a6ea25f587764c80c162768f824288db986761c99e76eed59d54"
+    },
+    {
+      "path": "radios/metrofm/2026/12/plays.jsonl",
+      "bytes": 57938,
+      "sha256": "0797dd0ff095e350fb6044ec92fa5e6686027126c9efa15d795700c24573dda9"
+    },
+    {
+      "path": "radios/pal/2026/12/episodes.json",
+      "bytes": 10468,
+      "sha256": "971e9556bd0748affb35ee4deb53e33e57905904b499582f135d9dbc005025dc"
+    },
+    {
+      "path": "radios/pal/2026/12/songs.json",
+      "bytes": 258641,
+      "sha256": "64aeb00e1503d890d688a788c68e33a6eb33c3fed32ae27078b6975b7994cc4b"
+    },
+    {
+      "path": "radios/pal/2026/12/plays.jsonl",
+      "bytes": 2472046,
+      "sha256": "d84a9949c7ad1598797d3456fa0478478b3577e96cfa5bd61c1b71cd147b6871"
+    },
+    {
+      "path": "radios/palnostalji/2026/12/episodes.json",
+      "bytes": 11728,
+      "sha256": "668d99e7bec98ebca554812e0a40953837d77eab73d327fb24e886408fa4dab7"
+    },
+    {
+      "path": "radios/palnostalji/2026/12/songs.json",
+      "bytes": 719647,
+      "sha256": "e09f085135b5a3aa4cad01658f892569a922b352ca44552f2a46e761568e635b"
+    },
+    {
+      "path": "radios/palnostalji/2026/12/plays.jsonl",
+      "bytes": 2209005,
+      "sha256": "e98ba0aa019e36eab82d3ce659722b0c3c14f742217e4dfc092ee78c915ab42c"
+    },
+    {
+      "path": "radios/radyo7/2026/12/episodes.json",
+      "bytes": 567,
+      "sha256": "c58eb1b126398ccd721e14ed8727391d468a86a8b449d1ce62bd8c3a2413c5f2"
+    },
+    {
+      "path": "radios/radyo7/2026/12/songs.json",
+      "bytes": 46977,
+      "sha256": "5e86a1804fda7007670f8d0e8bf689867b1f20de2c4e06c95f9d4246cd274c80"
+    },
+    {
+      "path": "radios/radyo7/2026/12/plays.jsonl",
+      "bytes": 42388,
+      "sha256": "04dde8f7f1829a513d7aedfbd787409771a1475467375583ea5131acdf2d085e"
+    },
+    {
+      "path": "radios/show90lar/2026/12/episodes.json",
+      "bytes": 9728,
+      "sha256": "e1435362c21527135d031de441b2c6ce325535156995496e60cd466c630349f6"
+    },
+    {
+      "path": "radios/show90lar/2026/12/songs.json",
+      "bytes": 240331,
+      "sha256": "54008a16b5e7d471a4ba1f54de19a0e1929c6d8ec568c2ad38f1c8800b6ae057"
+    },
+    {
+      "path": "radios/show90lar/2026/12/plays.jsonl",
+      "bytes": 1212171,
+      "sha256": "7ec99eb1bc42bb7a864a8970f00aee42f0d1f988368a6e9a07a13e9dabc2260f"
+    },
+    {
+      "path": "radios/superfm/2026/12/episodes.json",
+      "bytes": 573,
+      "sha256": "450c469b5a46aa4820a3a694702997d6e415341b1ac4cb7202b4125c9f97c575"
+    },
+    {
+      "path": "radios/superfm/2026/12/songs.json",
+      "bytes": 40234,
+      "sha256": "6b2b013a72b8d7077b4e9d2acfda141652aaa31964ba504c71e114f7a3a41b00"
+    },
+    {
+      "path": "radios/superfm/2026/12/plays.jsonl",
+      "bytes": 48829,
+      "sha256": "05bb3cc4af3c11fddf21e329143ee86550c523639e7df2f127351d880997b942"
+    },
+    {
+      "path": "radios/virginradio/2026/12/episodes.json",
+      "bytes": 602,
+      "sha256": "7fe26fe7f9f001b8f34133bc38760fd8a310b5adadbf44a7ad5190a795e8c7d2"
+    },
+    {
+      "path": "radios/virginradio/2026/12/songs.json",
+      "bytes": 36039,
+      "sha256": "620b5fa5266c6942286084d88ab35f2899cc5242405aa4a5265999b9032a61b0"
+    },
+    {
+      "path": "radios/virginradio/2026/12/plays.jsonl",
+      "bytes": 63387,
+      "sha256": "221226e1c2d75930507414a912396e0c526230bbad0447603401d8f36f68e8d1"
+    },
+    {
+      "path": "radios/radioeksen/2026/12/episodes.json",
+      "bytes": 40819,
+      "sha256": "4e726d0a38bd3feb8131c16b3fc291ed4ff0a6e14123ed2ea44716bb40f88eb0"
+    },
+    {
+      "path": "radios/radioeksen/2026/12/songs.json",
+      "bytes": 1063604,
+      "sha256": "b9dc50c5591c8b4d3fe160140a71a1031391896c8efc00a37d718d948551f624"
+    },
+    {
+      "path": "radios/radioeksen/2026/12/plays.jsonl",
+      "bytes": 1128392,
+      "sha256": "cd1a9dd5e1bf8dcce257177cd8b1d2a74eb75eea832c110b20011d281da621e6"
+    },
+    {
+      "path": "radios/viva/2026/12/episodes.json",
+      "bytes": 35785,
+      "sha256": "9015b901310c147e1969ec88bb77817a39e8eeab9465f8b5f0c2d57592e7d5c5"
+    },
+    {
+      "path": "radios/viva/2026/12/songs.json",
+      "bytes": 378331,
+      "sha256": "72cdf138491167598380ddf6dbe2aff5c5b1fd90373d4672e31c675cd5916e26"
+    },
+    {
+      "path": "radios/viva/2026/12/plays.jsonl",
+      "bytes": 2010220,
+      "sha256": "22e113138309d0151bcfec26269c2639ce31631055ce9efa5dbccb099b22640a"
+    },
+    {
+      "path": "radios/trtfm/2026/12/episodes.json",
+      "bytes": 4301,
+      "sha256": "e1532b65f21de1ef24e82551e0147131dd5f190352056ad2d02d0c2c32266399"
+    },
+    {
+      "path": "radios/trtfm/2026/12/songs.json",
+      "bytes": 44055,
+      "sha256": "edb33c597c0436e1af68f2e91eac942d708d31279cae213285bacf123e421e88"
+    },
+    {
+      "path": "radios/trtfm/2026/12/plays.jsonl",
+      "bytes": 40703,
+      "sha256": "f1290b9fa1f67affddc311d639e7d0461536c1df0a89032916a1746df8b96aea"
+    },
+    {
+      "path": "months.json",
+      "bytes": 1347,
+      "sha256": "5412e191522efd56c7ea3d9d9eea6df9cf7981efce05809c60e9d0563146aff6"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T12:24:40.252706+00:00",
+  "generated_at": "2026-12-28T15:12:00.730757+00:00",
   "radio_id": "radyoodtu",
   "month": "2026-12",
   "episodes": {
@@ -27,6 +27,18 @@
       "date": "2026-12-10",
       "aired_at": "2026-12-10",
       "track_count": 20
+    },
+    "radyoodtu/ogle-tatili/2026-12-28": {
+      "episode_id": "radyoodtu/ogle-tatili/2026-12-28",
+      "radio_id": "radyoodtu",
+      "program_id": 24,
+      "program_slug": "ogle-tatili",
+      "program_name": "Öğle Tatili",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 1.465484,
+      "date": "2026-12-28",
+      "aired_at": "2026-12-28",
+      "track_count": 17
     },
     "radyoodtu/ogle-tatili/2026-12-27": {
       "episode_id": "radyoodtu/ogle-tatili/2026-12-27",
@@ -196,6 +208,18 @@
       "aired_at": "2026-12-06",
       "track_count": 19
     },
+    "radyoodtu/ogle-sonrasi-kusagi/2026-12-28": {
+      "episode_id": "radyoodtu/ogle-sonrasi-kusagi/2026-12-28",
+      "radio_id": "radyoodtu",
+      "program_id": 29,
+      "program_slug": "ogle-sonrasi-kusagi",
+      "program_name": "Öğle Sonrası Kuşağı",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 1.920911,
+      "date": "2026-12-28",
+      "aired_at": "2026-12-28",
+      "track_count": 62
+    },
     "radyoodtu/ogle-sonrasi-kusagi/2026-12-24": {
       "episode_id": "radyoodtu/ogle-sonrasi-kusagi/2026-12-24",
       "radio_id": "radyoodtu",
@@ -280,6 +304,18 @@
       "aired_at": "2026-12-08",
       "track_count": 75
     },
+    "radyoodtu/ofis-kackini/2026-12-28": {
+      "episode_id": "radyoodtu/ofis-kackini/2026-12-28",
+      "radio_id": "radyoodtu",
+      "program_id": 19,
+      "program_slug": "ofis-kackini",
+      "program_name": "Ofis Kaçkını",
+      "program_start_time": "10:00",
+      "recording_start_offset_sec": 1.058913,
+      "date": "2026-12-28",
+      "aired_at": "2026-12-28",
+      "track_count": 33
+    },
     "radyoodtu/ofis-kackini/2026-12-27": {
       "episode_id": "radyoodtu/ofis-kackini/2026-12-27",
       "radio_id": "radyoodtu",
@@ -363,6 +399,18 @@
       "date": "2026-12-06",
       "aired_at": "2026-12-06",
       "track_count": 34
+    },
+    "radyoodtu/odtu-gelistirme-vakfi-okullarinin-sundugu-sabah-rutini/2026-12-28": {
+      "episode_id": "radyoodtu/odtu-gelistirme-vakfi-okullarinin-sundugu-sabah-rutini/2026-12-28",
+      "radio_id": "radyoodtu",
+      "program_id": 14,
+      "program_slug": "odtu-gelistirme-vakfi-okullarinin-sundugu-sabah-rutini",
+      "program_name": "ODTÜ Geliştirme Vakfı Okulları'nın Sunduğu Sabah Rutini",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 2113.295202,
+      "date": "2026-12-28",
+      "aired_at": "2026-12-28",
+      "track_count": 22
     },
     "radyoodtu/odtu-gelistirme-vakfi-okullarinin-sundugu-sabah-rutini/2026-12-27": {
       "episode_id": "radyoodtu/odtu-gelistirme-vakfi-okullarinin-sundugu-sabah-rutini/2026-12-27",
@@ -892,6 +940,18 @@
       "aired_at": "2026-12-03",
       "track_count": 19
     },
+    "radyoodtu/gunes-gozlugu/2026-12-28": {
+      "episode_id": "radyoodtu/gunes-gozlugu/2026-12-28",
+      "radio_id": "radyoodtu",
+      "program_id": 2,
+      "program_slug": "gunes-gozlugu",
+      "program_name": "Güneş Gözlüğü",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 287.835279,
+      "date": "2026-12-28",
+      "aired_at": "2026-12-28",
+      "track_count": 48
+    },
     "radyoodtu/gunes-gozlugu/2026-12-27": {
       "episode_id": "radyoodtu/gunes-gozlugu/2026-12-27",
       "radio_id": "radyoodtu",
@@ -1192,6 +1252,18 @@
       "aired_at": "2026-12-02",
       "track_count": 59
     },
+    "radyoodtu/evlere-servis-ege-yildizhan/2026-12-28": {
+      "episode_id": "radyoodtu/evlere-servis-ege-yildizhan/2026-12-28",
+      "radio_id": "radyoodtu",
+      "program_id": 44,
+      "program_slug": "evlere-servis-ege-yildizhan",
+      "program_name": "Evlere Servis (Ege Yıldızhan)",
+      "program_start_time": "18:00",
+      "recording_start_offset_sec": 10.254299,
+      "date": "2026-12-28",
+      "aired_at": "2026-12-28",
+      "track_count": 4
+    },
     "radyoodtu/evlere-servis-ege-yildizhan/2026-12-13": {
       "episode_id": "radyoodtu/evlere-servis-ege-yildizhan/2026-12-13",
       "radio_id": "radyoodtu",
@@ -1311,6 +1383,18 @@
       "date": "2026-12-11",
       "aired_at": "2026-12-11",
       "track_count": 22
+    },
+    "radyoodtu/arventonun-sundugu-carpi-5-sahra-topay/2026-12-28": {
+      "episode_id": "radyoodtu/arventonun-sundugu-carpi-5-sahra-topay/2026-12-28",
+      "radio_id": "radyoodtu",
+      "program_id": 39,
+      "program_slug": "arventonun-sundugu-carpi-5-sahra-topay",
+      "program_name": "Arvento'nun Sunduğu Çarpı 5 (Sahra Topay)",
+      "program_start_time": "17:00",
+      "recording_start_offset_sec": 1.474293,
+      "date": "2026-12-28",
+      "aired_at": "2026-12-28",
+      "track_count": 17
     },
     "radyoodtu/arventonun-sundugu-carpi-5-sahra-topay/2026-12-16": {
       "episode_id": "radyoodtu/arventonun-sundugu-carpi-5-sahra-topay/2026-12-16",

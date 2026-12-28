@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-28T15:12:00.730757+00:00",
+  "radio_id": "superfm",
+  "month": "2026-12",
+  "episodes": {
+    "superfm/canli-yayin-superfm/2026-12-28": {
+      "episode_id": "superfm/canli-yayin-superfm/2026-12-28",
+      "radio_id": "superfm",
+      "program_id": 15559,
+      "program_slug": "canli-yayin-superfm",
+      "program_name": "Canlı Yayın",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 677.02592,
+      "date": "2026-12-28",
+      "aired_at": "2026-12-28",
+      "track_count": 183
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T12:24:40.252706+00:00",
+  "generated_at": "2026-12-28T15:12:00.730757+00:00",
   "radio_id": "alemfm",
   "month": "2026-12",
   "episodes": {
@@ -51,6 +51,18 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 5
+    },
+    "alemfm/serdar-gokalp-serdar-trafikte/2026-12-28": {
+      "episode_id": "alemfm/serdar-gokalp-serdar-trafikte/2026-12-28",
+      "radio_id": "alemfm",
+      "program_id": 10833,
+      "program_slug": "serdar-gokalp-serdar-trafikte",
+      "program_name": "Serdar Gökalp - Serdar Trafikte",
+      "program_start_time": "16:00",
+      "recording_start_offset_sec": 0.014084,
+      "date": "2026-12-28",
+      "aired_at": "2026-12-28",
+      "track_count": 21
     },
     "alemfm/serdar-gokalp-serdar-trafikte/2026-12-22": {
       "episode_id": "alemfm/serdar-gokalp-serdar-trafikte/2026-12-22",
@@ -207,6 +219,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 32
+    },
+    "alemfm/fatih-yildirim-umut-bezgin-kafa-acan-uzman/2026-12-28": {
+      "episode_id": "alemfm/fatih-yildirim-umut-bezgin-kafa-acan-uzman/2026-12-28",
+      "radio_id": "alemfm",
+      "program_id": 10831,
+      "program_slug": "fatih-yildirim-umut-bezgin-kafa-acan-uzman",
+      "program_name": "Fatih Yıldırım & Umut Bezgin - Kafa Açan Uzman",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 5592.269204,
+      "date": "2026-12-28",
+      "aired_at": "2026-12-28",
+      "track_count": 4
     },
     "alemfm/fatih-yildirim-umut-bezgin-kafa-acan-uzman/2026-12-25": {
       "episode_id": "alemfm/fatih-yildirim-umut-bezgin-kafa-acan-uzman/2026-12-25",
@@ -388,6 +412,18 @@
       "aired_at": "2026-12-03",
       "track_count": 16
     },
+    "alemfm/fatih-yildirim-izlenecek-bisey-degil/2026-12-28": {
+      "episode_id": "alemfm/fatih-yildirim-izlenecek-bisey-degil/2026-12-28",
+      "radio_id": "alemfm",
+      "program_id": 10834,
+      "program_slug": "fatih-yildirim-izlenecek-bisey-degil",
+      "program_name": "Fatih Yıldırım - İzlenecek Bi’şey Değil",
+      "program_start_time": "18:00",
+      "recording_start_offset_sec": 0.219969,
+      "date": "2026-12-28",
+      "aired_at": "2026-12-28",
+      "track_count": 4
+    },
     "alemfm/fatih-yildirim-izlenecek-bisey-degil/2026-12-16": {
       "episode_id": "alemfm/fatih-yildirim-izlenecek-bisey-degil/2026-12-16",
       "radio_id": "alemfm",
@@ -495,6 +531,18 @@
       "date": "2026-12-12",
       "aired_at": "2026-12-12",
       "track_count": 359
+    },
+    "alemfm/alemin-en-iyileri/2026-12-28": {
+      "episode_id": "alemfm/alemin-en-iyileri/2026-12-28",
+      "radio_id": "alemfm",
+      "program_id": 10832,
+      "program_slug": "alemin-en-iyileri",
+      "program_name": "Alem’in En İyileri",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-28",
+      "aired_at": "2026-12-28",
+      "track_count": 135
     },
     "alemfm/alemin-en-iyileri/2026-12-27": {
       "episode_id": "alemfm/alemin-en-iyileri/2026-12-27",

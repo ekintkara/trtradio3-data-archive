@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T12:24:40.252706+00:00",
+  "generated_at": "2026-12-28T15:12:00.730757+00:00",
   "radio_id": "show90lar",
   "month": "2026-12",
   "episodes": {
+    "show90lar/canli-yayin-show90lar/2026-12-28": {
+      "episode_id": "show90lar/canli-yayin-show90lar/2026-12-28",
+      "radio_id": "show90lar",
+      "program_id": 10853,
+      "program_slug": "canli-yayin-show90lar",
+      "program_name": "Canlı Yayın",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 527.035356,
+      "date": "2026-12-28",
+      "aired_at": "2026-12-28",
+      "track_count": 206
+    },
     "show90lar/canli-yayin-show90lar/2026-12-27": {
       "episode_id": "show90lar/canli-yayin-show90lar/2026-12-27",
       "radio_id": "show90lar",
