@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T15:12:00.730757+00:00",
+  "generated_at": "2026-12-29T14:17:02.957529+00:00",
   "radio_id": "trt",
   "month": "2026-12",
   "episodes": {
+    "trt/zamanin-ruhu/2026-12-29": {
+      "episode_id": "trt/zamanin-ruhu/2026-12-29",
+      "radio_id": "trt",
+      "program_id": 15397,
+      "program_slug": "zamanin-ruhu",
+      "program_name": "Zamanın Ruhu",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 1.379167,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 14
+    },
     "trt/zamanin-ruhu/2026-12-22": {
       "episode_id": "trt/zamanin-ruhu/2026-12-22",
       "radio_id": "trt",
@@ -520,6 +532,18 @@
       "aired_at": "2026-12-05",
       "track_count": 7
     },
+    "trt/radyo-3-sabah/2026-12-29": {
+      "episode_id": "trt/radyo-3-sabah/2026-12-29",
+      "radio_id": "trt",
+      "program_id": 15394,
+      "program_slug": "radyo-3-sabah",
+      "program_name": "Radyo 3 Sabah",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 0.861777,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 7
+    },
     "trt/radyo-3-sabah/2026-12-28": {
       "episode_id": "trt/radyo-3-sabah/2026-12-28",
       "radio_id": "trt",
@@ -771,6 +795,18 @@
       "date": "2026-12-03",
       "aired_at": "2026-12-03",
       "track_count": 3
+    },
+    "trt/radyo-3-gunisigi/2026-12-29": {
+      "episode_id": "trt/radyo-3-gunisigi/2026-12-29",
+      "radio_id": "trt",
+      "program_id": 15393,
+      "program_slug": "radyo-3-gunisigi",
+      "program_name": "Radyo 3 Günışığı",
+      "program_start_time": "07:05",
+      "recording_start_offset_sec": 0.509144,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 12
     },
     "trt/radyo-3-gunisigi/2026-12-11": {
       "episode_id": "trt/radyo-3-gunisigi/2026-12-11",
@@ -1132,6 +1168,18 @@
       "aired_at": "2026-12-06",
       "track_count": 3
     },
+    "trt/muzikli-gunce/2026-12-29": {
+      "episode_id": "trt/muzikli-gunce/2026-12-29",
+      "radio_id": "trt",
+      "program_id": 15400,
+      "program_slug": "muzikli-gunce",
+      "program_name": "Müzikli Günce",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 1.158502,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 4
+    },
     "trt/muzikli-gunce/2026-12-22": {
       "episode_id": "trt/muzikli-gunce/2026-12-22",
       "radio_id": "trt",
@@ -1154,6 +1202,30 @@
       "recording_start_offset_sec": 0.0,
       "date": "2026-12-08",
       "aired_at": "2026-12-08",
+      "track_count": 4
+    },
+    "trt/muzik-hafizasi/2026-12-29": {
+      "episode_id": "trt/muzik-hafizasi/2026-12-29",
+      "radio_id": "trt",
+      "program_id": 15405,
+      "program_slug": "muzik-hafizasi",
+      "program_name": "Müzik Hafızası",
+      "program_start_time": "17:05",
+      "recording_start_offset_sec": 0.526776,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 2
+    },
+    "trt/muzigin-rotasi/2026-12-29": {
+      "episode_id": "trt/muzigin-rotasi/2026-12-29",
+      "radio_id": "trt",
+      "program_id": 15395,
+      "program_slug": "muzigin-rotasi",
+      "program_name": "Müziğin Rotası",
+      "program_start_time": "09:00",
+      "recording_start_offset_sec": 4.478677,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
       "track_count": 4
     },
     "trt/muzigin-rotasi/2026-12-22": {
@@ -1600,6 +1672,18 @@
       "aired_at": "2026-12-11",
       "track_count": 0
     },
+    "trt/gunumuzu-dinlemek/2026-12-29": {
+      "episode_id": "trt/gunumuzu-dinlemek/2026-12-29",
+      "radio_id": "trt",
+      "program_id": 15401,
+      "program_slug": "gunumuzu-dinlemek",
+      "program_name": "Günümüzü Dinlemek",
+      "program_start_time": "14:00",
+      "recording_start_offset_sec": 0.7627,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 9
+    },
     "trt/gunumuzu-dinlemek/2026-12-22": {
       "episode_id": "trt/gunumuzu-dinlemek/2026-12-22",
       "radio_id": "trt",
@@ -1635,6 +1719,18 @@
       "date": "2026-12-10",
       "aired_at": "2026-12-10",
       "track_count": 9
+    },
+    "trt/gulsin-onayla-r-3-atolyesi/2026-12-29": {
+      "episode_id": "trt/gulsin-onayla-r-3-atolyesi/2026-12-29",
+      "radio_id": "trt",
+      "program_id": 15402,
+      "program_slug": "gulsin-onayla-r-3-atolyesi",
+      "program_name": "Gülsin Onay'la Radyo 3 Atölyesi",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 1.557868,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 16
     },
     "trt/gulsin-onayla-r-3-atolyesi/2026-12-22": {
       "episode_id": "trt/gulsin-onayla-r-3-atolyesi/2026-12-22",
@@ -1731,6 +1827,18 @@
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
       "track_count": 3
+    },
+    "trt/gece-ve-muzik/2026-12-29": {
+      "episode_id": "trt/gece-ve-muzik/2026-12-29",
+      "radio_id": "trt",
+      "program_id": 15390,
+      "program_slug": "gece-ve-muzik",
+      "program_name": "Gece ve Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 391.662877,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 11
     },
     "trt/gece-ve-muzik/2026-12-28": {
       "episode_id": "trt/gece-ve-muzik/2026-12-28",
@@ -2115,6 +2223,18 @@
       "date": "2026-12-20",
       "aired_at": "2026-12-20",
       "track_count": 5
+    },
+    "trt/ebu-euroclassic-notturno/2026-12-29": {
+      "episode_id": "trt/ebu-euroclassic-notturno/2026-12-29",
+      "radio_id": "trt",
+      "program_id": 15391,
+      "program_slug": "ebu-euroclassic-notturno",
+      "program_name": "EBU Euroclassic Notturno",
+      "program_start_time": "01:00",
+      "recording_start_offset_sec": 0.350245,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 14
     },
     "trt/ebu-euroclassic-notturno/2026-12-28": {
       "episode_id": "trt/ebu-euroclassic-notturno/2026-12-28",
@@ -2596,6 +2716,18 @@
       "aired_at": "2026-12-09",
       "track_count": 1
     },
+    "trt/dinleti/2026-12-29": {
+      "episode_id": "trt/dinleti/2026-12-29",
+      "radio_id": "trt",
+      "program_id": 15396,
+      "program_slug": "dinleti",
+      "program_name": "Dinleti",
+      "program_start_time": "10:00",
+      "recording_start_offset_sec": 1.025496,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 8
+    },
     "trt/dinleti/2026-12-22": {
       "episode_id": "trt/dinleti/2026-12-22",
       "radio_id": "trt",
@@ -2632,6 +2764,18 @@
       "aired_at": "2026-12-20",
       "track_count": 0
     },
+    "trt/digerkam/2026-12-29": {
+      "episode_id": "trt/digerkam/2026-12-29",
+      "radio_id": "trt",
+      "program_id": 1705,
+      "program_slug": "digerkam",
+      "program_name": "Diğerkâm",
+      "program_start_time": "16:30",
+      "recording_start_offset_sec": 1.136721,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 0
+    },
     "trt/devr-i-alem/2026-12-06": {
       "episode_id": "trt/devr-i-alem/2026-12-06",
       "radio_id": "trt",
@@ -2643,6 +2787,18 @@
       "date": "2026-12-06",
       "aired_at": "2026-12-06",
       "track_count": 13
+    },
+    "trt/defterimdeki-notalar/2026-12-29": {
+      "episode_id": "trt/defterimdeki-notalar/2026-12-29",
+      "radio_id": "trt",
+      "program_id": 15403,
+      "program_slug": "defterimdeki-notalar",
+      "program_name": "Defterimdeki Notalar",
+      "program_start_time": "16:00",
+      "recording_start_offset_sec": 1.143826,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 6
     },
     "trt/defterimdeki-notalar/2026-12-22": {
       "episode_id": "trt/defterimdeki-notalar/2026-12-22",
@@ -3111,6 +3267,18 @@
       "date": "2026-12-12",
       "aired_at": "2026-12-12",
       "track_count": 0
+    },
+    "trt/akdeniz-melodileri/2026-12-29": {
+      "episode_id": "trt/akdeniz-melodileri/2026-12-29",
+      "radio_id": "trt",
+      "program_id": 15399,
+      "program_slug": "akdeniz-melodileri",
+      "program_name": "Akdeniz Melodileri",
+      "program_start_time": "12:05",
+      "recording_start_offset_sec": 1.632603,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 8
     },
     "trt/acik-deniz/2026-12-19": {
       "episode_id": "trt/acik-deniz/2026-12-19",

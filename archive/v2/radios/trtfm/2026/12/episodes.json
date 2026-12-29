@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T15:12:00.730757+00:00",
+  "generated_at": "2026-12-29T14:17:02.957529+00:00",
   "radio_id": "trtfm",
   "month": "2026-12",
   "episodes": {
+    "trtfm/trt-fm-uyandirma-servisi/2026-12-29": {
+      "episode_id": "trtfm/trt-fm-uyandirma-servisi/2026-12-29",
+      "radio_id": "trtfm",
+      "program_id": 15620,
+      "program_slug": "trt-fm-uyandirma-servisi",
+      "program_name": "Uyandırma Servisi",
+      "program_start_time": "07:05",
+      "recording_start_offset_sec": 0.596399,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 20
+    },
     "trtfm/trt-fm-uyandirma-servisi/2026-12-28": {
       "episode_id": "trtfm/trt-fm-uyandirma-servisi/2026-12-28",
       "radio_id": "trtfm",
@@ -15,6 +27,18 @@
       "date": "2026-12-28",
       "aired_at": "2026-12-28",
       "track_count": 9
+    },
+    "trtfm/trt-fm-tempo/2026-12-29": {
+      "episode_id": "trtfm/trt-fm-tempo/2026-12-29",
+      "radio_id": "trtfm",
+      "program_id": 15627,
+      "program_slug": "trt-fm-tempo",
+      "program_name": "TRT FM Tempo",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 1.700667,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 21
     },
     "trtfm/trt-fm-tempo/2026-12-28": {
       "episode_id": "trtfm/trt-fm-tempo/2026-12-28",
@@ -28,6 +52,18 @@
       "aired_at": "2026-12-28",
       "track_count": 19
     },
+    "trtfm/trt-fm-son-durak/2026-12-29": {
+      "episode_id": "trtfm/trt-fm-son-durak/2026-12-29",
+      "radio_id": "trtfm",
+      "program_id": 15631,
+      "program_slug": "trt-fm-son-durak",
+      "program_name": "Son Durak",
+      "program_start_time": "17:05",
+      "recording_start_offset_sec": 0.641729,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 2
+    },
     "trtfm/trt-fm-son-durak/2026-12-28": {
       "episode_id": "trtfm/trt-fm-son-durak/2026-12-28",
       "radio_id": "trtfm",
@@ -39,6 +75,18 @@
       "date": "2026-12-28",
       "aired_at": "2026-12-28",
       "track_count": 15
+    },
+    "trtfm/trt-fm-pop-express/2026-12-29": {
+      "episode_id": "trtfm/trt-fm-pop-express/2026-12-29",
+      "radio_id": "trtfm",
+      "program_id": 15629,
+      "program_slug": "trt-fm-pop-express",
+      "program_name": "Pop Express",
+      "program_start_time": "16:05",
+      "recording_start_offset_sec": 0.387658,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 23
     },
     "trtfm/trt-fm-pop-express/2026-12-28": {
       "episode_id": "trtfm/trt-fm-pop-express/2026-12-28",
@@ -52,6 +100,18 @@
       "aired_at": "2026-12-28",
       "track_count": 25
     },
+    "trtfm/trt-fm-her-sey-10da/2026-12-29": {
+      "episode_id": "trtfm/trt-fm-her-sey-10da/2026-12-29",
+      "radio_id": "trtfm",
+      "program_id": 15622,
+      "program_slug": "trt-fm-her-sey-10da",
+      "program_name": "Her Şey 10'da",
+      "program_start_time": "10:05",
+      "recording_start_offset_sec": 0.894691,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 25
+    },
     "trtfm/trt-fm-her-sey-10da/2026-12-28": {
       "episode_id": "trtfm/trt-fm-her-sey-10da/2026-12-28",
       "radio_id": "trtfm",
@@ -63,6 +123,18 @@
       "date": "2026-12-28",
       "aired_at": "2026-12-28",
       "track_count": 21
+    },
+    "trtfm/trt-fm-hepsi-hit/2026-12-29": {
+      "episode_id": "trtfm/trt-fm-hepsi-hit/2026-12-29",
+      "radio_id": "trtfm",
+      "program_id": 15623,
+      "program_slug": "trt-fm-hepsi-hit",
+      "program_name": "Hepsi Hit",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 1.296739,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 15
     },
     "trtfm/trt-fm-hepsi-hit/2026-12-28": {
       "episode_id": "trtfm/trt-fm-hepsi-hit/2026-12-28",
@@ -88,6 +160,30 @@
       "aired_at": "2026-12-28",
       "track_count": 1
     },
+    "trtfm/trt-fm-geceye-yolculuk/2026-12-29": {
+      "episode_id": "trtfm/trt-fm-geceye-yolculuk/2026-12-29",
+      "radio_id": "trtfm",
+      "program_id": 15615,
+      "program_slug": "trt-fm-geceye-yolculuk",
+      "program_name": "Geceye Yolculuk",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 571.80512,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 7
+    },
+    "trtfm/trt-fm-geceden-sabaha/2026-12-29": {
+      "episode_id": "trtfm/trt-fm-geceden-sabaha/2026-12-29",
+      "radio_id": "trtfm",
+      "program_id": 15618,
+      "program_slug": "trt-fm-geceden-sabaha",
+      "program_name": "TRT FM Geceden Sabaha",
+      "program_start_time": "02:05",
+      "recording_start_offset_sec": 0.757802,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 74
+    },
     "trtfm/trt-fm-geceden-sabaha/2026-12-28": {
       "episode_id": "trtfm/trt-fm-geceden-sabaha/2026-12-28",
       "radio_id": "trtfm",
@@ -100,6 +196,18 @@
       "aired_at": "2026-12-28",
       "track_count": 13
     },
+    "trtfm/trt-fm-frekans/2026-12-29": {
+      "episode_id": "trtfm/trt-fm-frekans/2026-12-29",
+      "radio_id": "trtfm",
+      "program_id": 15626,
+      "program_slug": "trt-fm-frekans",
+      "program_name": "Frekans",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 27
+    },
     "trtfm/trt-fm-frekans/2026-12-28": {
       "episode_id": "trtfm/trt-fm-frekans/2026-12-28",
       "radio_id": "trtfm",
@@ -111,6 +219,18 @@
       "date": "2026-12-28",
       "aired_at": "2026-12-28",
       "track_count": 30
+    },
+    "trtfm/trt-fm-akustik-performans/2026-12-29": {
+      "episode_id": "trtfm/trt-fm-akustik-performans/2026-12-29",
+      "radio_id": "trtfm",
+      "program_id": 15617,
+      "program_slug": "trt-fm-akustik-performans",
+      "program_name": "Akustik Performans",
+      "program_start_time": "01:05",
+      "recording_start_offset_sec": 0.634232,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 2
     },
     "trtfm/trt-fm-akustik-performans/2026-12-28": {
       "episode_id": "trtfm/trt-fm-akustik-performans/2026-12-28",

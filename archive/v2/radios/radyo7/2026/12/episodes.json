@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T15:12:00.730757+00:00",
+  "generated_at": "2026-12-29T14:17:02.957529+00:00",
   "radio_id": "radyo7",
   "month": "2026-12",
   "episodes": {
+    "radyo7/canli-yayin-radyo7/2026-12-29": {
+      "episode_id": "radyo7/canli-yayin-radyo7/2026-12-29",
+      "radio_id": "radyo7",
+      "program_id": 15725,
+      "program_slug": "canli-yayin-radyo7",
+      "program_name": "Canlı Yayın",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 602.353521,
+      "date": "2026-12-29",
+      "aired_at": "2026-12-29",
+      "track_count": 201
+    },
     "radyo7/canli-yayin-radyo7/2026-12-28": {
       "episode_id": "radyo7/canli-yayin-radyo7/2026-12-28",
       "radio_id": "radyo7",
