@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T14:17:02.957529+00:00",
+  "generated_at": "2026-12-30T13:27:17.685354+00:00",
   "radio_id": "joyfm",
   "month": "2026-12",
   "songs": {
@@ -14,6 +14,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "82-jTNka3uc",
+      "alternatives": []
+    },
+    "00936d3a31dd01c22075": {
+      "song_id": "00936d3a31dd01c22075",
+      "title": "Memories",
+      "artist": "Maroon 5",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "pop",
+      "youtube_video_id": "SlPhMPnQ58k",
       "alternatives": []
     },
     "013910b72a3af658847a": {
@@ -50,6 +62,42 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "DeumyOzKqgI",
+      "alternatives": []
+    },
+    "02433375f6d248df48c5": {
+      "song_id": "02433375f6d248df48c5",
+      "title": "You'll Never Find Another Love Like Mine",
+      "artist": "Michael Buble / Laura Pausini",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "02sxdNxUvaE",
+      "alternatives": []
+    },
+    "02ce597ba18782a1e2c2": {
+      "song_id": "02ce597ba18782a1e2c2",
+      "title": "Beat 'Em Up",
+      "artist": "Frida Green",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "SFw6ZmxwaHE",
+      "alternatives": []
+    },
+    "031b71c9325b0281c26e": {
+      "song_id": "031b71c9325b0281c26e",
+      "title": "KISS",
+      "artist": "PRINCE",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "H9tEvfIsDyo",
       "alternatives": []
     },
     "03bbda71a78874b14516": {
@@ -112,6 +160,18 @@
       "youtube_video_id": "DLV8FpyxZPQ",
       "alternatives": []
     },
+    "0756263326ce88e8493a": {
+      "song_id": "0756263326ce88e8493a",
+      "title": "Bagatelle",
+      "artist": "Tallisker",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "8GV0aMd754Y",
+      "alternatives": []
+    },
     "08516a4bae500f0fb7b9": {
       "song_id": "08516a4bae500f0fb7b9",
       "title": "I Was Made For Lovin’ You",
@@ -122,6 +182,42 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "gaD55NqPJA0",
+      "alternatives": []
+    },
+    "089cbfb7abcaaf9942e1": {
+      "song_id": "089cbfb7abcaaf9942e1",
+      "title": "Wish I Didn't Miss You",
+      "artist": "Angie Stone",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "U5jZumynw7U",
+      "alternatives": []
+    },
+    "08acfda3041f139495cc": {
+      "song_id": "08acfda3041f139495cc",
+      "title": "Byzantine Meditation",
+      "artist": "Antaeus",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Lg-64d2iZ10",
+      "alternatives": []
+    },
+    "08ad2ed91916c48671af": {
+      "song_id": "08ad2ed91916c48671af",
+      "title": "Crying",
+      "artist": "Roy Orbison",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "qLC9o_unLq4",
       "alternatives": []
     },
     "08f9cd2490d4f32e54f4": {
@@ -172,6 +268,42 @@
       "youtube_video_id": "f4Mc-NYPHaQ",
       "alternatives": []
     },
+    "09cea2179a1a759e6ddf": {
+      "song_id": "09cea2179a1a759e6ddf",
+      "title": "I Like The Way You Kiss Me",
+      "artist": "Cat Burns",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "g-PulzTBU3U",
+      "alternatives": []
+    },
+    "0a753c5225553038bea9": {
+      "song_id": "0a753c5225553038bea9",
+      "title": "2 Become 1",
+      "artist": "Spice Girls",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "FA5jsa1lR9c",
+      "alternatives": []
+    },
+    "0b68e669b24f11ad2e54": {
+      "song_id": "0b68e669b24f11ad2e54",
+      "title": "What Goes Around",
+      "artist": "Justin Timberlake",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "TOrnUquxtwA",
+      "alternatives": []
+    },
     "0c047430874b56adf068": {
       "song_id": "0c047430874b56adf068",
       "title": "Here She Comes Again",
@@ -184,6 +316,30 @@
       "youtube_video_id": "CWByaZBgQBs",
       "alternatives": []
     },
+    "0c07827525f4e01332eb": {
+      "song_id": "0c07827525f4e01332eb",
+      "title": "You're Still The One",
+      "artist": "Shania Twain",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "pop",
+      "youtube_video_id": "KNZH-emehxA",
+      "alternatives": []
+    },
+    "0c331091bd6f1e7fd16d": {
+      "song_id": "0c331091bd6f1e7fd16d",
+      "title": "Nunca",
+      "artist": "Adrian Quesada / Angelica Garcia",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "H5Qz9hQXYQE",
+      "alternatives": []
+    },
     "0c8e314eddf9ff32a0af": {
       "song_id": "0c8e314eddf9ff32a0af",
       "title": "Don't Be Like That",
@@ -194,6 +350,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "Dgnh_6Gileo",
+      "alternatives": []
+    },
+    "0cdd4f8c5f354ab6c3c9": {
+      "song_id": "0cdd4f8c5f354ab6c3c9",
+      "title": "Hotline Bling",
+      "artist": "Drake",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "uxpDa-c-4Mc",
       "alternatives": []
     },
     "0d5dafd4838f9342e87b": {
@@ -254,6 +422,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "hs8WNk8tDsg",
+      "alternatives": []
+    },
+    "0e53ee4b455ba9ecf95b": {
+      "song_id": "0e53ee4b455ba9ecf95b",
+      "title": "Waiting For The Dawn",
+      "artist": "Sum Sun",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "i3AY37ke5z8",
       "alternatives": []
     },
     "0e85a8375b17251e65aa": {
@@ -340,6 +520,54 @@
       "youtube_video_id": "W28-jRDJ1Xs",
       "alternatives": []
     },
+    "11ceb8edd5c0f58394f8": {
+      "song_id": "11ceb8edd5c0f58394f8",
+      "title": "Pa' Bailar",
+      "artist": "Bajofondo",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "riuF_Ur3unc",
+      "alternatives": []
+    },
+    "13279236ebba60221eec": {
+      "song_id": "13279236ebba60221eec",
+      "title": "Hold Me Now",
+      "artist": "Johnny Logan",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "gl2yKH5zbyo",
+      "alternatives": []
+    },
+    "158514412d5489dac32c": {
+      "song_id": "158514412d5489dac32c",
+      "title": "Bomboloni",
+      "artist": "Aurelie Saada",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "7VwVG41OdyA",
+      "alternatives": []
+    },
+    "15dcd84d57b3ba788f57": {
+      "song_id": "15dcd84d57b3ba788f57",
+      "title": "Saving All My Love for You",
+      "artist": "Whitney Houston",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ewxmv2tyeRs",
+      "alternatives": []
+    },
     "1752128ebb5d927783c3": {
       "song_id": "1752128ebb5d927783c3",
       "title": "Beautiful Maria Of My Soul",
@@ -376,6 +604,54 @@
       "youtube_video_id": "otQxcGdxWkU",
       "alternatives": []
     },
+    "19be3dc4375d77e9fcdd": {
+      "song_id": "19be3dc4375d77e9fcdd",
+      "title": "La Serenessima",
+      "artist": "Rondò Veneziano",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Y4FrnrD7jCA",
+      "alternatives": []
+    },
+    "19d4b73badb78604fadb": {
+      "song_id": "19d4b73badb78604fadb",
+      "title": "Nocturne",
+      "artist": "Secret Garden",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "y5beWOIecS4",
+      "alternatives": []
+    },
+    "1a0803c2892939179c3c": {
+      "song_id": "1a0803c2892939179c3c",
+      "title": "Los Bilbilicos",
+      "artist": "Consuelo Luz",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "electronic; downtempo; ambient",
+      "youtube_video_id": "Bm_uWfF8rhs",
+      "alternatives": []
+    },
+    "1cf51dd1930d6d58f490": {
+      "song_id": "1cf51dd1930d6d58f490",
+      "title": "Without You",
+      "artist": "Chris De Burgh",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "9bp9r2gLuBk",
+      "alternatives": []
+    },
     "1d3a40eb94a91b59e9f3": {
       "song_id": "1d3a40eb94a91b59e9f3",
       "title": "Home",
@@ -400,6 +676,18 @@
       "youtube_video_id": "Oy7qysvQKLM",
       "alternatives": []
     },
+    "1da86f36ba0336cb2a5f": {
+      "song_id": "1da86f36ba0336cb2a5f",
+      "title": "Castle In The Snow",
+      "artist": "Kadebostany",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ZQaBcNI_AoM",
+      "alternatives": []
+    },
     "1dd0bed2ef94efe805d2": {
       "song_id": "1dd0bed2ef94efe805d2",
       "title": "Honey Honey",
@@ -422,6 +710,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "RUmdWdEgHgk",
+      "alternatives": []
+    },
+    "1f01b3801012df56da32": {
+      "song_id": "1f01b3801012df56da32",
+      "title": "Harleys In Hawaii",
+      "artist": "Katy Perry",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "sQEgklEwhSo",
       "alternatives": []
     },
     "1f49664e649276e19ccf": {
@@ -484,6 +784,30 @@
       "youtube_video_id": "mHj-YRVFXEk",
       "alternatives": []
     },
+    "21ee0c65c0524496bfb2": {
+      "song_id": "21ee0c65c0524496bfb2",
+      "title": "Don't Look Any Further",
+      "artist": "Meshell Ndegeocello",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "JfQitS14xkw",
+      "alternatives": []
+    },
+    "2214f0347876cecdbfad": {
+      "song_id": "2214f0347876cecdbfad",
+      "title": "Grenade",
+      "artist": "Bruno Mars",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "SR6iYWJxHqs",
+      "alternatives": []
+    },
     "225663dfbf6f671072ce": {
       "song_id": "225663dfbf6f671072ce",
       "title": "Forever Young",
@@ -518,6 +842,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "Edwsf-8F3sI",
+      "alternatives": []
+    },
+    "236cdad70876d800e777": {
+      "song_id": "236cdad70876d800e777",
+      "title": "Another Girl",
+      "artist": "Blue Café",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "dQZBJBUlMBk",
       "alternatives": []
     },
     "23906041fcd90aaf5c8d": {
@@ -556,6 +892,30 @@
       "youtube_video_id": "-UE7tXDKIus",
       "alternatives": []
     },
+    "24852b48d36bb4c83ad2": {
+      "song_id": "24852b48d36bb4c83ad2",
+      "title": "So What",
+      "artist": "Zeina",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "4qDlHQ5Np3I",
+      "alternatives": []
+    },
+    "248ba0c7938beee06d70": {
+      "song_id": "248ba0c7938beee06d70",
+      "title": "Don't Dream It's Over",
+      "artist": "Paul Young",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "73f6Q_o09Bg",
+      "alternatives": []
+    },
     "24d147d2f39e7b04b883": {
       "song_id": "24d147d2f39e7b04b883",
       "title": "Take Me There",
@@ -580,6 +940,18 @@
       "youtube_video_id": "6JnGBs88sL0",
       "alternatives": []
     },
+    "254e9749f29c51ef81e0": {
+      "song_id": "254e9749f29c51ef81e0",
+      "title": "Do You Really Want To Hurt Me",
+      "artist": "Nouvelle Vague",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "CE11GezK8xo",
+      "alternatives": []
+    },
     "255d8dba8d630f640c82": {
       "song_id": "255d8dba8d630f640c82",
       "title": "Mad Woman",
@@ -590,6 +962,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "gmfxU5ln0Bw",
+      "alternatives": []
+    },
+    "255f666da9bb757a17d5": {
+      "song_id": "255f666da9bb757a17d5",
+      "title": "Loser",
+      "artist": "Tame Impala",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "s3a4OQR-10M",
       "alternatives": []
     },
     "27c5c9c366aace47a99f": {
@@ -628,6 +1012,18 @@
       "youtube_video_id": "yKmG1Hll6Sk",
       "alternatives": []
     },
+    "29ce3a2b8071c4458630": {
+      "song_id": "29ce3a2b8071c4458630",
+      "title": "Because The Night",
+      "artist": "10,000 Maniacs",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_AQByCFr0gs",
+      "alternatives": []
+    },
     "29fecd7985fcce8aa9c0": {
       "song_id": "29fecd7985fcce8aa9c0",
       "title": "Love Again",
@@ -638,6 +1034,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "BC19kwABFwc",
+      "alternatives": []
+    },
+    "2b41436209759b0f1579": {
+      "song_id": "2b41436209759b0f1579",
+      "title": "Hey Gringo",
+      "artist": "Kaleo",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "6wAoiEc1X7Q",
       "alternatives": []
     },
     "2bb009e9dc95560f1bba": {
@@ -724,6 +1132,18 @@
       "youtube_video_id": "lVL-zZnD3VU",
       "alternatives": []
     },
+    "2e5a2adc9fca35f5506f": {
+      "song_id": "2e5a2adc9fca35f5506f",
+      "title": "Insatiable",
+      "artist": "Darren Hayes",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "9u7hGkL57N8",
+      "alternatives": []
+    },
     "2e742f5d8edcd3f22a14": {
       "song_id": "2e742f5d8edcd3f22a14",
       "title": "Last Train To London",
@@ -736,6 +1156,18 @@
       "youtube_video_id": "P_XD7e3OoTk",
       "alternatives": []
     },
+    "2f1ed2551b5c723fa438": {
+      "song_id": "2f1ed2551b5c723fa438",
+      "title": "Thinking Of You",
+      "artist": "Lenny Kravitz",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "qC5HxzQ-tI4",
+      "alternatives": []
+    },
     "2f5c0a4743c0b1be2abe": {
       "song_id": "2f5c0a4743c0b1be2abe",
       "title": "Naturally",
@@ -746,6 +1178,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "kc6paQjhT6Q",
+      "alternatives": []
+    },
+    "2fc4bd9762d84691c6e3": {
+      "song_id": "2fc4bd9762d84691c6e3",
+      "title": "I've Got To Travel Alone",
+      "artist": "Tiwayo",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "nWOcMt9DPi4",
+      "alternatives": []
+    },
+    "305d692dde2ff3f9230e": {
+      "song_id": "305d692dde2ff3f9230e",
+      "title": "Shutgun",
+      "artist": "George Ezra",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "v_B3qkp4nO4",
       "alternatives": []
     },
     "30b4cdf1dba7cd3fb2ff": {
@@ -772,6 +1228,18 @@
       "youtube_video_id": "uLmrHVqyFGQ",
       "alternatives": []
     },
+    "312a8bc3713b1a3a4e28": {
+      "song_id": "312a8bc3713b1a3a4e28",
+      "title": "Something Got Me Started",
+      "artist": "Simply Red",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "DMgVS2j05HA",
+      "alternatives": []
+    },
     "3224bddaf42f57c477b8": {
       "song_id": "3224bddaf42f57c477b8",
       "title": "MIDDLE OF THE NIGHT",
@@ -782,6 +1250,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "oSHzUD-uqKY",
+      "alternatives": []
+    },
+    "338098f517e3cce9364b": {
+      "song_id": "338098f517e3cce9364b",
+      "title": "Prince Igor",
+      "artist": "Rapsody",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "A1__YOnQwDE",
       "alternatives": []
     },
     "338e0fdfcd8d282321ea": {
@@ -796,6 +1276,18 @@
       "youtube_video_id": "1fr1iyhkyVs",
       "alternatives": []
     },
+    "344c051c63aecc0ac7c9": {
+      "song_id": "344c051c63aecc0ac7c9",
+      "title": "Give A Little",
+      "artist": "Ash",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "rNP4MTInA7U",
+      "alternatives": []
+    },
     "34ab37032318cc093425": {
       "song_id": "34ab37032318cc093425",
       "title": "That's My Baby",
@@ -806,6 +1298,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "tpZFpJCy0cI",
+      "alternatives": []
+    },
+    "35059dc0dd499f5bf02a": {
+      "song_id": "35059dc0dd499f5bf02a",
+      "title": "Wrapped",
+      "artist": "Gloria Estefan",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "qNKf8jsOok4",
       "alternatives": []
     },
     "3577a5e6a3510813142d": {
@@ -904,6 +1408,30 @@
       "youtube_video_id": "eRGpptweQr0",
       "alternatives": []
     },
+    "3aa1b2acb69a4a3af556": {
+      "song_id": "3aa1b2acb69a4a3af556",
+      "title": "Love Nwantiti",
+      "artist": "Ckay",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "D-YDEyuDxWU",
+      "alternatives": []
+    },
+    "3b7e23c2a6c028ee4875": {
+      "song_id": "3b7e23c2a6c028ee4875",
+      "title": "Lemon Tree",
+      "artist": "Fools Garden",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "wCQfkEkePx8",
+      "alternatives": []
+    },
     "3c41daa46a2e69b988e2": {
       "song_id": "3c41daa46a2e69b988e2",
       "title": "Never Give Up",
@@ -914,6 +1442,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "h6Ol3eprKiw",
+      "alternatives": []
+    },
+    "3d240739aadac6b9c086": {
+      "song_id": "3d240739aadac6b9c086",
+      "title": "Everybody's Got To Learn Sometime",
+      "artist": "Korgis",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ns_wvl6JB6E",
       "alternatives": []
     },
     "3d27089e6b728ee98211": {
@@ -1048,6 +1588,18 @@
       "youtube_video_id": "1U6WY_z8Vu8",
       "alternatives": []
     },
+    "44262a055505ff4b27a9": {
+      "song_id": "44262a055505ff4b27a9",
+      "title": "Who Is It",
+      "artist": "Michael Jackson",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "PfrV_6yWbEg",
+      "alternatives": []
+    },
     "454a28d56589c8819619": {
       "song_id": "454a28d56589c8819619",
       "title": "Metropolitain",
@@ -1120,6 +1672,18 @@
       "youtube_video_id": "zccNFpngv7o",
       "alternatives": []
     },
+    "48f838367104a6aca68c": {
+      "song_id": "48f838367104a6aca68c",
+      "title": "Lady",
+      "artist": "Kenny Rogers",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "0T1J8JuTtR8",
+      "alternatives": []
+    },
     "4988e10fca86b987be5a": {
       "song_id": "4988e10fca86b987be5a",
       "title": "Just For Tonight (On Va S'aimer)",
@@ -1130,6 +1694,42 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "5Lx41YhhLCM",
+      "alternatives": []
+    },
+    "4a9890f7f0fb424e8a23": {
+      "song_id": "4a9890f7f0fb424e8a23",
+      "title": "Suddenly",
+      "artist": "Billy Ocean",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "vgpcEYkj0hQ",
+      "alternatives": []
+    },
+    "4b4d9bc5d87c904fd673": {
+      "song_id": "4b4d9bc5d87c904fd673",
+      "title": "Time",
+      "artist": "I Dees",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
+    "4b59ee01a55b8c1fb9a9": {
+      "song_id": "4b59ee01a55b8c1fb9a9",
+      "title": "You're My Everything",
+      "artist": "Santa Esmeralda",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "V5pSQFG_nD4",
       "alternatives": []
     },
     "4bdef55de5b1bd8200be": {
@@ -1166,6 +1766,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "RD7kFCSfvvY",
+      "alternatives": []
+    },
+    "4ce657cce793db4e98ce": {
+      "song_id": "4ce657cce793db4e98ce",
+      "title": "City Lights Cry",
+      "artist": "Armistice",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "z99WQ2vOPcw",
       "alternatives": []
     },
     "4f15c56d17fd2955ecb0": {
@@ -1252,6 +1864,18 @@
       "youtube_video_id": "6YzVjjIkBEU",
       "alternatives": []
     },
+    "5324d524a6923023b97c": {
+      "song_id": "5324d524a6923023b97c",
+      "title": "Mi Confesion",
+      "artist": "Gotan Project",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1ZkP5GZxZ08",
+      "alternatives": []
+    },
     "548b7f1100d405fc4665": {
       "song_id": "548b7f1100d405fc4665",
       "title": "L'amour Ou Est Il Alle",
@@ -1274,6 +1898,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "6c1--a6bbZw",
+      "alternatives": []
+    },
+    "54e0a6be37c0ae5fb673": {
+      "song_id": "54e0a6be37c0ae5fb673",
+      "title": "All of Me",
+      "artist": "John Legend",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "450p7goxZqg",
+      "alternatives": []
+    },
+    "5525d950cc943287bc24": {
+      "song_id": "5525d950cc943287bc24",
+      "title": "Loverspell",
+      "artist": "Stela Cole",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "daGieHiZG58",
       "alternatives": []
     },
     "553a171259217ac9c865": {
@@ -1312,6 +1960,18 @@
       "youtube_video_id": "d0rQiKsWJGQ",
       "alternatives": []
     },
+    "577430824064cf98746c": {
+      "song_id": "577430824064cf98746c",
+      "title": "Addicted To Love (From Tell Me Lies (Season 3) )",
+      "artist": "Chvrches",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "-tQSo10f2B4",
+      "alternatives": []
+    },
     "578662e9ed2fdf201894": {
       "song_id": "578662e9ed2fdf201894",
       "title": "Only Time",
@@ -1322,6 +1982,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "7wfYIMyS_dI",
+      "alternatives": []
+    },
+    "57dcf361f57d725e9ecd": {
+      "song_id": "57dcf361f57d725e9ecd",
+      "title": "The Other Woman",
+      "artist": "Caro Emerald",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
       "alternatives": []
     },
     "5804a618c9960c71467b": {
@@ -1372,6 +2044,30 @@
       "youtube_video_id": "nKm38iSn7mo",
       "alternatives": []
     },
+    "58e9f95b09371ea173d2": {
+      "song_id": "58e9f95b09371ea173d2",
+      "title": "Tired of Being Sorry",
+      "artist": "Enrique Iglesias",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "X86S5oZzzh4",
+      "alternatives": []
+    },
+    "594d19eae1568c928cb1": {
+      "song_id": "594d19eae1568c928cb1",
+      "title": "Raining In My Heart",
+      "artist": "Alex Acea",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Uty2lMYulDY",
+      "alternatives": []
+    },
     "59a35f17e1c7b4b7f702": {
       "song_id": "59a35f17e1c7b4b7f702",
       "title": "Dusk Till Dawn",
@@ -1382,6 +2078,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "tt2k8PGm-TI",
+      "alternatives": []
+    },
+    "59a7f0f5f17c4d5c6800": {
+      "song_id": "59a7f0f5f17c4d5c6800",
+      "title": "Come Undone",
+      "artist": "Duran Duran",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Epj84QVw2rc",
       "alternatives": []
     },
     "5a31b20394768aeb4dc9": {
@@ -1406,6 +2114,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "otdi6OgIUPU",
+      "alternatives": []
+    },
+    "5b17c4a66cd3fa19b9ba": {
+      "song_id": "5b17c4a66cd3fa19b9ba",
+      "title": "Sunny Came Home",
+      "artist": "Shawn Colvin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "qfKKBDFCiIA",
       "alternatives": []
     },
     "5b357f49ed266be58cc8": {
@@ -1504,6 +2224,18 @@
       "youtube_video_id": "qMivhPZ5Vdw",
       "alternatives": []
     },
+    "5e53c9a905c96f3549ff": {
+      "song_id": "5e53c9a905c96f3549ff",
+      "title": "Alternative Endings",
+      "artist": "Antonin Herbeck / Silke",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "KIPOHT6U_bc",
+      "alternatives": []
+    },
     "5e770d2e0d4a9c382f40": {
       "song_id": "5e770d2e0d4a9c382f40",
       "title": "Said I Loved You...But I Lied",
@@ -1550,6 +2282,42 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "a2nZKX9u85c",
+      "alternatives": []
+    },
+    "5fdc7a4f934eba64eecd": {
+      "song_id": "5fdc7a4f934eba64eecd",
+      "title": "The Trouble You",
+      "artist": "Andy Powell",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "M0mQIw17Sjc",
+      "alternatives": []
+    },
+    "61be132ada58351adb91": {
+      "song_id": "61be132ada58351adb91",
+      "title": "That's All",
+      "artist": "Genesis",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "khg2sloLzTI",
+      "alternatives": []
+    },
+    "6218092ca9e536b09102": {
+      "song_id": "6218092ca9e536b09102",
+      "title": "Stay",
+      "artist": "Shakespears Sister",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "U6l8d6NQiPw",
       "alternatives": []
     },
     "62f95004af4315c4c9a4": {
@@ -1610,6 +2378,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "bptzO9g8dGA",
+      "alternatives": []
+    },
+    "6888dc33f1781c1f0222": {
+      "song_id": "6888dc33f1781c1f0222",
+      "title": "El Comandante",
+      "artist": "DJ Pantelis",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Wj8MTlL34yI",
+      "alternatives": []
+    },
+    "69c41470587c8f0df11a": {
+      "song_id": "69c41470587c8f0df11a",
+      "title": "Fantasy",
+      "artist": "Earth, Wind And Fire",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "r58GQYFZeLE",
       "alternatives": []
     },
     "6a703d871756724754bf": {
@@ -1804,6 +2596,18 @@
       "youtube_video_id": "hcmTU8J8CO0",
       "alternatives": []
     },
+    "71a5312e822a5eb87649": {
+      "song_id": "71a5312e822a5eb87649",
+      "title": "Sunny",
+      "artist": "Freedust",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "FuhGIh1_d0I",
+      "alternatives": []
+    },
     "7312d88ebe5085ff4c2b": {
       "song_id": "7312d88ebe5085ff4c2b",
       "title": "Counting Stars",
@@ -1814,6 +2618,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "hT_nvWreIhg",
+      "alternatives": []
+    },
+    "73c58eeaf19c865de2f5": {
+      "song_id": "73c58eeaf19c865de2f5",
+      "title": "Forever And Ever",
+      "artist": "Demis Roussos",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "F3vCB3YBMUo",
+      "alternatives": []
+    },
+    "74065b08f09edaa258a0": {
+      "song_id": "74065b08f09edaa258a0",
+      "title": "You",
+      "artist": "Judith Jobse",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "3gaYKQ8iSOU",
       "alternatives": []
     },
     "7419b97e514ec05c5e36": {
@@ -1864,6 +2692,18 @@
       "youtube_video_id": "fn4JAuCfHQA",
       "alternatives": []
     },
+    "76711789068dcd5e2f15": {
+      "song_id": "76711789068dcd5e2f15",
+      "title": "Why",
+      "artist": "Antique",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "aQ2nfnv8KpM",
+      "alternatives": []
+    },
     "76b4813006e2864e2f14": {
       "song_id": "76b4813006e2864e2f14",
       "title": "Diamonds And Pearls",
@@ -1874,6 +2714,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "hwUKR_9Xdns",
+      "alternatives": []
+    },
+    "76e6dd2ad68a2a19648a": {
+      "song_id": "76e6dd2ad68a2a19648a",
+      "title": "Love Effect",
+      "artist": "Lydia&Sebastien",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Rpvv9zxs-Nk",
       "alternatives": []
     },
     "77215b044bbfcac83acc": {
@@ -1912,6 +2764,18 @@
       "youtube_video_id": "cO54y_dVo64",
       "alternatives": []
     },
+    "77db31e617b083625bd6": {
+      "song_id": "77db31e617b083625bd6",
+      "title": "Ugly Beauty",
+      "artist": "Paula Dalla Corte",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "motHMJzC7Qs",
+      "alternatives": []
+    },
     "78795ad9c20e3daf649c": {
       "song_id": "78795ad9c20e3daf649c",
       "title": "Oliver",
@@ -1934,6 +2798,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "hQLGCX8D-1Y",
+      "alternatives": []
+    },
+    "791063fcd941cb552e8a": {
+      "song_id": "791063fcd941cb552e8a",
+      "title": "Crazy Vibes",
+      "artist": "Selah Sue",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "-ffVG0jkG5g",
+      "alternatives": []
+    },
+    "7a270c9fe2c5b68c53dc": {
+      "song_id": "7a270c9fe2c5b68c53dc",
+      "title": "Reality",
+      "artist": "Richard Anderson",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "EQDHCyFe2rY",
       "alternatives": []
     },
     "7a681a5d14051457ae8f": {
@@ -1984,6 +2872,30 @@
       "youtube_video_id": "xTeLi4jgUUg",
       "alternatives": []
     },
+    "7b3b7be317a0d1fa161b": {
+      "song_id": "7b3b7be317a0d1fa161b",
+      "title": "I GOT YOU BABE",
+      "artist": "UB40",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "2aP4GaAruws",
+      "alternatives": []
+    },
+    "7b4d79759955f97277ec": {
+      "song_id": "7b4d79759955f97277ec",
+      "title": "Dreams",
+      "artist": "Gabrielle",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "G5QPirQITZI",
+      "alternatives": []
+    },
     "7b6003f4bac0d3c42ceb": {
       "song_id": "7b6003f4bac0d3c42ceb",
       "title": "California Lover",
@@ -2032,6 +2944,18 @@
       "youtube_video_id": "G333Is7VPOg",
       "alternatives": []
     },
+    "7d2005653a5f8309b74a": {
+      "song_id": "7d2005653a5f8309b74a",
+      "title": "Don't Let Me Be Misunderstood",
+      "artist": "Mamas Boys",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_2sz_YwwwQ4",
+      "alternatives": []
+    },
     "7d34702877276c50cebd": {
       "song_id": "7d34702877276c50cebd",
       "title": "Beggin",
@@ -2056,6 +2980,18 @@
       "youtube_video_id": "xLFCcnYSCyE",
       "alternatives": []
     },
+    "7e7f7823a75372244f69": {
+      "song_id": "7e7f7823a75372244f69",
+      "title": "Sweat",
+      "artist": "Isak Danielson",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "D6OtWHvkLKg",
+      "alternatives": []
+    },
     "80288db52da8eb4196ba": {
       "song_id": "80288db52da8eb4196ba",
       "title": "Secret Lover",
@@ -2066,6 +3002,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "f63nkbHRtOs",
+      "alternatives": []
+    },
+    "80ecc0f9dd3c56bb7a04": {
+      "song_id": "80ecc0f9dd3c56bb7a04",
+      "title": "To Love Somebody",
+      "artist": "Michael Bolton",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Dpz5kbMoKMs",
       "alternatives": []
     },
     "80f1ca78f82b0f70130e": {
@@ -2140,6 +3088,18 @@
       "youtube_video_id": "pzVeGrggfDg",
       "alternatives": []
     },
+    "83bd8ced7a9d99b506bb": {
+      "song_id": "83bd8ced7a9d99b506bb",
+      "title": "Physical",
+      "artist": "Olivia Newton John",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "vWz9VN40nCA",
+      "alternatives": []
+    },
     "8429a9ecf46cab42ace5": {
       "song_id": "8429a9ecf46cab42ace5",
       "title": "Come Vorrei",
@@ -2150,6 +3110,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "ZksnA4y0-Lg",
+      "alternatives": []
+    },
+    "84633a29f7ed5bd3da78": {
+      "song_id": "84633a29f7ed5bd3da78",
+      "title": "Enjoy the Silence",
+      "artist": "Depeche Mode",
+      "album": "The Singles 86-98",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "aGSKrC7dGcY",
+      "alternatives": []
+    },
+    "8551a1f1c83d5ef2235c": {
+      "song_id": "8551a1f1c83d5ef2235c",
+      "title": "I'm Every Woman",
+      "artist": "Chaka Khan",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "DVDCNmdi7QI",
       "alternatives": []
     },
     "85722adab2c698df4b6d": {
@@ -2284,6 +3268,42 @@
       "youtube_video_id": "GLpdY-57Dro",
       "alternatives": []
     },
+    "8773e1c894cc1b801850": {
+      "song_id": "8773e1c894cc1b801850",
+      "title": "The Winner Takes It All",
+      "artist": "ABBA",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "92cwKCU8Z5c",
+      "alternatives": []
+    },
+    "8785dc2fb890e98134da": {
+      "song_id": "8785dc2fb890e98134da",
+      "title": "Perfect Love",
+      "artist": "Simply Red",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Wf0Plp90D4U",
+      "alternatives": []
+    },
+    "87de8ea03c89cb4ecf94": {
+      "song_id": "87de8ea03c89cb4ecf94",
+      "title": "Thinking Out Loud",
+      "artist": "Ed Sheeran",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "lp-EO5I60KA",
+      "alternatives": []
+    },
     "87e32bda887c6943838a": {
       "song_id": "87e32bda887c6943838a",
       "title": "Love Is All I Have",
@@ -2318,6 +3338,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "h00nXDOUr10",
+      "alternatives": []
+    },
+    "88b821ed1cc7fdbc7803": {
+      "song_id": "88b821ed1cc7fdbc7803",
+      "title": "Diamonds",
+      "artist": "Sam Smith",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "8RvAKRoIDqU",
       "alternatives": []
     },
     "8ab51008651911286fcc": {
@@ -2476,6 +3508,54 @@
       "youtube_video_id": "nyuo9-OjNNg",
       "alternatives": []
     },
+    "91415addcd72a7448f2f": {
+      "song_id": "91415addcd72a7448f2f",
+      "title": "Quizas Quizas Quizas",
+      "artist": "Andrea Bocelli / Jennifer Lopez",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "bjVX5gCSaus",
+      "alternatives": []
+    },
+    "915ce7385994974b102a": {
+      "song_id": "915ce7385994974b102a",
+      "title": "Risk It All",
+      "artist": "Bruno Mars",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "lY5V4hSLWY8",
+      "alternatives": []
+    },
+    "91f00569f976e047a361": {
+      "song_id": "91f00569f976e047a361",
+      "title": "Bittersweet Symphony",
+      "artist": "The Verve",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1lyu1KKwC74",
+      "alternatives": []
+    },
+    "9386cb47ef6959e7188e": {
+      "song_id": "9386cb47ef6959e7188e",
+      "title": "Another Love",
+      "artist": "Tom Odell",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "MwpMEbgC7DA",
+      "alternatives": []
+    },
     "939e09192d9cd37275bc": {
       "song_id": "939e09192d9cd37275bc",
       "title": "Don't Look Any Further",
@@ -2486,6 +3566,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "CH3rx8LhrQo",
+      "alternatives": []
+    },
+    "943d557e8c549f108048": {
+      "song_id": "943d557e8c549f108048",
+      "title": "One",
+      "artist": "U2",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ftjEcrrf7r0",
+      "alternatives": []
+    },
+    "948814fae4ed037b9b83": {
+      "song_id": "948814fae4ed037b9b83",
+      "title": "This Is Not Real Love",
+      "artist": "George Michael",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "cMm9Q5uIjgY",
       "alternatives": []
     },
     "9637f2dfc2db70d84483": {
@@ -2524,6 +3628,18 @@
       "youtube_video_id": "Vn9tIJobYyU",
       "alternatives": []
     },
+    "990b999af06e3fc45755": {
+      "song_id": "990b999af06e3fc45755",
+      "title": "Flowers",
+      "artist": "Miley Cyrus",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "G7KNmW9a75Y",
+      "alternatives": []
+    },
     "995e76200fec40598310": {
       "song_id": "995e76200fec40598310",
       "title": "If We Were Free",
@@ -2534,6 +3650,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "sb33jA3tR6k",
+      "alternatives": []
+    },
+    "9a127ef58fad06a10769": {
+      "song_id": "9a127ef58fad06a10769",
+      "title": "It's A Man's World",
+      "artist": "Seal",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "nOvKal4nhU0",
       "alternatives": []
     },
     "9a71faed3c0c75be032a": {
@@ -2560,6 +3688,30 @@
       "youtube_video_id": "XNSAdIURFwk",
       "alternatives": []
     },
+    "9b332bf276b3fda63b9f": {
+      "song_id": "9b332bf276b3fda63b9f",
+      "title": "I'd Love You To Want Me",
+      "artist": "Lobo",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "tqp_wbYLsYQ",
+      "alternatives": []
+    },
+    "9c907c70d335b4832438": {
+      "song_id": "9c907c70d335b4832438",
+      "title": "Hot Mess",
+      "artist": "Nick Rich",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "nNvyw30RyuQ",
+      "alternatives": []
+    },
     "9d16bb2a9c427d1c401b": {
       "song_id": "9d16bb2a9c427d1c401b",
       "title": "Pretending",
@@ -2582,6 +3734,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "S_E2EHVxNAE",
+      "alternatives": []
+    },
+    "9d69807aa9dd0af97c00": {
+      "song_id": "9d69807aa9dd0af97c00",
+      "title": "Gitan",
+      "artist": "Garou",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "6wB7k9SopIA",
       "alternatives": []
     },
     "9db8d4de33dd8a9dd8ee": {
@@ -2608,6 +3772,30 @@
       "youtube_video_id": "tKLBodN2cCk",
       "alternatives": []
     },
+    "9e5ad696c66951c22802": {
+      "song_id": "9e5ad696c66951c22802",
+      "title": "Too Funky",
+      "artist": "George Michael",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "JQ2DVwSVIIo",
+      "alternatives": []
+    },
+    "9e805a7bcf0d85da44d4": {
+      "song_id": "9e805a7bcf0d85da44d4",
+      "title": "You Do Something To Me",
+      "artist": "Paul Weller",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "rock; alternative rock; punk",
+      "youtube_video_id": "tM1rSTOs7Zs",
+      "alternatives": []
+    },
     "9ea03f33a60c04f0ee97": {
       "song_id": "9ea03f33a60c04f0ee97",
       "title": "KISS FROM A ROSE",
@@ -2618,6 +3806,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "9vKAi3bwWPM",
+      "alternatives": []
+    },
+    "9ebdd82bcd4bec66dc96": {
+      "song_id": "9ebdd82bcd4bec66dc96",
+      "title": "Words",
+      "artist": "Eve St. Jones",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "byiFa2bOQeU",
       "alternatives": []
     },
     "9ef28c273845f05619a7": {
@@ -2776,6 +3976,42 @@
       "youtube_video_id": "iWiNDgkDH3U",
       "alternatives": []
     },
+    "a67c515986da1b73a610": {
+      "song_id": "a67c515986da1b73a610",
+      "title": "Son of a Preacher Man",
+      "artist": "Dusty Springfield",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "oAZLgsDRUv4",
+      "alternatives": []
+    },
+    "a6e2b25d009704ad1157": {
+      "song_id": "a6e2b25d009704ad1157",
+      "title": "Candlelight",
+      "artist": "Jack Savoretti",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "fE37p70UV0I",
+      "alternatives": []
+    },
+    "a76279002d2405d36dca": {
+      "song_id": "a76279002d2405d36dca",
+      "title": "Mortal Projections",
+      "artist": "Djo",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "rpoeJSr386c",
+      "alternatives": []
+    },
     "a7898785c7ba14a2b18d": {
       "song_id": "a7898785c7ba14a2b18d",
       "title": "Ci Sara",
@@ -2798,6 +4034,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "CmgmDLWkQX8",
+      "alternatives": []
+    },
+    "a7904c100fd4b958eb13": {
+      "song_id": "a7904c100fd4b958eb13",
+      "title": "Ti Amo",
+      "artist": "Davide Esposito",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "e9gIw-ow2W0",
       "alternatives": []
     },
     "a7c75d946c30f86c660e": {
@@ -2836,6 +4084,18 @@
       "youtube_video_id": "zsfj9j0kjoU",
       "alternatives": []
     },
+    "aa397308ed38de68e2ed": {
+      "song_id": "aa397308ed38de68e2ed",
+      "title": "One Day I'll Fly Away",
+      "artist": "Randy Crawford",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "L8vAz3uqKig",
+      "alternatives": []
+    },
     "aaf9e6339a75e6bdb39c": {
       "song_id": "aaf9e6339a75e6bdb39c",
       "title": "Only Love Can Hurt Like This",
@@ -2860,6 +4120,18 @@
       "youtube_video_id": "JQbjS0_ZfJ0",
       "alternatives": []
     },
+    "ab3ae2684dfed0428ed3": {
+      "song_id": "ab3ae2684dfed0428ed3",
+      "title": "Dilemma",
+      "artist": "Kelly Rowland",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "8WYHDfJDPDc",
+      "alternatives": []
+    },
     "ac0a30ea731777ff4f5a": {
       "song_id": "ac0a30ea731777ff4f5a",
       "title": "Close To You",
@@ -2882,6 +4154,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "04v-SdKeEpE",
+      "alternatives": []
+    },
+    "ac26e020da517fd40ed8": {
+      "song_id": "ac26e020da517fd40ed8",
+      "title": "Lover Why",
+      "artist": "Century",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "2NRlZ1ZME5U",
+      "alternatives": []
+    },
+    "ac38d39e46f03d0cc290": {
+      "song_id": "ac38d39e46f03d0cc290",
+      "title": "Hier Encore",
+      "artist": "Dany Brillant",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "OwNGYAdk_xI",
       "alternatives": []
     },
     "acf207b9e91bf9394adb": {
@@ -2920,6 +4216,30 @@
       "youtube_video_id": "obLSGG-oEyw",
       "alternatives": []
     },
+    "ae4d5bd4a9fc34ba05be": {
+      "song_id": "ae4d5bd4a9fc34ba05be",
+      "title": "That's Why I Love You",
+      "artist": "Victoria Monet / Bruno Mars",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "T31wrcYMHC8",
+      "alternatives": []
+    },
+    "aeb141d8ce5e86427c78": {
+      "song_id": "aeb141d8ce5e86427c78",
+      "title": "To Love Somebody",
+      "artist": "Holly Humberstone",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "9hWa9w0njxE",
+      "alternatives": []
+    },
     "aeb78f1dbf0963219bbd": {
       "song_id": "aeb78f1dbf0963219bbd",
       "title": "Je m'en fous",
@@ -2930,6 +4250,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "vSoNDYGz7_E",
+      "alternatives": []
+    },
+    "aef014e8b3ec9a346c67": {
+      "song_id": "aef014e8b3ec9a346c67",
+      "title": "Mon Soleil",
+      "artist": "Ashley Park",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "cjgXws5xcgM",
+      "alternatives": []
+    },
+    "af8eafc915c82443b905": {
+      "song_id": "af8eafc915c82443b905",
+      "title": "The Way",
+      "artist": "Fastball",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "X5jlTlUTWfQ",
       "alternatives": []
     },
     "afa75becaa9553f55511": {
@@ -2956,6 +4300,30 @@
       "youtube_video_id": "voCfHJbCxmU",
       "alternatives": []
     },
+    "b02d93b282be784e2bdd": {
+      "song_id": "b02d93b282be784e2bdd",
+      "title": "Yes I Do",
+      "artist": "Monika",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "rock; singer-songwriter; indie rock",
+      "youtube_video_id": "UvVGJLRYbvw",
+      "alternatives": []
+    },
+    "b03b21bf3090eacd82f7": {
+      "song_id": "b03b21bf3090eacd82f7",
+      "title": "Gypsy Woman",
+      "artist": "Stolen Gin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "sNMY7UQEfhI",
+      "alternatives": []
+    },
     "b0ebd89c92dd67bb8384": {
       "song_id": "b0ebd89c92dd67bb8384",
       "title": "Great White Sharks",
@@ -2966,6 +4334,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "xMdJFs_QTIM",
+      "alternatives": []
+    },
+    "b120e9bcfcb99670ae1e": {
+      "song_id": "b120e9bcfcb99670ae1e",
+      "title": "Perfect Day",
+      "artist": "Al Green / Raye",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "6GKjbF0qpIE",
       "alternatives": []
     },
     "b39fa89a52fc2b697f28": {
@@ -2990,6 +4370,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "Ai1aCn31y7E",
+      "alternatives": []
+    },
+    "b493168cd85e62e0dd4b": {
+      "song_id": "b493168cd85e62e0dd4b",
+      "title": "La Gota Fria",
+      "artist": "Julio Iglesias",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_cvK6-HbN4c",
+      "alternatives": []
+    },
+    "b4f7da556b48bbbde53a": {
+      "song_id": "b4f7da556b48bbbde53a",
+      "title": "Le Passe",
+      "artist": "Linh",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "6l2WMmositw",
       "alternatives": []
     },
     "b50e22f95057d7460a6a": {
@@ -3052,6 +4456,18 @@
       "youtube_video_id": "ZkgX6pVAX2U",
       "alternatives": []
     },
+    "b5cde770fbd853b8f90a": {
+      "song_id": "b5cde770fbd853b8f90a",
+      "title": "Salvation",
+      "artist": "SAMAJAI",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "7w2c6tjBWnw",
+      "alternatives": []
+    },
     "b5e3d4175fb7b8285950": {
       "song_id": "b5e3d4175fb7b8285950",
       "title": "Always",
@@ -3062,6 +4478,18 @@
       "mbid": "",
       "genre": "rock; pop; hard rock",
       "youtube_video_id": "9BMwcO6_hyA",
+      "alternatives": []
+    },
+    "b6252587eb22e09f8509": {
+      "song_id": "b6252587eb22e09f8509",
+      "title": "You Will Never Know",
+      "artist": "Imany",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "L4tF9EnbcxU",
       "alternatives": []
     },
     "b62dde698751557ae698": {
@@ -3136,6 +4564,18 @@
       "youtube_video_id": "0Q8az-0xnVA",
       "alternatives": []
     },
+    "b7e4c9edd66a68e05773": {
+      "song_id": "b7e4c9edd66a68e05773",
+      "title": "Under The Boardwalk",
+      "artist": "Drifters",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "EPEqRMVnZNU",
+      "alternatives": []
+    },
     "b7ee2737e388a695a61a": {
       "song_id": "b7ee2737e388a695a61a",
       "title": "Tell Me",
@@ -3208,6 +4648,18 @@
       "youtube_video_id": "ZgVfwTmnSsQ",
       "alternatives": []
     },
+    "ba1137344285ab9471b8": {
+      "song_id": "ba1137344285ab9471b8",
+      "title": "It's Okay",
+      "artist": "Des'ree",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "U2aAsUSFRvQ",
+      "alternatives": []
+    },
     "ba3090e1dd1035fea8c1": {
       "song_id": "ba3090e1dd1035fea8c1",
       "title": "Sorry Seems To Be The Hardest Word",
@@ -3254,6 +4706,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "-FewkllJAng",
+      "alternatives": []
+    },
+    "bde9a5de307202c81344": {
+      "song_id": "bde9a5de307202c81344",
+      "title": "Private Investigations",
+      "artist": "Dire Straits",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "P9K27HvhDxA",
+      "alternatives": []
+    },
+    "be351eba42d3190c7329": {
+      "song_id": "be351eba42d3190c7329",
+      "title": "Feel It",
+      "artist": "Michele Morrone",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "WnIL4o6_D8M",
       "alternatives": []
     },
     "be56ef623af1008c7853": {
@@ -3400,6 +4876,30 @@
       "youtube_video_id": "s1KbGGDdH-I",
       "alternatives": []
     },
+    "c0dcf9e8dc9168c40d0b": {
+      "song_id": "c0dcf9e8dc9168c40d0b",
+      "title": "If This Is It",
+      "artist": "Huey Lewis and The News",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "AaTQAaJWW54",
+      "alternatives": []
+    },
+    "c0f2145b986eb181e734": {
+      "song_id": "c0f2145b986eb181e734",
+      "title": "Historie D'un Amour",
+      "artist": "Lynda Thalie",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "N9YleZhROWQ",
+      "alternatives": []
+    },
     "c13bbc319e140a6d70a4": {
       "song_id": "c13bbc319e140a6d70a4",
       "title": "Best Day Of My Life",
@@ -3410,6 +4910,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "Y66j_BUCBMY",
+      "alternatives": []
+    },
+    "c14cf2ad9707df708f6e": {
+      "song_id": "c14cf2ad9707df708f6e",
+      "title": "Do It For Love",
+      "artist": "Jack Savoretti",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "TDS8yA2CfWQ",
       "alternatives": []
     },
     "c151e5677f160705e246": {
@@ -3472,6 +4984,18 @@
       "youtube_video_id": "-WPH8_dl4Lo",
       "alternatives": []
     },
+    "c440993d94abcd8f87a0": {
+      "song_id": "c440993d94abcd8f87a0",
+      "title": "All My Life",
+      "artist": "K-ci",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "DXvMT_mVbqw",
+      "alternatives": []
+    },
     "c46b8ccc29e1a89d9ec4": {
       "song_id": "c46b8ccc29e1a89d9ec4",
       "title": "CHIQUITITA",
@@ -3482,6 +5006,30 @@
       "mbid": "",
       "genre": "europop; pop; disco",
       "youtube_video_id": "p4QqMKe3rwY",
+      "alternatives": []
+    },
+    "c49cc469aa89f43cc1f5": {
+      "song_id": "c49cc469aa89f43cc1f5",
+      "title": "King Of Sorrow",
+      "artist": "Sade",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "nF7yuNg_zWE",
+      "alternatives": []
+    },
+    "c5e6412678546d029152": {
+      "song_id": "c5e6412678546d029152",
+      "title": "Heaven",
+      "artist": "Syd Taylor",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "bjvZ0AFKqPE",
       "alternatives": []
     },
     "c6080fc97d842168d45c": {
@@ -3496,6 +5044,18 @@
       "youtube_video_id": "heZ-8dx5evI",
       "alternatives": []
     },
+    "c62779a141dcaea75a11": {
+      "song_id": "c62779a141dcaea75a11",
+      "title": "Bad Dreams",
+      "artist": "Teddy Swims",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Qh8QwVYOSVU",
+      "alternatives": []
+    },
     "c649acab317fdec14b8f": {
       "song_id": "c649acab317fdec14b8f",
       "title": "Midnight Crisis",
@@ -3506,6 +5066,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "Wx16NJcWpxk",
+      "alternatives": []
+    },
+    "c68cfed927dfa449446e": {
+      "song_id": "c68cfed927dfa449446e",
+      "title": "Muscles",
+      "artist": "Diana Ross",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "SYuC6bEuohg",
       "alternatives": []
     },
     "c6d6c3989d916475263a": {
@@ -3580,6 +5152,18 @@
       "youtube_video_id": "9luMADAb_vM",
       "alternatives": []
     },
+    "c842599a08386d84f39f": {
+      "song_id": "c842599a08386d84f39f",
+      "title": "Rain On Me",
+      "artist": "James Smith",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "VHYrWgBOl7Q",
+      "alternatives": []
+    },
     "c856474349d5eefa089b": {
       "song_id": "c856474349d5eefa089b",
       "title": "Stupid Love",
@@ -3592,6 +5176,18 @@
       "youtube_video_id": "8Ap7aJsfaXQ",
       "alternatives": []
     },
+    "c9653e69abbb84c3455b": {
+      "song_id": "c9653e69abbb84c3455b",
+      "title": "Otherwise",
+      "artist": "Morcheeba",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "6oqThOlGbYI",
+      "alternatives": []
+    },
     "c9c0f54713c256e25b24": {
       "song_id": "c9c0f54713c256e25b24",
       "title": "It's A Mistake",
@@ -3602,6 +5198,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "I0AxrOUJ62E",
+      "alternatives": []
+    },
+    "c9e099dc6f1064fe2e57": {
+      "song_id": "c9e099dc6f1064fe2e57",
+      "title": "Due Destini",
+      "artist": "Tiromancino",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "mT2np3mBKCc",
       "alternatives": []
     },
     "ca4309cdeb1bb0049885": {
@@ -3712,6 +5320,42 @@
       "youtube_video_id": "i_Zb1yLjFFo",
       "alternatives": []
     },
+    "ceb344a528fdf0381cf1": {
+      "song_id": "ceb344a528fdf0381cf1",
+      "title": "La Foule",
+      "artist": "Arcadian",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Ne9Kiba74zc",
+      "alternatives": []
+    },
+    "ced5b498f32644a9d80b": {
+      "song_id": "ced5b498f32644a9d80b",
+      "title": "Mercy",
+      "artist": "Duffy",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "y7ZEVA5dy-Y",
+      "alternatives": []
+    },
+    "cf483fd5a164324b151c": {
+      "song_id": "cf483fd5a164324b151c",
+      "title": "YOU GOT IT",
+      "artist": "ROY ORBISON",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "QNAVrQ96mpA",
+      "alternatives": []
+    },
     "d03fc548faceaf894ffb": {
       "song_id": "d03fc548faceaf894ffb",
       "title": "Fly Me To The Moon",
@@ -3722,6 +5366,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "MeLVCeErypY",
+      "alternatives": []
+    },
+    "d0c84fceb57d8127c68c": {
+      "song_id": "d0c84fceb57d8127c68c",
+      "title": "It's Amazing",
+      "artist": "Jem",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "8XDxhDbtDak",
+      "alternatives": []
+    },
+    "d1214c4876e060415029": {
+      "song_id": "d1214c4876e060415029",
+      "title": "easy (like sunday morning)",
+      "artist": "Scoobert Doobert",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "t7t674aVFEY",
       "alternatives": []
     },
     "d14e63337780e000504e": {
@@ -3856,6 +5524,18 @@
       "youtube_video_id": "BjJORx8xnnA",
       "alternatives": []
     },
+    "d5ff38ce409a3897ff86": {
+      "song_id": "d5ff38ce409a3897ff86",
+      "title": "Masterpiece",
+      "artist": "Madonna",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "pop; electropop; soundtrack",
+      "youtube_video_id": "nxDWBmlAT8A",
+      "alternatives": []
+    },
     "d6465a03de0881571248": {
       "song_id": "d6465a03de0881571248",
       "title": "Attention",
@@ -3866,6 +5546,18 @@
       "mbid": "",
       "genre": "contemporary r&b",
       "youtube_video_id": "nfs8NYg7yQM",
+      "alternatives": []
+    },
+    "d8d259dc24d1a5ca495f": {
+      "song_id": "d8d259dc24d1a5ca495f",
+      "title": "Beacoup",
+      "artist": "Tilila",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "zU6kmr-4wPw",
       "alternatives": []
     },
     "d954c0304ac1b499d841": {
@@ -3890,6 +5582,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "Xh0GyxWgKPs",
+      "alternatives": []
+    },
+    "da817b08529e0e235fe3": {
+      "song_id": "da817b08529e0e235fe3",
+      "title": "Baby Baby",
+      "artist": "Amy Grant",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "vMXuuYnoRdI",
       "alternatives": []
     },
     "dabf686bfac972259e02": {
@@ -3988,6 +5692,18 @@
       "youtube_video_id": "PrXfHRYhHXk",
       "alternatives": []
     },
+    "df049ab63198c19ba1cd": {
+      "song_id": "df049ab63198c19ba1cd",
+      "title": "Pote Pote",
+      "artist": "Giorgos Mazonakis",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "6MliBqQEfRw",
+      "alternatives": []
+    },
     "dfbfc08d0bb322835fa0": {
       "song_id": "dfbfc08d0bb322835fa0",
       "title": "I Can Dream About You",
@@ -4010,6 +5726,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "cqJwrvEodvU",
+      "alternatives": []
+    },
+    "e063235f89b22fd137d9": {
+      "song_id": "e063235f89b22fd137d9",
+      "title": "Feeling Good",
+      "artist": "My Brightest Diamond",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "fugyMiv1tQY",
       "alternatives": []
     },
     "e3cf71b83877506a81ac": {
@@ -4048,6 +5776,18 @@
       "youtube_video_id": "6jC9Insyzgc",
       "alternatives": []
     },
+    "e4abf79ba9be953c6af5": {
+      "song_id": "e4abf79ba9be953c6af5",
+      "title": "Save Room",
+      "artist": "John Legend",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "iOmnGzAKLvg",
+      "alternatives": []
+    },
     "e525e9e8147c3a2c977b": {
       "song_id": "e525e9e8147c3a2c977b",
       "title": "The Lady In Red",
@@ -4084,6 +5824,30 @@
       "youtube_video_id": "aSZVYZTze74",
       "alternatives": []
     },
+    "e6a02ea80fda004650ea": {
+      "song_id": "e6a02ea80fda004650ea",
+      "title": "What Goes Arround",
+      "artist": "Addis Black Widow",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "pVK4ayUKGG4",
+      "alternatives": []
+    },
+    "e7a7063f271410788ba3": {
+      "song_id": "e7a7063f271410788ba3",
+      "title": "It Takes A Lot To Know A Man",
+      "artist": "Damien Rice",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "yT4SojneUhs",
+      "alternatives": []
+    },
     "e82574ecd2716489b7cf": {
       "song_id": "e82574ecd2716489b7cf",
       "title": "Ne me quitte pas",
@@ -4108,6 +5872,30 @@
       "youtube_video_id": "13LylLdr_Ts",
       "alternatives": []
     },
+    "e8604f9996ddb7988401": {
+      "song_id": "e8604f9996ddb7988401",
+      "title": "Holiday",
+      "artist": "Madonna",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "5Rswx2Z7SDw",
+      "alternatives": []
+    },
+    "e90798682213283d6d0c": {
+      "song_id": "e90798682213283d6d0c",
+      "title": "Runaway Train",
+      "artist": "Elnton John / Eric Clapton",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "d2FUj5A80gs",
+      "alternatives": []
+    },
     "e98b53b43401ae0533ee": {
       "song_id": "e98b53b43401ae0533ee",
       "title": "You Had Me",
@@ -4118,6 +5906,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "opwudiDgv1E",
+      "alternatives": []
+    },
+    "eb0565b9cb0112f2ce1e": {
+      "song_id": "eb0565b9cb0112f2ce1e",
+      "title": "Pernas Kala",
+      "artist": "Giannis Ploutarxos",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Kxj5lP2hK40",
       "alternatives": []
     },
     "ec0d3ff57d2978345916": {
@@ -4132,6 +5932,18 @@
       "youtube_video_id": "lvxGwV0w5-4",
       "alternatives": []
     },
+    "ece6fe1d0745f7dbda83": {
+      "song_id": "ece6fe1d0745f7dbda83",
+      "title": "22",
+      "artist": "Shirin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "cCOZnsJa2hI",
+      "alternatives": []
+    },
     "ed30c45e2fcacf32f578": {
       "song_id": "ed30c45e2fcacf32f578",
       "title": "UNINTENDED",
@@ -4142,6 +5954,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "i9LOFXwPwC4",
+      "alternatives": []
+    },
+    "ed4e69c0bafa6b1d4f8a": {
+      "song_id": "ed4e69c0bafa6b1d4f8a",
+      "title": "She (with Bryan Ferry)",
+      "artist": "Charles Aznavour",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "3EyfY3wmnLg",
       "alternatives": []
     },
     "ede9a5d5c80c81afcfbd": {
@@ -4156,6 +5980,18 @@
       "youtube_video_id": "wu9MJaaatLM",
       "alternatives": []
     },
+    "ee3bab896a144a3bce19": {
+      "song_id": "ee3bab896a144a3bce19",
+      "title": "Let's Never Stop Falling In Love",
+      "artist": "Pink Martini",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "xhzJyYeMgA4",
+      "alternatives": []
+    },
     "ee71d7c1c4de23177930": {
       "song_id": "ee71d7c1c4de23177930",
       "title": "Next Time",
@@ -4168,6 +6004,30 @@
       "youtube_video_id": "ZfbV6KX5OG4",
       "alternatives": []
     },
+    "ee819018618debdb2053": {
+      "song_id": "ee819018618debdb2053",
+      "title": "Sweater Weather",
+      "artist": "The Neighbourhood",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "GCdwKhTtNNw",
+      "alternatives": []
+    },
+    "eea443e01320f3f3dbd7": {
+      "song_id": "eea443e01320f3f3dbd7",
+      "title": "WHAT'S LOVE GOT TO DO WITH IT",
+      "artist": "TINA TURNER",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "oGpFcHTxjZs",
+      "alternatives": []
+    },
     "ef1a0faf68b852dbe0b1": {
       "song_id": "ef1a0faf68b852dbe0b1",
       "title": "Yesterday When I Was Young",
@@ -4178,6 +6038,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "7GtzB8cfkh0",
+      "alternatives": []
+    },
+    "f0130b09d2886c3ee7d7": {
+      "song_id": "f0130b09d2886c3ee7d7",
+      "title": "Save The Last Dance For Me",
+      "artist": "Michael Bublé",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "LAjfB0XfjkA",
       "alternatives": []
     },
     "f052984a75a698bdc467": {
@@ -4202,6 +6074,42 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "NHydngA5C4E",
+      "alternatives": []
+    },
+    "f0bc22ae42c2ff436929": {
+      "song_id": "f0bc22ae42c2ff436929",
+      "title": "Easy On Me",
+      "artist": "Adele",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "ballad; romantic",
+      "youtube_video_id": "U3ASj1L6_sY",
+      "alternatives": []
+    },
+    "f137f9fd48fca3c14819": {
+      "song_id": "f137f9fd48fca3c14819",
+      "title": "The World Is Not Enough",
+      "artist": "Vanessa Ekpenyong",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "dC3qmzq5yDg",
+      "alternatives": []
+    },
+    "f176f78796a8c3d2c359": {
+      "song_id": "f176f78796a8c3d2c359",
+      "title": "So Sick",
+      "artist": "Neyo",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "IxszlJppRQI",
       "alternatives": []
     },
     "f181c3c5b72c366ddc2b": {
@@ -4238,6 +6146,54 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "0G383538qzQ",
+      "alternatives": []
+    },
+    "f26ebd568f4f32fb6a9b": {
+      "song_id": "f26ebd568f4f32fb6a9b",
+      "title": "Enjoy The Silence",
+      "artist": "Dj Barthez",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "WKdAt8uwSg0",
+      "alternatives": []
+    },
+    "f3542827890d6142be86": {
+      "song_id": "f3542827890d6142be86",
+      "title": "How Come How Long",
+      "artist": "Babyface / Stevie Wonder",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "lBPEkEOUUp0",
+      "alternatives": []
+    },
+    "f39854763a1a54e82323": {
+      "song_id": "f39854763a1a54e82323",
+      "title": "Erase & Rewind",
+      "artist": "The Cardigans",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "6WOYnv59Bi8",
+      "alternatives": []
+    },
+    "f3bef6712eea93fba7b4": {
+      "song_id": "f3bef6712eea93fba7b4",
+      "title": "WE ARE YOUNG",
+      "artist": "FUN",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Sv6dMFF_yts",
       "alternatives": []
     },
     "f3dcba982cbe4184e663": {
@@ -4372,6 +6328,18 @@
       "youtube_video_id": "xWJGpQ1Xjbs",
       "alternatives": []
     },
+    "f87c8074a1e8398b63fd": {
+      "song_id": "f87c8074a1e8398b63fd",
+      "title": "Smells Like Teen Spirit",
+      "artist": "Almost Real",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_DbG9GLX4t4",
+      "alternatives": []
+    },
     "f8a76347d531c4ffc83a": {
       "song_id": "f8a76347d531c4ffc83a",
       "title": "God Loves You",
@@ -4382,6 +6350,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "Pn5kljquaso",
+      "alternatives": []
+    },
+    "f946ae78c92c0331bfc4": {
+      "song_id": "f946ae78c92c0331bfc4",
+      "title": "Te Estoy Queriendo Tanto",
+      "artist": "Manuel Alejandro",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "euBSWJjmGDw",
       "alternatives": []
     },
     "fa7d89992fa73fd8c49f": {
@@ -4420,6 +6400,18 @@
       "youtube_video_id": "6OO49j8nSZ8",
       "alternatives": []
     },
+    "fb4c809a4dd8b7121012": {
+      "song_id": "fb4c809a4dd8b7121012",
+      "title": "Foule Sentimentale",
+      "artist": "Alain Souchon",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "V_SNDGwwGFM",
+      "alternatives": []
+    },
     "fbae505eaaa59b934d3f": {
       "song_id": "fbae505eaaa59b934d3f",
       "title": "Misirlou",
@@ -4430,6 +6422,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "w9y1Ujp83pg",
+      "alternatives": []
+    },
+    "fc2918d3f423aeb5976e": {
+      "song_id": "fc2918d3f423aeb5976e",
+      "title": "Greatest Love of All",
+      "artist": "Whitney Houston",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "IYzlVDlE72w",
       "alternatives": []
     },
     "fc3555cf176e2498d17c": {
@@ -4456,6 +6460,18 @@
       "youtube_video_id": "Erzp0Js70PQ",
       "alternatives": []
     },
+    "fce2b7ed854215b03195": {
+      "song_id": "fce2b7ed854215b03195",
+      "title": "Separate Lives",
+      "artist": "Phil Collins",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "vmMinSOWKQk",
+      "alternatives": []
+    },
     "fddd179a46b556b3da88": {
       "song_id": "fddd179a46b556b3da88",
       "title": "Dracula",
@@ -4466,6 +6482,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "0UPDBODtxzw",
+      "alternatives": []
+    },
+    "fe18182eb1d88f3db3c0": {
+      "song_id": "fe18182eb1d88f3db3c0",
+      "title": "Black Velvet",
+      "artist": "Alannah Myles",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "tT4d1LQy4es",
       "alternatives": []
     },
     "fe294f35c9298da17982": {

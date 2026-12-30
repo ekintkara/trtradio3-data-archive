@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T14:17:02.957529+00:00",
+  "generated_at": "2026-12-30T13:27:17.685354+00:00",
   "radio_id": "joyfm",
   "month": "2026-12",
   "episodes": {
+    "joyfm/canli-yayin-joyfm/2026-12-30": {
+      "episode_id": "joyfm/canli-yayin-joyfm/2026-12-30",
+      "radio_id": "joyfm",
+      "program_id": 15540,
+      "program_slug": "canli-yayin-joyfm",
+      "program_name": "Canlı Yayın",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 420.883115,
+      "date": "2026-12-30",
+      "aired_at": "2026-12-30",
+      "track_count": 230
+    },
     "joyfm/canli-yayin-joyfm/2026-12-29": {
       "episode_id": "joyfm/canli-yayin-joyfm/2026-12-29",
       "radio_id": "joyfm",
