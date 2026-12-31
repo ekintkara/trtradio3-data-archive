@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T13:27:17.685354+00:00",
+  "generated_at": "2026-12-31T13:42:25.460654+00:00",
   "radio_id": "metrofm",
   "month": "2026-12",
   "episodes": {
+    "metrofm/canli-yayin-metrofm/2026-12-31": {
+      "episode_id": "metrofm/canli-yayin-metrofm/2026-12-31",
+      "radio_id": "metrofm",
+      "program_id": 15555,
+      "program_slug": "canli-yayin-metrofm",
+      "program_name": "Canlı Yayın",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 480.950909,
+      "date": "2026-12-31",
+      "aired_at": "2026-12-31",
+      "track_count": 293
+    },
     "metrofm/canli-yayin-metrofm/2026-12-30": {
       "episode_id": "metrofm/canli-yayin-metrofm/2026-12-30",
       "radio_id": "metrofm",

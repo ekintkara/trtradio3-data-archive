@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T13:27:17.685354+00:00",
+  "generated_at": "2026-12-31T13:42:25.460654+00:00",
   "radio_id": "joyturk",
   "month": "2026-12",
   "episodes": {
+    "joyturk/canli-yayin-joyturk/2026-12-31": {
+      "episode_id": "joyturk/canli-yayin-joyturk/2026-12-31",
+      "radio_id": "joyturk",
+      "program_id": 15548,
+      "program_slug": "canli-yayin-joyturk",
+      "program_name": "Canlı Yayın",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 450.925018,
+      "date": "2026-12-31",
+      "aired_at": "2026-12-31",
+      "track_count": 227
+    },
     "joyturk/canli-yayin-joyturk/2026-12-30": {
       "episode_id": "joyturk/canli-yayin-joyturk/2026-12-30",
       "radio_id": "joyturk",

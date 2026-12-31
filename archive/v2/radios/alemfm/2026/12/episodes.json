@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T13:27:17.685354+00:00",
+  "generated_at": "2026-12-31T13:42:25.460654+00:00",
   "radio_id": "alemfm",
   "month": "2026-12",
   "episodes": {
@@ -50,6 +50,18 @@
       "recording_start_offset_sec": 0.0,
       "date": "2026-12-09",
       "aired_at": "2026-12-09",
+      "track_count": 5
+    },
+    "alemfm/serdar-gokalp-serdar-trafikte/2026-12-31": {
+      "episode_id": "alemfm/serdar-gokalp-serdar-trafikte/2026-12-31",
+      "radio_id": "alemfm",
+      "program_id": 12897,
+      "program_slug": "serdar-gokalp-serdar-trafikte",
+      "program_name": "Serdar Gökalp - Serdar Trafikte",
+      "program_start_time": "16:00",
+      "recording_start_offset_sec": 0.069277,
+      "date": "2026-12-31",
+      "aired_at": "2026-12-31",
       "track_count": 5
     },
     "alemfm/serdar-gokalp-serdar-trafikte/2026-12-30": {
@@ -243,6 +255,18 @@
       "date": "2026-12-05",
       "aired_at": "2026-12-05",
       "track_count": 32
+    },
+    "alemfm/fatih-yildirim-umut-bezgin-kafa-acan-uzman/2026-12-31": {
+      "episode_id": "alemfm/fatih-yildirim-umut-bezgin-kafa-acan-uzman/2026-12-31",
+      "radio_id": "alemfm",
+      "program_id": 12895,
+      "program_slug": "fatih-yildirim-umut-bezgin-kafa-acan-uzman",
+      "program_name": "Fatih Yıldırım & Umut Bezgin - Kafa Açan Uzman",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.029184,
+      "date": "2026-12-31",
+      "aired_at": "2026-12-31",
+      "track_count": 27
     },
     "alemfm/fatih-yildirim-umut-bezgin-kafa-acan-uzman/2026-12-30": {
       "episode_id": "alemfm/fatih-yildirim-umut-bezgin-kafa-acan-uzman/2026-12-30",
@@ -579,6 +603,18 @@
       "date": "2026-12-12",
       "aired_at": "2026-12-12",
       "track_count": 359
+    },
+    "alemfm/alemin-en-iyileri/2026-12-31": {
+      "episode_id": "alemfm/alemin-en-iyileri/2026-12-31",
+      "radio_id": "alemfm",
+      "program_id": 12896,
+      "program_slug": "alemin-en-iyileri",
+      "program_name": "Alem’in En İyileri",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2026-12-31",
+      "aired_at": "2026-12-31",
+      "track_count": 192
     },
     "alemfm/alemin-en-iyileri/2026-12-30": {
       "episode_id": "alemfm/alemin-en-iyileri/2026-12-30",
