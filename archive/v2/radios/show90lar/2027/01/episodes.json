@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "generated_at": "2027-01-01T14:14:01.956773+00:00",
+  "radio_id": "show90lar",
+  "month": "2027-01",
+  "episodes": {
+    "show90lar/canli-yayin-show90lar/2027-01-01": {
+      "episode_id": "show90lar/canli-yayin-show90lar/2027-01-01",
+      "radio_id": "show90lar",
+      "program_id": 13089,
+      "program_slug": "canli-yayin-show90lar",
+      "program_name": "Canlı Yayın",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 360.872874,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 280
+    }
+  }
+}

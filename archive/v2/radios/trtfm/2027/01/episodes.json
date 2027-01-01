@@ -1,0 +1,116 @@
+{
+  "schema_version": 2,
+  "generated_at": "2027-01-01T14:14:01.956773+00:00",
+  "radio_id": "trtfm",
+  "month": "2027-01",
+  "episodes": {
+    "trtfm/trt-fm-uyandirma-servisi/2027-01-01": {
+      "episode_id": "trtfm/trt-fm-uyandirma-servisi/2027-01-01",
+      "radio_id": "trtfm",
+      "program_id": 15686,
+      "program_slug": "trt-fm-uyandirma-servisi",
+      "program_name": "Uyandırma Servisi",
+      "program_start_time": "07:05",
+      "recording_start_offset_sec": 0.490741,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 37
+    },
+    "trtfm/trt-fm-son-durak/2027-01-01": {
+      "episode_id": "trtfm/trt-fm-son-durak/2027-01-01",
+      "radio_id": "trtfm",
+      "program_id": 15696,
+      "program_slug": "trt-fm-son-durak",
+      "program_name": "Son Durak",
+      "program_start_time": "17:05",
+      "recording_start_offset_sec": 0.854784,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 1
+    },
+    "trtfm/trt-fm-pop-express/2027-01-01": {
+      "episode_id": "trtfm/trt-fm-pop-express/2027-01-01",
+      "radio_id": "trtfm",
+      "program_id": 15694,
+      "program_slug": "trt-fm-pop-express",
+      "program_name": "Pop Express",
+      "program_start_time": "16:05",
+      "recording_start_offset_sec": 0.774434,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 10
+    },
+    "trtfm/trt-fm-metronom/2027-01-01": {
+      "episode_id": "trtfm/trt-fm-metronom/2027-01-01",
+      "radio_id": "trtfm",
+      "program_id": 15692,
+      "program_slug": "trt-fm-metronom",
+      "program_name": "Metronom",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 1.309796,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 15
+    },
+    "trtfm/trt-fm-metin-senturk-ile-gonulden-gonule/2027-01-01": {
+      "episode_id": "trtfm/trt-fm-metin-senturk-ile-gonulden-gonule/2027-01-01",
+      "radio_id": "trtfm",
+      "program_id": 15681,
+      "program_slug": "trt-fm-metin-senturk-ile-gonulden-gonule",
+      "program_name": "Metin Şentürk İle Gönülden Gönüle",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 571.528503,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 11
+    },
+    "trtfm/trt-fm-her-sey-10da/2027-01-01": {
+      "episode_id": "trtfm/trt-fm-her-sey-10da/2027-01-01",
+      "radio_id": "trtfm",
+      "program_id": 15688,
+      "program_slug": "trt-fm-her-sey-10da",
+      "program_name": "Her Şey 10'da",
+      "program_start_time": "10:05",
+      "recording_start_offset_sec": 0.571012,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 27
+    },
+    "trtfm/trt-fm-hepsi-hit/2027-01-01": {
+      "episode_id": "trtfm/trt-fm-hepsi-hit/2027-01-01",
+      "radio_id": "trtfm",
+      "program_id": 15691,
+      "program_slug": "trt-fm-hepsi-hit",
+      "program_name": "Hepsi Hit",
+      "program_start_time": "14:05",
+      "recording_start_offset_sec": 4.527897,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 13
+    },
+    "trtfm/trt-fm-geceden-sabaha/2027-01-01": {
+      "episode_id": "trtfm/trt-fm-geceden-sabaha/2027-01-01",
+      "radio_id": "trtfm",
+      "program_id": 15684,
+      "program_slug": "trt-fm-geceden-sabaha",
+      "program_name": "TRT FM Geceden Sabaha",
+      "program_start_time": "02:05",
+      "recording_start_offset_sec": 0.546767,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 57
+    },
+    "trtfm/trt-fm-frekans/2027-01-01": {
+      "episode_id": "trtfm/trt-fm-frekans/2027-01-01",
+      "radio_id": "trtfm",
+      "program_id": 15689,
+      "program_slug": "trt-fm-frekans",
+      "program_name": "Frekans",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 1.328234,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 31
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": 2,
+  "generated_at": "2027-01-01T14:14:01.956773+00:00",
+  "radio_id": "radyoodtu",
+  "month": "2027-01",
+  "episodes": {
+    "radyoodtu/muzik-yayini/2027-01-01": {
+      "episode_id": "radyoodtu/muzik-yayini/2027-01-01",
+      "radio_id": "radyoodtu",
+      "program_id": 53,
+      "program_slug": "muzik-yayini",
+      "program_name": "Müzik Yayını",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 1.279844,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 65
+    },
+    "radyoodtu/maximum-gencin-sundugu-40-haramiler-tekrar/2027-01-01": {
+      "episode_id": "radyoodtu/maximum-gencin-sundugu-40-haramiler-tekrar/2027-01-01",
+      "radio_id": "radyoodtu",
+      "program_id": 54,
+      "program_slug": "maximum-gencin-sundugu-40-haramiler-tekrar",
+      "program_name": "Maximum Genç'in Sunduğu 40 Haramiler (Tekrar)",
+      "program_start_time": "14:00",
+      "recording_start_offset_sec": 1.473024,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 18
+    },
+    "radyoodtu/kaleydoskop-her-hafta-farkli-bir-dj/2027-01-01": {
+      "episode_id": "radyoodtu/kaleydoskop-her-hafta-farkli-bir-dj/2027-01-01",
+      "radio_id": "radyoodtu",
+      "program_id": 67,
+      "program_slug": "kaleydoskop-her-hafta-farkli-bir-dj",
+      "program_name": "Kaleydoskop (Her Hafta Farklı Bir DJ)",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 1.426009,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 16
+    },
+    "radyoodtu/gunes-gozlugu/2027-01-01": {
+      "episode_id": "radyoodtu/gunes-gozlugu/2027-01-01",
+      "radio_id": "radyoodtu",
+      "program_id": 6,
+      "program_slug": "gunes-gozlugu",
+      "program_name": "Güneş Gözlüğü",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 91.79162,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 126
+    },
+    "radyoodtu/cumartesi-eki/2027-01-01": {
+      "episode_id": "radyoodtu/cumartesi-eki/2027-01-01",
+      "radio_id": "radyoodtu",
+      "program_id": 55,
+      "program_slug": "cumartesi-eki",
+      "program_name": "Cumartesi Eki",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 2.037758,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 38
+    },
+    "radyoodtu/bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci/2027-01-01": {
+      "episode_id": "radyoodtu/bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci/2027-01-01",
+      "radio_id": "radyoodtu",
+      "program_id": 76,
+      "program_slug": "bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci",
+      "program_name": "Bazıları Sinema Sever (Ege Yıldızhan ve Çınar Taşcı)",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 1.784731,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 17
+    }
+  }
+}

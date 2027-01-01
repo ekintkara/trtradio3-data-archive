@@ -1,0 +1,56 @@
+{
+  "schema_version": 2,
+  "generated_at": "2027-01-01T14:14:01.956773+00:00",
+  "radio_id": "viva",
+  "month": "2027-01",
+  "episodes": {
+    "viva/turkce-muzigin-keyfi/2027-01-01": {
+      "episode_id": "viva/turkce-muzigin-keyfi/2027-01-01",
+      "radio_id": "viva",
+      "program_id": 13085,
+      "program_slug": "turkce-muzigin-keyfi",
+      "program_name": "Türkçe Müziğin Keyfi",
+      "program_start_time": "09:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 142
+    },
+    "viva/sari-seker-sema-yayinda/2027-01-01": {
+      "episode_id": "viva/sari-seker-sema-yayinda/2027-01-01",
+      "radio_id": "viva",
+      "program_id": 16402,
+      "program_slug": "sari-seker-sema-yayinda",
+      "program_name": "Sarı Şeker Sema Yayında",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.359399,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 45
+    },
+    "viva/muzik-viva/2027-01-01": {
+      "episode_id": "viva/muzik-viva/2027-01-01",
+      "radio_id": "viva",
+      "program_id": 13081,
+      "program_slug": "muzik-viva",
+      "program_name": "Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 300.874863,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 135
+    },
+    "viva/esen-kayar-ile-istek-hatti/2027-01-01": {
+      "episode_id": "viva/esen-kayar-ile-istek-hatti/2027-01-01",
+      "radio_id": "viva",
+      "program_id": 13084,
+      "program_slug": "esen-kayar-ile-istek-hatti",
+      "program_name": "Esen Kayar İle İstek Hattı",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 0.099491,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 42
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "generated_at": "2027-01-01T14:14:01.956773+00:00",
+  "radio_id": "metrofm",
+  "month": "2027-01",
+  "episodes": {
+    "metrofm/canli-yayin-metrofm/2027-01-01": {
+      "episode_id": "metrofm/canli-yayin-metrofm/2027-01-01",
+      "radio_id": "metrofm",
+      "program_id": 15556,
+      "program_slug": "canli-yayin-metrofm",
+      "program_name": "Canlı Yayın",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 480.883934,
+      "date": "2027-01-01",
+      "aired_at": "2027-01-01",
+      "track_count": 301
+    }
+  }
+}
