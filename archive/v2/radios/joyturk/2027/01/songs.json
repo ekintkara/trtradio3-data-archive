@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T14:14:01.956773+00:00",
+  "generated_at": "2027-01-02T12:50:38.686324+00:00",
   "radio_id": "joyturk",
   "month": "2027-01",
   "songs": {
@@ -14,6 +14,42 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "67nj-oPW8NE",
+      "alternatives": []
+    },
+    "01384bc2614ec0807323": {
+      "song_id": "01384bc2614ec0807323",
+      "title": "Bundan Sonra (Akustik)",
+      "artist": "Cem Belevi",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "w_0EBEu_kTc",
+      "alternatives": []
+    },
+    "017aee5399ed93de7fef": {
+      "song_id": "017aee5399ed93de7fef",
+      "title": "Dokunsalar Ağlarım",
+      "artist": "Nilüfer",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "BFRhFVhPnYQ",
+      "alternatives": []
+    },
+    "01b2ffa6eb8b332b53f9": {
+      "song_id": "01b2ffa6eb8b332b53f9",
+      "title": "Eller Ağlatır",
+      "artist": "Deniz Arcak",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "uZdLm79WmqQ",
       "alternatives": []
     },
     "01bcdc36962d591294aa": {
@@ -40,6 +76,18 @@
       "youtube_video_id": "wqZa6HBf_0E",
       "alternatives": []
     },
+    "0390c2584e8917a3a513": {
+      "song_id": "0390c2584e8917a3a513",
+      "title": "Kalp Kalbe Karşı",
+      "artist": "Aslı Güngör",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Rcq0LqEx3-E",
+      "alternatives": []
+    },
     "0546b51c04c8b53c7324": {
       "song_id": "0546b51c04c8b53c7324",
       "title": "İnsan",
@@ -50,6 +98,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "xMOeKDMfL-M",
+      "alternatives": []
+    },
+    "05728df91fbbd182b470": {
+      "song_id": "05728df91fbbd182b470",
+      "title": "Bize Yeter",
+      "artist": "Ziynet Sali",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_6tpYMHiykU",
+      "alternatives": []
+    },
+    "05a1bd754f1c687ab8a4": {
+      "song_id": "05a1bd754f1c687ab8a4",
+      "title": "Adı İntikamdı",
+      "artist": "Afra",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_hFRTh8gTUE",
       "alternatives": []
     },
     "05ebf9f971ffceb49ea2": {
@@ -88,6 +160,18 @@
       "youtube_video_id": "rYJjgfCfBOU",
       "alternatives": []
     },
+    "07a540807c2cebcab04d": {
+      "song_id": "07a540807c2cebcab04d",
+      "title": "Geçiyor Zaman",
+      "artist": "Semicenk",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "2ROyiaxw73c",
+      "alternatives": []
+    },
     "09c951650e903d86674b": {
       "song_id": "09c951650e903d86674b",
       "title": "Ara Beni Lütfen",
@@ -124,6 +208,18 @@
       "youtube_video_id": "hKr0XmNhQzY",
       "alternatives": []
     },
+    "0b51133320da1540f051": {
+      "song_id": "0b51133320da1540f051",
+      "title": "Beni Böyle Sevme",
+      "artist": "Hande Mehan",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "LfAbbjboO1M",
+      "alternatives": []
+    },
     "0c97b87ca3cf60edfd63": {
       "song_id": "0c97b87ca3cf60edfd63",
       "title": "Ne Zamandır Sendeyim",
@@ -134,6 +230,42 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "OVySixnNeZU",
+      "alternatives": []
+    },
+    "0d9d42e74bcfc86cbf86": {
+      "song_id": "0d9d42e74bcfc86cbf86",
+      "title": "Ki Sen (Canlı)",
+      "artist": "Yalın",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "jeh3M56CGCM",
+      "alternatives": []
+    },
+    "0ed38e4b1283f6abcc3f": {
+      "song_id": "0ed38e4b1283f6abcc3f",
+      "title": "Bilmem Mi",
+      "artist": "Sefo",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "eFutYdmi2gc",
+      "alternatives": []
+    },
+    "0f04e037a0f0c4f38e3f": {
+      "song_id": "0f04e037a0f0c4f38e3f",
+      "title": "Dönsen Bile",
+      "artist": "Ferdi Özbeğen",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "cZwXnAloywg",
       "alternatives": []
     },
     "1072011d677ea5c04b9c": {
@@ -172,6 +304,78 @@
       "youtube_video_id": "Q8Os7K1pwXU",
       "alternatives": []
     },
+    "124fcddfd6487e44241d": {
+      "song_id": "124fcddfd6487e44241d",
+      "title": "Annem",
+      "artist": "Candan Erçetin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ZPAH980YePc",
+      "alternatives": []
+    },
+    "132ba7514e2e5d485ef9": {
+      "song_id": "132ba7514e2e5d485ef9",
+      "title": "Erkekler Ağlamaz",
+      "artist": "Nilüfer",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "UUd1yxRkD7k",
+      "alternatives": []
+    },
+    "15daa21da2f1373b95ae": {
+      "song_id": "15daa21da2f1373b95ae",
+      "title": "Meleklerin Sözü Var",
+      "artist": "Yalın",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "pl-V1ZjhbUk",
+      "alternatives": []
+    },
+    "161e96f81aab80f92a3b": {
+      "song_id": "161e96f81aab80f92a3b",
+      "title": "Gurur",
+      "artist": "İzel",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "d5SqftiheCs",
+      "alternatives": []
+    },
+    "169abc0e15f1a7c092da": {
+      "song_id": "169abc0e15f1a7c092da",
+      "title": "Hastalıkta Sağlıkta",
+      "artist": "Mustafa Ceceli",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "QAcDB5QRDR0",
+      "alternatives": []
+    },
+    "177bbbfd4b4c18f85ce7": {
+      "song_id": "177bbbfd4b4c18f85ce7",
+      "title": "Sarılınca Sana",
+      "artist": "İlhan Şeşen",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "wlMr0QUx17Q",
+      "alternatives": []
+    },
     "179dbdcab0f29925df55": {
       "song_id": "179dbdcab0f29925df55",
       "title": "Kalpsiz Bir Serseri",
@@ -182,6 +386,42 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "i9OqUDR-Y9g",
+      "alternatives": []
+    },
+    "17c9ac5d0a6d2ce66074": {
+      "song_id": "17c9ac5d0a6d2ce66074",
+      "title": "Kal Biraz Daha",
+      "artist": "Gökhan Tepe",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "pX6kF8Yz-zA",
+      "alternatives": []
+    },
+    "199e24e3a381f08fb592": {
+      "song_id": "199e24e3a381f08fb592",
+      "title": "Bir Derdim Var",
+      "artist": "mor ve ötesi",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "alternative rock; rock; electronic",
+      "youtube_video_id": "7RW8n4iXZbA",
+      "alternatives": []
+    },
+    "1a7b671776e8e9939f78": {
+      "song_id": "1a7b671776e8e9939f78",
+      "title": "Sebepsiz Fırtına",
+      "artist": "Yaşar",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "n6LbbyBydK8",
       "alternatives": []
     },
     "1be1ef4b0433b2d34e1f": {
@@ -256,6 +496,30 @@
       "youtube_video_id": "oknbs_8xkl8",
       "alternatives": []
     },
+    "202d68f7dafc2126aedc": {
+      "song_id": "202d68f7dafc2126aedc",
+      "title": "Hastasıyım",
+      "artist": "Göksel",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "MbfKQ8Syn4g",
+      "alternatives": []
+    },
+    "203ce407de006bd2999c": {
+      "song_id": "203ce407de006bd2999c",
+      "title": "Delikanlım",
+      "artist": "Gülşen",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "8Ss4nvqDQHY",
+      "alternatives": []
+    },
     "20dee1702202190e8522": {
       "song_id": "20dee1702202190e8522",
       "title": "Yekten",
@@ -304,6 +568,42 @@
       "youtube_video_id": "J3SfxI0Tkxc",
       "alternatives": []
     },
+    "249f2f1f7dc4ba9b0fdf": {
+      "song_id": "249f2f1f7dc4ba9b0fdf",
+      "title": "Ötesi Yok",
+      "artist": "Mustafa Ceceli",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Ji3r5HseWxg",
+      "alternatives": []
+    },
+    "2587b9849624588d5711": {
+      "song_id": "2587b9849624588d5711",
+      "title": "Mendilimde Kırmızım Var",
+      "artist": "Mabel Matiz",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "tMUtzjSkjnY",
+      "alternatives": []
+    },
+    "272ea8207beeaf0f7231": {
+      "song_id": "272ea8207beeaf0f7231",
+      "title": "Bütün İstanbul Biliyo",
+      "artist": "İkiye On Kala",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "gvcr98QJuFU",
+      "alternatives": []
+    },
     "2905421534187b1c76b9": {
       "song_id": "2905421534187b1c76b9",
       "title": "Kalamam Arkadaş",
@@ -338,6 +638,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "FPwNNLuBPTI",
+      "alternatives": []
+    },
+    "2a196d20d872a0254e18": {
+      "song_id": "2a196d20d872a0254e18",
+      "title": "Böyle Sever",
+      "artist": "Kahraman Deniz",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "31MlKrC-Yvc",
+      "alternatives": []
+    },
+    "2a65d6c6688a5d4a0a09": {
+      "song_id": "2a65d6c6688a5d4a0a09",
+      "title": "Sana Rağmen",
+      "artist": "Eypio",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ySnq6jvUlBM",
       "alternatives": []
     },
     "2b939227a8fa994f3e4c": {
@@ -400,6 +724,42 @@
       "youtube_video_id": "K-DAKSNbGds",
       "alternatives": []
     },
+    "2e9fb29b18a63a36ff4b": {
+      "song_id": "2e9fb29b18a63a36ff4b",
+      "title": "Mayın Tarlası",
+      "artist": "Şebnem Ferah",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "26rvrza_Gmg",
+      "alternatives": []
+    },
+    "2ff2fce0d07dbfb2e2e6": {
+      "song_id": "2ff2fce0d07dbfb2e2e6",
+      "title": "Sana Tutuluyorum",
+      "artist": "Hasan Gözetlik",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "6yEy7Ysyy4k",
+      "alternatives": []
+    },
+    "307a0b6bbbee24f0b877": {
+      "song_id": "307a0b6bbbee24f0b877",
+      "title": "Görmüyorsun",
+      "artist": "Tuna Kiremitçi",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "9UYvustmfNw",
+      "alternatives": []
+    },
     "30b1a3597e4163ba5295": {
       "song_id": "30b1a3597e4163ba5295",
       "title": "Şahidim",
@@ -424,6 +784,18 @@
       "youtube_video_id": "PUxNlZ4flNA",
       "alternatives": []
     },
+    "312a55b6e57342f3f738": {
+      "song_id": "312a55b6e57342f3f738",
+      "title": "Gel",
+      "artist": "Umur Doma",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "y5A2NmlFbOY",
+      "alternatives": []
+    },
     "31f1c2ca2594618d590f": {
       "song_id": "31f1c2ca2594618d590f",
       "title": "Karalım",
@@ -434,6 +806,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "2nukxgUR-sU",
+      "alternatives": []
+    },
+    "3267a4baf9c9ee3c4403": {
+      "song_id": "3267a4baf9c9ee3c4403",
+      "title": "O Yaz",
+      "artist": "Eda Baba",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "azkR8MXnMcc",
       "alternatives": []
     },
     "3295301b0f34d6fb99e4": {
@@ -448,6 +832,18 @@
       "youtube_video_id": "2YYLr6yVruQ",
       "alternatives": []
     },
+    "344bf8a9c13d7c413729": {
+      "song_id": "344bf8a9c13d7c413729",
+      "title": "Boylu Boyunca",
+      "artist": "Emir Can İğrek",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "rcuTR6K1PQg",
+      "alternatives": []
+    },
     "345c12cf3465aecc1360": {
       "song_id": "345c12cf3465aecc1360",
       "title": "Sen Orda Yoksun",
@@ -458,6 +854,42 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "nV3WxRi3dgE",
+      "alternatives": []
+    },
+    "350c7a3ff0b3c9cb862a": {
+      "song_id": "350c7a3ff0b3c9cb862a",
+      "title": "Ömür",
+      "artist": "Afra",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "XAagFUTAJLs",
+      "alternatives": []
+    },
+    "35dd6c3ba71581ae1d7f": {
+      "song_id": "35dd6c3ba71581ae1d7f",
+      "title": "Maalesef (JoyTurk Akustik)",
+      "artist": "Sibel Tüzün",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "h_mlaOB9IEc",
+      "alternatives": []
+    },
+    "35efa4919616a7ba3180": {
+      "song_id": "35efa4919616a7ba3180",
+      "title": "Belki Bir Gün Özlersin",
+      "artist": "Zeynep Bastık",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "TfgpV4getbU",
       "alternatives": []
     },
     "3606c25b4f8048a0813f": {
@@ -532,6 +964,30 @@
       "youtube_video_id": "GEP8WwFblF8",
       "alternatives": []
     },
+    "3c0c62bc291e55a733a8": {
+      "song_id": "3c0c62bc291e55a733a8",
+      "title": "Gülümse Kaderine",
+      "artist": "Tarkan",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Skus894Lh_c",
+      "alternatives": []
+    },
+    "3d7767b0cbfd98de9e76": {
+      "song_id": "3d7767b0cbfd98de9e76",
+      "title": "Mühür",
+      "artist": "Özgün",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "VbhPzIf7-zs",
+      "alternatives": []
+    },
     "3db16078e28ea9cf4b81": {
       "song_id": "3db16078e28ea9cf4b81",
       "title": "AYRILIYORUZ",
@@ -580,6 +1036,30 @@
       "youtube_video_id": "",
       "alternatives": []
     },
+    "400e818cc9fdb87de3e2": {
+      "song_id": "400e818cc9fdb87de3e2",
+      "title": "İçinde Tutma",
+      "artist": "Gripin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "V5yCsn_k46o",
+      "alternatives": []
+    },
+    "402b0b03f6473417e3e4": {
+      "song_id": "402b0b03f6473417e3e4",
+      "title": "Çat Kapı",
+      "artist": "Yıldız Tilbe",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "eMccUzb5Dts",
+      "alternatives": []
+    },
     "41816cbae99be5f08f22": {
       "song_id": "41816cbae99be5f08f22",
       "title": "Mühürlü Kaderim",
@@ -616,6 +1096,18 @@
       "youtube_video_id": "8BUj67125CQ",
       "alternatives": []
     },
+    "4351b35886366e91e70a": {
+      "song_id": "4351b35886366e91e70a",
+      "title": "Kervan",
+      "artist": "Bengü",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ta1clMMLreI",
+      "alternatives": []
+    },
     "435f53d34cfd59018e85": {
       "song_id": "435f53d34cfd59018e85",
       "title": "Yemin Olsun",
@@ -626,6 +1118,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "2kW98NsS2_A",
+      "alternatives": []
+    },
+    "43e8d6507e0103a9eb99": {
+      "song_id": "43e8d6507e0103a9eb99",
+      "title": "Bi' Daha Da Sevmicem",
+      "artist": "Ceren Gündoğdu",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "zoKm9pMefmQ",
       "alternatives": []
     },
     "446f0d6f0a990f555d1c": {
@@ -650,6 +1154,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "skbNPy6Y-Fc",
+      "alternatives": []
+    },
+    "45d900400933a56759a2": {
+      "song_id": "45d900400933a56759a2",
+      "title": "Kalbimin Kapısı",
+      "artist": "İlyas Yalçıntaş",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "CpipTPg2Jjw",
       "alternatives": []
     },
     "45da0a0157976004e338": {
@@ -700,6 +1216,18 @@
       "youtube_video_id": "0Bcs87L4QkA",
       "alternatives": []
     },
+    "4839df5676ced91b9b9a": {
+      "song_id": "4839df5676ced91b9b9a",
+      "title": "Makyaj",
+      "artist": "Model",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "e6b4kQkgD-Y",
+      "alternatives": []
+    },
     "487e67dc15ee7a002a11": {
       "song_id": "487e67dc15ee7a002a11",
       "title": "Beni Vur",
@@ -722,6 +1250,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "SdXLV05R3Lw",
+      "alternatives": []
+    },
+    "48a18267640c73459a2e": {
+      "song_id": "48a18267640c73459a2e",
+      "title": "Bayıla Bayıla",
+      "artist": "Bengü",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "pveRzdyfQZg",
+      "alternatives": []
+    },
+    "49e55330e6d677d1e30f": {
+      "song_id": "49e55330e6d677d1e30f",
+      "title": "Aşk Bozumu",
+      "artist": "Yaşar",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "mtfA2My5Q9Y",
       "alternatives": []
     },
     "4a158d3a603444453356": {
@@ -796,6 +1348,30 @@
       "youtube_video_id": "3OGl69sY9Ys",
       "alternatives": []
     },
+    "51278da9df701da9ecdd": {
+      "song_id": "51278da9df701da9ecdd",
+      "title": "Gecenin En Köründe",
+      "artist": "Hadise",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "HabJthcaazM",
+      "alternatives": []
+    },
+    "513ddeca5bf4b8ca33c2": {
+      "song_id": "513ddeca5bf4b8ca33c2",
+      "title": "Cennet",
+      "artist": "Ferhat Göçer",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "LJ0jwniXPlU",
+      "alternatives": []
+    },
     "5174d7409a6ac53e41a3": {
       "song_id": "5174d7409a6ac53e41a3",
       "title": "Son Bir Kez (Ağustos Böcekleri)",
@@ -806,6 +1382,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "z1m19s2-BHk",
+      "alternatives": []
+    },
+    "51b4786b38b074b1e1e3": {
+      "song_id": "51b4786b38b074b1e1e3",
+      "title": "Sana Güvenmiyorum",
+      "artist": "Dedublüman",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "XGGXlj6grzQ",
       "alternatives": []
     },
     "51c7bd36d1a247901f0e": {
@@ -820,6 +1408,30 @@
       "youtube_video_id": "XPSRa860GNY",
       "alternatives": []
     },
+    "52370802f907c3de80e5": {
+      "song_id": "52370802f907c3de80e5",
+      "title": "Aşktan Ötesi",
+      "artist": "Gökhan Akar",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "aRpxY-z0hu4",
+      "alternatives": []
+    },
+    "525d2d96ba6792f09b90": {
+      "song_id": "525d2d96ba6792f09b90",
+      "title": "Başımda Belalar",
+      "artist": "Poizi",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "cNG5sd8cfaI",
+      "alternatives": []
+    },
     "5267bc44e71248e71567": {
       "song_id": "5267bc44e71248e71567",
       "title": "DARMADUMAN",
@@ -832,6 +1444,42 @@
       "youtube_video_id": "cfi8gBd-VaM",
       "alternatives": []
     },
+    "52f515ebd1c17192ad6c": {
+      "song_id": "52f515ebd1c17192ad6c",
+      "title": "İntihar Saatler",
+      "artist": "Kubilay Karça",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "D-grpeAMf34",
+      "alternatives": []
+    },
+    "531e8eeff74c95608450": {
+      "song_id": "531e8eeff74c95608450",
+      "title": "Geceye Tiryaki",
+      "artist": "Betül Demir",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "-GQLc2TdRCY",
+      "alternatives": []
+    },
+    "5618b27a6b94aa89a28a": {
+      "song_id": "5618b27a6b94aa89a28a",
+      "title": "KARAM",
+      "artist": "HAKAN PEKER",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "F-AVZUpxTtQ",
+      "alternatives": []
+    },
     "574e9afd04f08580fe41": {
       "song_id": "574e9afd04f08580fe41",
       "title": "Dilerim ki",
@@ -842,6 +1490,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "aDju79MtUR8",
+      "alternatives": []
+    },
+    "57e68abc5db0e9e033e3": {
+      "song_id": "57e68abc5db0e9e033e3",
+      "title": "Gül Güzeli",
+      "artist": "Leman Sam",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "aH12cbtEL6s",
       "alternatives": []
     },
     "585ac5ff7dafaa26c4a5": {
@@ -868,6 +1528,18 @@
       "youtube_video_id": "ciyAYVLc6IU",
       "alternatives": []
     },
+    "5be38e9dd1aaed23861d": {
+      "song_id": "5be38e9dd1aaed23861d",
+      "title": "Senden Önce Senden Sonra",
+      "artist": "Teoman",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "SGYTfJX-tCo",
+      "alternatives": []
+    },
     "5d0f411b01d2492a06a9": {
       "song_id": "5d0f411b01d2492a06a9",
       "title": "Acı Veriyor",
@@ -892,6 +1564,18 @@
       "youtube_video_id": "NIvPHeA5hTo",
       "alternatives": []
     },
+    "5e27a0f68ed10801bc5e": {
+      "song_id": "5e27a0f68ed10801bc5e",
+      "title": "Yalancı Şahidim",
+      "artist": "Rafet El Roman",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "PXw49brYXUQ",
+      "alternatives": []
+    },
     "5e2ec4c3cf9a869b3947": {
       "song_id": "5e2ec4c3cf9a869b3947",
       "title": "Baş Harfi Ben",
@@ -902,6 +1586,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "6vNHHKmhZo0",
+      "alternatives": []
+    },
+    "5e56ab79553204df19d3": {
+      "song_id": "5e56ab79553204df19d3",
+      "title": "Aşk Yüzünden",
+      "artist": "Aydilge",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "DByGeAbrw-g",
       "alternatives": []
     },
     "5e995ccc085498a5e97f": {
@@ -928,6 +1624,30 @@
       "youtube_video_id": "JFcYn6ORv1E",
       "alternatives": []
     },
+    "615e697a868e104550c3": {
+      "song_id": "615e697a868e104550c3",
+      "title": "Yaramızda Kalsın",
+      "artist": "Merve Özbey",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "dskhUIFleMs",
+      "alternatives": []
+    },
+    "631f507e6bd05f13a2c4": {
+      "song_id": "631f507e6bd05f13a2c4",
+      "title": "Yan",
+      "artist": "Rıza Tamer",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "b7NyfbLdRYs",
+      "alternatives": []
+    },
     "63886b0f21308a868548": {
       "song_id": "63886b0f21308a868548",
       "title": "İyi Bir Sevgili",
@@ -950,6 +1670,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "XBBt2q_yKC0",
+      "alternatives": []
+    },
+    "651c0da38a5ecc756088": {
+      "song_id": "651c0da38a5ecc756088",
+      "title": "Seni Bulmak",
+      "artist": "Ceren Gündoğdu",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "iAAfIlR2QKU",
       "alternatives": []
     },
     "65965ae6732883284039": {
@@ -1072,6 +1804,18 @@
       "youtube_video_id": "kHSkY_Z21T4",
       "alternatives": []
     },
+    "707b33c0f786dea4926a": {
+      "song_id": "707b33c0f786dea4926a",
+      "title": "Ağla Ağla",
+      "artist": "Tan Taşçı",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "i6wonoiNr2o",
+      "alternatives": []
+    },
     "70ef8365165fb4daf2f2": {
       "song_id": "70ef8365165fb4daf2f2",
       "title": "Olurmusun?",
@@ -1084,6 +1828,18 @@
       "youtube_video_id": "ncDkosGdvRw",
       "alternatives": []
     },
+    "71402e6091dc4936197f": {
+      "song_id": "71402e6091dc4936197f",
+      "title": "Bir Nefes Sigara",
+      "artist": "Serkan Nişancı",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "f4n2czsw28g",
+      "alternatives": []
+    },
     "71a94acadaeeafc6b683": {
       "song_id": "71a94acadaeeafc6b683",
       "title": "Yasemen",
@@ -1094,6 +1850,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "9F76CcSI1xQ",
+      "alternatives": []
+    },
+    "726000cc7b327c0b72a5": {
+      "song_id": "726000cc7b327c0b72a5",
+      "title": "Korkak",
+      "artist": "Demet Akalın",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "yfTamJGnLn8",
+      "alternatives": []
+    },
+    "73da5a2e5cc170cb13f2": {
+      "song_id": "73da5a2e5cc170cb13f2",
+      "title": "Sil Baştan",
+      "artist": "Şebnem Ferah",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "yjGigzkkXMM",
       "alternatives": []
     },
     "741d02ad3be182251481": {
@@ -1120,6 +1900,18 @@
       "youtube_video_id": "Gn1JVrvLHDw",
       "alternatives": []
     },
+    "76aede3add79944fe727": {
+      "song_id": "76aede3add79944fe727",
+      "title": "Canın Beni Çekti",
+      "artist": "Melike Şahin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1ZCbjmLOEO0",
+      "alternatives": []
+    },
     "7769f0665800c42b41e6": {
       "song_id": "7769f0665800c42b41e6",
       "title": "Sev Diyeydi",
@@ -1142,6 +1934,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "4goQBlcdVUk",
+      "alternatives": []
+    },
+    "786521f0f04a9a7b9e19": {
+      "song_id": "786521f0f04a9a7b9e19",
+      "title": "Ellerim Bomboş",
+      "artist": "Fatih Erkoç",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "T4XWu-BtuRQ",
       "alternatives": []
     },
     "78cf596efefc9c8c18d3": {
@@ -1178,6 +1982,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "7vwoYTx0V0E",
+      "alternatives": []
+    },
+    "7b3afaf9d6b9360eeb9b": {
+      "song_id": "7b3afaf9d6b9360eeb9b",
+      "title": "Boyalı Da Saçların",
+      "artist": "Mabel Matiz",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "gEfW7EbmlDo",
       "alternatives": []
     },
     "7bbd46dba0f58089c931": {
@@ -1252,6 +2068,18 @@
       "youtube_video_id": "iz_PEjq2LkQ",
       "alternatives": []
     },
+    "80c28e94ec5460484439": {
+      "song_id": "80c28e94ec5460484439",
+      "title": "Seni Dert Etmeler",
+      "artist": "Madrigal",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "h5oHhGlWKf0",
+      "alternatives": []
+    },
     "82c359c9098f9bdd7abc": {
       "song_id": "82c359c9098f9bdd7abc",
       "title": "MAHZEN",
@@ -1312,6 +2140,30 @@
       "youtube_video_id": "Bnl9WD5MSFc",
       "alternatives": []
     },
+    "8617e32b5ae7bd153c2a": {
+      "song_id": "8617e32b5ae7bd153c2a",
+      "title": "Onursuz Olabilir Aşk",
+      "artist": "Sezen Aksu",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Wc3xHIJoxF4",
+      "alternatives": []
+    },
+    "86f2be67a6769c9f6e56": {
+      "song_id": "86f2be67a6769c9f6e56",
+      "title": "Bitmedi Elem",
+      "artist": "Oğuzhan Koç",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "uRVFRco4N04",
+      "alternatives": []
+    },
     "8745b411961da9b88369": {
       "song_id": "8745b411961da9b88369",
       "title": "Zaman Zaman",
@@ -1324,6 +2176,18 @@
       "youtube_video_id": "u9qwq_pAOog",
       "alternatives": []
     },
+    "8af18f90f7386df8ee38": {
+      "song_id": "8af18f90f7386df8ee38",
+      "title": "Son Mektup",
+      "artist": "Zerrin Özer",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "WmTMJDyx9Lc",
+      "alternatives": []
+    },
     "8c3837a06c21a4e2d06f": {
       "song_id": "8c3837a06c21a4e2d06f",
       "title": "Girdap",
@@ -1334,6 +2198,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "a7DjP6eHSz4",
+      "alternatives": []
+    },
+    "8d4bd481df532d491e16": {
+      "song_id": "8d4bd481df532d491e16",
+      "title": "Kahpe Diller",
+      "artist": "Fettah Can",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "DUyneA-njXI",
+      "alternatives": []
+    },
+    "8dca67c0c32d8e77c2af": {
+      "song_id": "8dca67c0c32d8e77c2af",
+      "title": "Yine Sev Yine (Akustik)",
+      "artist": "Tuğba Yurt",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "hEwgzh71YvE",
       "alternatives": []
     },
     "8e0f1e4e59c869f93d20": {
@@ -1358,6 +2246,42 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "uT7W2315fl8",
+      "alternatives": []
+    },
+    "8ee22c359ee4a5044603": {
+      "song_id": "8ee22c359ee4a5044603",
+      "title": "Rüyanda Görsen İnanma",
+      "artist": "Gökhan Türkmen",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "M-XtIZfR40Y",
+      "alternatives": []
+    },
+    "903a8b0e545ad233d47e": {
+      "song_id": "903a8b0e545ad233d47e",
+      "title": "Dönmüyor Giden",
+      "artist": "Tarkan",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Xs02oKjaUqc",
+      "alternatives": []
+    },
+    "91367a1c8992a7bb02c1": {
+      "song_id": "91367a1c8992a7bb02c1",
+      "title": "BULMACA",
+      "artist": "MURAT BOZ",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "7cIyRWOWt1U",
       "alternatives": []
     },
     "9194aedf8f9e5b0c4bfc": {
@@ -1420,6 +2344,42 @@
       "youtube_video_id": "EQBVjwXZ7GY",
       "alternatives": []
     },
+    "96ee2c615a17f083fb5c": {
+      "song_id": "96ee2c615a17f083fb5c",
+      "title": "Kimsenin Suçu Yok",
+      "artist": "Buray",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "NKA95UgzCl4",
+      "alternatives": []
+    },
+    "977529b412a7f0ab7d6e": {
+      "song_id": "977529b412a7f0ab7d6e",
+      "title": "JoyTürk Top 26",
+      "artist": "Gamze Elgin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
+    "9836c996fb33e587ea1a": {
+      "song_id": "9836c996fb33e587ea1a",
+      "title": "Olmaz",
+      "artist": "Kenan Doğulu",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ADbgxRq-btM",
+      "alternatives": []
+    },
     "98d287700bb940ac76a7": {
       "song_id": "98d287700bb940ac76a7",
       "title": "Belki Birgün Özlersin",
@@ -1432,6 +2392,30 @@
       "youtube_video_id": "zywPHKcMfDc",
       "alternatives": []
     },
+    "98f07021c434b7438551": {
+      "song_id": "98f07021c434b7438551",
+      "title": "Ben Nasıl Büyük Adam Olucam",
+      "artist": "Pinhani",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "MYVE3eiZ8Jw",
+      "alternatives": []
+    },
+    "9901b01788eb59e92ca1": {
+      "song_id": "9901b01788eb59e92ca1",
+      "title": "Suya Hapsettim",
+      "artist": "Deniz Seki",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "II_QPC_XEB4",
+      "alternatives": []
+    },
     "9919d9748b94c8dcbaab": {
       "song_id": "9919d9748b94c8dcbaab",
       "title": "SANA EL PENÇE DURMAM",
@@ -1442,6 +2426,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "12C-Zglg7gM",
+      "alternatives": []
+    },
+    "99f866dacab3846d2222": {
+      "song_id": "99f866dacab3846d2222",
+      "title": "Anlamazdın",
+      "artist": "Ayla Dikmen",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "tNjZndIA6F8",
       "alternatives": []
     },
     "9aa3c0df11f387cb6dd1": {
@@ -1528,6 +2524,18 @@
       "youtube_video_id": "oHjPCzyOmeU",
       "alternatives": []
     },
+    "a0b73ca8d949f62de4b2": {
+      "song_id": "a0b73ca8d949f62de4b2",
+      "title": "Bana Sorma",
+      "artist": "İkilem",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "P2RJKRW_tEs",
+      "alternatives": []
+    },
     "a2018a00e1b226439e76": {
       "song_id": "a2018a00e1b226439e76",
       "title": "Rüyalara Sor",
@@ -1550,6 +2558,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "7QVYwClFqFA",
+      "alternatives": []
+    },
+    "a34adcf026710ae48d16": {
+      "song_id": "a34adcf026710ae48d16",
+      "title": "Kayıp Kalp",
+      "artist": "Blok3",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "PMZnl3r-P7k",
+      "alternatives": []
+    },
+    "a4178c7ef7cf1773fcdf": {
+      "song_id": "a4178c7ef7cf1773fcdf",
+      "title": "Dipsiz Kuyum",
+      "artist": "Emrah Karaduman",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "0-SCNDwGcgE",
       "alternatives": []
     },
     "a530a9405353e1197991": {
@@ -1588,6 +2620,18 @@
       "youtube_video_id": "kXKhNI4DLHM",
       "alternatives": []
     },
+    "a72ac98fbb3c27b290a2": {
+      "song_id": "a72ac98fbb3c27b290a2",
+      "title": "İntihar Süsü",
+      "artist": "Murat Dalkılıç",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "vG2foOaC2QM",
+      "alternatives": []
+    },
     "a8d61536ada150fcf6dc": {
       "song_id": "a8d61536ada150fcf6dc",
       "title": "Aradığım Aşk",
@@ -1598,6 +2642,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "6avPZYPv6fI",
+      "alternatives": []
+    },
+    "a92a4ae6645a1b2f5b48": {
+      "song_id": "a92a4ae6645a1b2f5b48",
+      "title": "İçime Sinmiyor",
+      "artist": "Göksel",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "wbJFxgyUX50",
       "alternatives": []
     },
     "a93e8d5b16e44b3f362d": {
@@ -1672,6 +2728,54 @@
       "youtube_video_id": "RTvDRh8IvPE",
       "alternatives": []
     },
+    "accedbd7962ef12a52a9": {
+      "song_id": "accedbd7962ef12a52a9",
+      "title": "Yaralarını Ben Sarayım",
+      "artist": "Berk Baysal",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Z_J1rAjI0lM",
+      "alternatives": []
+    },
+    "ae4499e3ea57eef0820b": {
+      "song_id": "ae4499e3ea57eef0820b",
+      "title": "Konuşamıyorum",
+      "artist": "İlhan İrem",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "v9y4rNUt7qU",
+      "alternatives": []
+    },
+    "af3897d587d04519a823": {
+      "song_id": "af3897d587d04519a823",
+      "title": "Kör Kuyu",
+      "artist": "Emre Aydın",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "6cHQCYqqLfY",
+      "alternatives": []
+    },
+    "af454e215b8aa086a213": {
+      "song_id": "af454e215b8aa086a213",
+      "title": "Vurkaç (Akustik)",
+      "artist": "Tuğba Yurt",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "8xCQ5fB0eZM",
+      "alternatives": []
+    },
     "af7eeb78988843b7240b": {
       "song_id": "af7eeb78988843b7240b",
       "title": "Sen Ve Ben",
@@ -1720,6 +2824,18 @@
       "youtube_video_id": "VYaAY8YEp5U",
       "alternatives": []
     },
+    "b11934f08266408228cb": {
+      "song_id": "b11934f08266408228cb",
+      "title": "Sana Dair",
+      "artist": "Tuna Kiremitçi",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "eCGcC9k7tvw",
+      "alternatives": []
+    },
     "b251cda3fdc4365e02f0": {
       "song_id": "b251cda3fdc4365e02f0",
       "title": "Gonca Mualla",
@@ -1756,6 +2872,54 @@
       "youtube_video_id": "NuwvjJBMq_o",
       "alternatives": []
     },
+    "b5918957954b621b61af": {
+      "song_id": "b5918957954b621b61af",
+      "title": "Birkaç Beden Önce",
+      "artist": "Gökhan Tepe",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "mScrtHpLG8I",
+      "alternatives": []
+    },
+    "b59a0296aeb82b211dc0": {
+      "song_id": "b59a0296aeb82b211dc0",
+      "title": "Meyhaneler Sen",
+      "artist": "Gece Yolcuları",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "TGhuWpw3a6k",
+      "alternatives": []
+    },
+    "b6628986d82533094207": {
+      "song_id": "b6628986d82533094207",
+      "title": "Kader Çıkmazı",
+      "artist": "Elif Kaya",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "BBin4Vw532M",
+      "alternatives": []
+    },
+    "b7dfdb989d1c3c7daaaa": {
+      "song_id": "b7dfdb989d1c3c7daaaa",
+      "title": "Bu Kalp Seni Unuturmu",
+      "artist": "Fikret Kızılok",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "kXkiGgY-kG8",
+      "alternatives": []
+    },
     "b8079faefdbd694c8e62": {
       "song_id": "b8079faefdbd694c8e62",
       "title": "Hayat Gibi",
@@ -1766,6 +2930,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "fzty7IvvKmU",
+      "alternatives": []
+    },
+    "b88054b3c9419a98610f": {
+      "song_id": "b88054b3c9419a98610f",
+      "title": "Çöpçüler",
+      "artist": "Erkin Koray",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_u__X80_ePE",
+      "alternatives": []
+    },
+    "b93d9022c2425837a54d": {
+      "song_id": "b93d9022c2425837a54d",
+      "title": "Hayatım Kaymış",
+      "artist": "Melek Mosso",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Snof0wWI1GU",
       "alternatives": []
     },
     "b96c0cc58617f0cf87a3": {
@@ -1816,6 +3004,18 @@
       "youtube_video_id": "7ikCnTKoyqQ",
       "alternatives": []
     },
+    "bbec3ad640581297aca3": {
+      "song_id": "bbec3ad640581297aca3",
+      "title": "Duysun",
+      "artist": "Ersay Üner",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "acZBTOqktq8",
+      "alternatives": []
+    },
     "bc808d9fbe73b22eb4a8": {
       "song_id": "bc808d9fbe73b22eb4a8",
       "title": "Kör Sevdam",
@@ -1864,6 +3064,18 @@
       "youtube_video_id": "M6KM8BZkwGg",
       "alternatives": []
     },
+    "c01cfc4f545db2e45ee5": {
+      "song_id": "c01cfc4f545db2e45ee5",
+      "title": "Son Sardunyalar",
+      "artist": "Sezen Aksu",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "-_DMr-dlbXc",
+      "alternatives": []
+    },
     "c0a5911e105014287bb1": {
       "song_id": "c0a5911e105014287bb1",
       "title": "Küçük Bir Yol",
@@ -1888,6 +3100,30 @@
       "youtube_video_id": "p2A3iTrJIQE",
       "alternatives": []
     },
+    "c3532a52d6bed5b1818f": {
+      "song_id": "c3532a52d6bed5b1818f",
+      "title": "Ortak",
+      "artist": "Melike Şahin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "xM6-1GtxqYo",
+      "alternatives": []
+    },
+    "c37cc78ce94c7e980c86": {
+      "song_id": "c37cc78ce94c7e980c86",
+      "title": "Sen Mevsimler Gibisin",
+      "artist": "Selami Şahin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "fkfLrjKXUis",
+      "alternatives": []
+    },
     "c3d65009dfc86afba21b": {
       "song_id": "c3d65009dfc86afba21b",
       "title": "Çember",
@@ -1898,6 +3134,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "ed8g3I_cBRA",
+      "alternatives": []
+    },
+    "c5e6549091c032ce38fc": {
+      "song_id": "c5e6549091c032ce38fc",
+      "title": "Divane",
+      "artist": "Yaşar",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "HhucJr-9MCk",
       "alternatives": []
     },
     "c676a55bfef36d494351": {
@@ -1924,6 +3172,42 @@
       "youtube_video_id": "qM63FjuY1ac",
       "alternatives": []
     },
+    "c98528bd2b435799e330": {
+      "song_id": "c98528bd2b435799e330",
+      "title": "Elveda Dedin",
+      "artist": "Bendeniz",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "NLpB5wFu8no",
+      "alternatives": []
+    },
+    "cb253777f06468610395": {
+      "song_id": "cb253777f06468610395",
+      "title": "Sana Yıldızları Ödediğimden",
+      "artist": "Bengü Beker",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "edvfqQ5Mmx0",
+      "alternatives": []
+    },
+    "cb2609c01926fa252b28": {
+      "song_id": "cb2609c01926fa252b28",
+      "title": "Boşver",
+      "artist": "Sıla",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "XiEQRGt26bc",
+      "alternatives": []
+    },
     "cd1f360020fc49585fc5": {
       "song_id": "cd1f360020fc49585fc5",
       "title": "Lan",
@@ -1934,6 +3218,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "-O22D3EV6G0",
+      "alternatives": []
+    },
+    "cd4b811ef4d9f9701879": {
+      "song_id": "cd4b811ef4d9f9701879",
+      "title": "OFLAYA OFLAYA",
+      "artist": "BURCU GÜNEŞ",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "k-mWPK2xt5g",
       "alternatives": []
     },
     "cdf4be6c294560680d39": {
@@ -1984,6 +3280,30 @@
       "youtube_video_id": "KtVGQ8Bls7A",
       "alternatives": []
     },
+    "d0b29ea8ca384001237f": {
+      "song_id": "d0b29ea8ca384001237f",
+      "title": "Geciken Gözyaşı",
+      "artist": "Funda Arar",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "T7T-lCH4rvE",
+      "alternatives": []
+    },
+    "d147f02bff7cd4cea537": {
+      "song_id": "d147f02bff7cd4cea537",
+      "title": "Kol Düğmeleri",
+      "artist": "Barış Manço",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "qziKtfY6L6k",
+      "alternatives": []
+    },
     "d189d17fd1c1c839ad23": {
       "song_id": "d189d17fd1c1c839ad23",
       "title": "Dön Bak Dünyaya",
@@ -2032,6 +3352,30 @@
       "youtube_video_id": "h0mQWe-EPcw",
       "alternatives": []
     },
+    "d528ddc282c585e54446": {
+      "song_id": "d528ddc282c585e54446",
+      "title": "Eksik",
+      "artist": "Mustafa Ceceli",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "aBS0y1sqfRU",
+      "alternatives": []
+    },
+    "d5e39f80f9a2c47a420e": {
+      "song_id": "d5e39f80f9a2c47a420e",
+      "title": "Gel De Yak",
+      "artist": "Gülden",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "C4N0tAzsOug",
+      "alternatives": []
+    },
     "d7a788c30912705170c2": {
       "song_id": "d7a788c30912705170c2",
       "title": "Cam Kenarı",
@@ -2066,6 +3410,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "KF6SfC6Q-ZA",
+      "alternatives": []
+    },
+    "dbcef16012a9d2c97ee3": {
+      "song_id": "dbcef16012a9d2c97ee3",
+      "title": "İlaç Ol Yaralarıma",
+      "artist": "Mavi Gri",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "wMdnGwOuhoI",
+      "alternatives": []
+    },
+    "dc4253bf995334502232": {
+      "song_id": "dc4253bf995334502232",
+      "title": "İki Yaka",
+      "artist": "Ceren Sagu",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "hTFdqDVPq9E",
       "alternatives": []
     },
     "dcb2072e898387958f68": {
@@ -2104,6 +3472,18 @@
       "youtube_video_id": "kaKkxmZOK_0",
       "alternatives": []
     },
+    "df60eae40f485c501328": {
+      "song_id": "df60eae40f485c501328",
+      "title": "Kutupta Yaz Gibi",
+      "artist": "Tan Taşçı",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "SSkV-A--yOI",
+      "alternatives": []
+    },
     "df6b7935e656848bf2a7": {
       "song_id": "df6b7935e656848bf2a7",
       "title": "Bana Sen Lazımsın",
@@ -2126,6 +3506,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "gxg7YBjSH7U",
+      "alternatives": []
+    },
+    "e066025a571c3c7130f7": {
+      "song_id": "e066025a571c3c7130f7",
+      "title": "Yine Aşk Var",
+      "artist": "Zuhal Olcay",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "wS8pRUDsMiU",
       "alternatives": []
     },
     "e09f774a4aa2fb88e080": {
@@ -2200,6 +3592,18 @@
       "youtube_video_id": "h3XoRhTwZ0Y",
       "alternatives": []
     },
+    "e830baeef1bbafe199ef": {
+      "song_id": "e830baeef1bbafe199ef",
+      "title": "Zaman Yolcusu",
+      "artist": "Tuna Kiremitçi",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1__tkmNyUaA",
+      "alternatives": []
+    },
     "e8409e253bc4d8387304": {
       "song_id": "e8409e253bc4d8387304",
       "title": "Bi' Tek Ben Anlarım",
@@ -2210,6 +3614,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "9TSf2k03HPA",
+      "alternatives": []
+    },
+    "e86b43ef7c6e39837510": {
+      "song_id": "e86b43ef7c6e39837510",
+      "title": "Elveda",
+      "artist": "Aşkın Nur Yengi",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "W62qWtB_OXs",
       "alternatives": []
     },
     "e89170cefd456f530ae5": {
@@ -2234,6 +3650,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "cLygvXtuklI",
+      "alternatives": []
+    },
+    "eaab0374ab58f1c3730a": {
+      "song_id": "eaab0374ab58f1c3730a",
+      "title": "Allahtan Kork",
+      "artist": "Aşkın Nur Yengi",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "xULeryiuhq4",
       "alternatives": []
     },
     "eb7b07935517e2de7b49": {
@@ -2284,6 +3712,18 @@
       "youtube_video_id": "Rhxtm2eF_tI",
       "alternatives": []
     },
+    "eca3d25f7ae33cbea10e": {
+      "song_id": "eca3d25f7ae33cbea10e",
+      "title": "Yazmamışlar",
+      "artist": "Özlem Tekin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
+      "alternatives": []
+    },
     "edc0b34b49b31dcfa6fc": {
       "song_id": "edc0b34b49b31dcfa6fc",
       "title": "Olmazsan Olmaz",
@@ -2306,6 +3746,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "QSSsbZ9gGC4",
+      "alternatives": []
+    },
+    "ef1c577f64e2683ba211": {
+      "song_id": "ef1c577f64e2683ba211",
+      "title": "YAPAR MISIN?",
+      "artist": "Poizi",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "HQoaP2rvC_o",
       "alternatives": []
     },
     "f09b01717c8f7f301133": {
@@ -2332,6 +3784,42 @@
       "youtube_video_id": "-M0YWHwAM1E",
       "alternatives": []
     },
+    "f1f146fd5feb022eee2b": {
+      "song_id": "f1f146fd5feb022eee2b",
+      "title": "Göz",
+      "artist": "Zakkum",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "edl8xCvam7I",
+      "alternatives": []
+    },
+    "f393d222203a4da4f38e": {
+      "song_id": "f393d222203a4da4f38e",
+      "title": "Doldur Yüreğimi",
+      "artist": "Funda Arar",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "HIkwIynr-JA",
+      "alternatives": []
+    },
+    "f3edea327534143098c5": {
+      "song_id": "f3edea327534143098c5",
+      "title": "Bulsam Kendimi",
+      "artist": "Barış Demirel",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "CccNkGeMznM",
+      "alternatives": []
+    },
     "f4d9dd5d8cefb5303af6": {
       "song_id": "f4d9dd5d8cefb5303af6",
       "title": "Bi' Tık (Sunrise Version)",
@@ -2354,6 +3842,54 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "riwF4OyxKys",
+      "alternatives": []
+    },
+    "f5cabf81d97d9f38648e": {
+      "song_id": "f5cabf81d97d9f38648e",
+      "title": "Aynı Şehirde Nefes Almak",
+      "artist": "Kutsi",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "CWvM3mHkBV0",
+      "alternatives": []
+    },
+    "f68314d628296e5f5055": {
+      "song_id": "f68314d628296e5f5055",
+      "title": "Aşk Durdukça",
+      "artist": "Yüksek Sadakat",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "5VtFRkSAcCo",
+      "alternatives": []
+    },
+    "f7c4c1f62b3c31a5cb18": {
+      "song_id": "f7c4c1f62b3c31a5cb18",
+      "title": "BEN SANA GELEMEM",
+      "artist": "MELA BEDEL",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "BYT3jrQJOe8",
+      "alternatives": []
+    },
+    "f8594c14dffb820e5305": {
+      "song_id": "f8594c14dffb820e5305",
+      "title": "DUVAR",
+      "artist": "ZEYNEP CASALINI",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "pop; rock; pop rock",
+      "youtube_video_id": "MD1dZP3-WIM",
       "alternatives": []
     },
     "f8acc0c800d5f9c33dab": {
@@ -2392,6 +3928,54 @@
       "youtube_video_id": "pnu0gYWaspM",
       "alternatives": []
     },
+    "f910e9d7bf1070e484cf": {
+      "song_id": "f910e9d7bf1070e484cf",
+      "title": "Ağlar Mıyım Ağlamam",
+      "artist": "Ziynet Sali",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "WyGnyJZN3bI",
+      "alternatives": []
+    },
+    "f92b4541f3c214053bc5": {
+      "song_id": "f92b4541f3c214053bc5",
+      "title": "Zor Gelir",
+      "artist": "İlyas Yalçıntaş",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Rw2v2mtCBjk",
+      "alternatives": []
+    },
+    "f9390805988dd4cc25e8": {
+      "song_id": "f9390805988dd4cc25e8",
+      "title": "Bırakın Arasın",
+      "artist": "Ceren Sagu",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "f94fzpxpW5c",
+      "alternatives": []
+    },
+    "fa9ad389cdaeddbc3ae1": {
+      "song_id": "fa9ad389cdaeddbc3ae1",
+      "title": "Nalan",
+      "artist": "Emir Can İğrek",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "NZ926mNdt1w",
+      "alternatives": []
+    },
     "fb4f240cb002baf3cec9": {
       "song_id": "fb4f240cb002baf3cec9",
       "title": "Hafıza",
@@ -2402,6 +3986,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "tRszfA8yqYA",
+      "alternatives": []
+    },
+    "fb59efb9a2377ae94f28": {
+      "song_id": "fb59efb9a2377ae94f28",
+      "title": "Her Sevda Bir Veda",
+      "artist": "Nilüfer",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "-ep9NEwQNiM",
       "alternatives": []
     },
     "fcd7e1c8ffd4fa93d098": {
@@ -2416,6 +4012,30 @@
       "youtube_video_id": "Qwfl2M67xCI",
       "alternatives": []
     },
+    "fd093f36184de4f41fb3": {
+      "song_id": "fd093f36184de4f41fb3",
+      "title": "Yankı",
+      "artist": "Simge",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "JprU54xX2aM",
+      "alternatives": []
+    },
+    "fd31b9ec8251d28f92fd": {
+      "song_id": "fd31b9ec8251d28f92fd",
+      "title": "Öptüm Nefesinden",
+      "artist": "Mustafa Ceceli",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "NXthCwi4YQ8",
+      "alternatives": []
+    },
     "fe5dc1f3b638871bc73c": {
       "song_id": "fe5dc1f3b638871bc73c",
       "title": "Ağlamam Zaman Aldı (İnkar)",
@@ -2426,6 +4046,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "0L0NGzoMSmo",
+      "alternatives": []
+    },
+    "ff263e34df58a6ae484d": {
+      "song_id": "ff263e34df58a6ae484d",
+      "title": "N.R.E",
+      "artist": "Laçin",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "4Rliyv-qRfA",
       "alternatives": []
     },
     "ff390dde838c6378cefe": {

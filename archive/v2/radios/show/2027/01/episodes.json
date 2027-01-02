@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T14:14:01.956773+00:00",
+  "generated_at": "2027-01-02T12:50:38.686324+00:00",
   "radio_id": "show",
   "month": "2027-01",
   "episodes": {
@@ -16,6 +16,18 @@
       "aired_at": "2027-01-01",
       "track_count": 50
     },
+    "show/muzik-show/2027-01-02": {
+      "episode_id": "show/muzik-show/2027-01-02",
+      "radio_id": "show",
+      "program_id": 7448,
+      "program_slug": "muzik-show",
+      "program_name": "Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 330.873778,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 156
+    },
     "show/muzik-show/2027-01-01": {
       "episode_id": "show/muzik-show/2027-01-01",
       "radio_id": "show",
@@ -27,6 +39,30 @@
       "date": "2027-01-01",
       "aired_at": "2027-01-01",
       "track_count": 164
+    },
+    "show/ilk-20/2027-01-02": {
+      "episode_id": "show/ilk-20/2027-01-02",
+      "radio_id": "show",
+      "program_id": 7450,
+      "program_slug": "ilk-20",
+      "program_name": "İlk 20",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 0.065263,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 24
+    },
+    "show/hit-muzik/2027-01-02": {
+      "episode_id": "show/hit-muzik/2027-01-02",
+      "radio_id": "show",
+      "program_id": 7449,
+      "program_slug": "hit-muzik",
+      "program_name": "Hit Müzik",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.174306,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 197
     },
     "show/hit-muzik/2027-01-01": {
       "episode_id": "show/hit-muzik/2027-01-01",

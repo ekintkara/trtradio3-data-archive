@@ -1,9 +1,33 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T14:14:01.956773+00:00",
+  "generated_at": "2027-01-02T12:50:38.686324+00:00",
   "radio_id": "trtfm",
   "month": "2027-01",
   "episodes": {
+    "trtfm/trt-fm-yol-arkadasim/2027-01-02": {
+      "episode_id": "trtfm/trt-fm-yol-arkadasim/2027-01-02",
+      "radio_id": "trtfm",
+      "program_id": 15714,
+      "program_slug": "trt-fm-yol-arkadasim",
+      "program_name": "Yol Arkadaşım",
+      "program_start_time": "14:05",
+      "recording_start_offset_sec": 0.420615,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 23
+    },
+    "trtfm/trt-fm-yakamoz/2027-01-02": {
+      "episode_id": "trtfm/trt-fm-yakamoz/2027-01-02",
+      "radio_id": "trtfm",
+      "program_id": 15702,
+      "program_slug": "trt-fm-yakamoz",
+      "program_name": "Yakamoz",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 571.491101,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 9
+    },
     "trtfm/trt-fm-uyandirma-servisi/2027-01-01": {
       "episode_id": "trtfm/trt-fm-uyandirma-servisi/2027-01-01",
       "radio_id": "trtfm",
@@ -16,6 +40,30 @@
       "aired_at": "2027-01-01",
       "track_count": 37
     },
+    "trtfm/trt-fm-uyandirma-servisi-hafta-sonu/2027-01-02": {
+      "episode_id": "trtfm/trt-fm-uyandirma-servisi-hafta-sonu/2027-01-02",
+      "radio_id": "trtfm",
+      "program_id": 15708,
+      "program_slug": "trt-fm-uyandirma-servisi-hafta-sonu",
+      "program_name": "Uyandırma Servisi Hafta Sonu",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 1.010659,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 26
+    },
+    "trtfm/trt-fm-tempo/2027-01-02": {
+      "episode_id": "trtfm/trt-fm-tempo/2027-01-02",
+      "radio_id": "trtfm",
+      "program_id": 15710,
+      "program_slug": "trt-fm-tempo",
+      "program_name": "TRT FM Tempo",
+      "program_start_time": "10:05",
+      "recording_start_offset_sec": 0.334989,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 19
+    },
     "trtfm/trt-fm-son-durak/2027-01-01": {
       "episode_id": "trtfm/trt-fm-son-durak/2027-01-01",
       "radio_id": "trtfm",
@@ -27,6 +75,18 @@
       "date": "2027-01-01",
       "aired_at": "2027-01-01",
       "track_count": 1
+    },
+    "trtfm/trt-fm-pop-express/2027-01-02": {
+      "episode_id": "trtfm/trt-fm-pop-express/2027-01-02",
+      "radio_id": "trtfm",
+      "program_id": 15707,
+      "program_slug": "trt-fm-pop-express",
+      "program_name": "Pop Express",
+      "program_start_time": "07:05",
+      "recording_start_offset_sec": 0.391055,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 28
     },
     "trtfm/trt-fm-pop-express/2027-01-01": {
       "episode_id": "trtfm/trt-fm-pop-express/2027-01-01",
@@ -76,6 +136,18 @@
       "aired_at": "2027-01-01",
       "track_count": 27
     },
+    "trtfm/trt-fm-hepsi-hit/2027-01-02": {
+      "episode_id": "trtfm/trt-fm-hepsi-hit/2027-01-02",
+      "radio_id": "trtfm",
+      "program_id": 15711,
+      "program_slug": "trt-fm-hepsi-hit",
+      "program_name": "Hepsi Hit",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 1.081892,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 13
+    },
     "trtfm/trt-fm-hepsi-hit/2027-01-01": {
       "episode_id": "trtfm/trt-fm-hepsi-hit/2027-01-01",
       "radio_id": "trtfm",
@@ -87,6 +159,18 @@
       "date": "2027-01-01",
       "aired_at": "2027-01-01",
       "track_count": 13
+    },
+    "trtfm/trt-fm-geceden-sabaha/2027-01-02": {
+      "episode_id": "trtfm/trt-fm-geceden-sabaha/2027-01-02",
+      "radio_id": "trtfm",
+      "program_id": 15705,
+      "program_slug": "trt-fm-geceden-sabaha",
+      "program_name": "TRT FM Geceden Sabaha",
+      "program_start_time": "02:05",
+      "recording_start_offset_sec": 0.545861,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 53
     },
     "trtfm/trt-fm-geceden-sabaha/2027-01-01": {
       "episode_id": "trtfm/trt-fm-geceden-sabaha/2027-01-01",
@@ -111,6 +195,30 @@
       "date": "2027-01-01",
       "aired_at": "2027-01-01",
       "track_count": 31
+    },
+    "trtfm/trt-fm-en-40/2027-01-02": {
+      "episode_id": "trtfm/trt-fm-en-40/2027-01-02",
+      "radio_id": "trtfm",
+      "program_id": 15712,
+      "program_slug": "trt-fm-en-40",
+      "program_name": "TRT FM En 40",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 0.944915,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 42
+    },
+    "trtfm/trt-fm-akustik-performans/2027-01-02": {
+      "episode_id": "trtfm/trt-fm-akustik-performans/2027-01-02",
+      "radio_id": "trtfm",
+      "program_id": 15704,
+      "program_slug": "trt-fm-akustik-performans",
+      "program_name": "Akustik Performans",
+      "program_start_time": "01:05",
+      "recording_start_offset_sec": 0.378684,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 1
     }
   }
 }

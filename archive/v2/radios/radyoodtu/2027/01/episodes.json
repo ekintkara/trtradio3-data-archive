@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T14:14:01.956773+00:00",
+  "generated_at": "2027-01-02T12:50:38.686324+00:00",
   "radio_id": "radyoodtu",
   "month": "2027-01",
   "episodes": {
+    "radyoodtu/muzik-yayini/2027-01-02": {
+      "episode_id": "radyoodtu/muzik-yayini/2027-01-02",
+      "radio_id": "radyoodtu",
+      "program_id": 60,
+      "program_slug": "muzik-yayini",
+      "program_name": "Müzik Yayını",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 47
+    },
     "radyoodtu/muzik-yayini/2027-01-01": {
       "episode_id": "radyoodtu/muzik-yayini/2027-01-01",
       "radio_id": "radyoodtu",
@@ -28,6 +40,18 @@
       "aired_at": "2027-01-01",
       "track_count": 18
     },
+    "radyoodtu/latin-estetik-guven-gunes/2027-01-02": {
+      "episode_id": "radyoodtu/latin-estetik-guven-gunes/2027-01-02",
+      "radio_id": "radyoodtu",
+      "program_id": 61,
+      "program_slug": "latin-estetik-guven-gunes",
+      "program_name": "Latin Estetik (Güven Güneş)",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 1.334952,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 7
+    },
     "radyoodtu/kaleydoskop-her-hafta-farkli-bir-dj/2027-01-01": {
       "episode_id": "radyoodtu/kaleydoskop-her-hafta-farkli-bir-dj/2027-01-01",
       "radio_id": "radyoodtu",
@@ -39,6 +63,18 @@
       "date": "2027-01-01",
       "aired_at": "2027-01-01",
       "track_count": 16
+    },
+    "radyoodtu/gunes-gozlugu/2027-01-02": {
+      "episode_id": "radyoodtu/gunes-gozlugu/2027-01-02",
+      "radio_id": "radyoodtu",
+      "program_id": 7,
+      "program_slug": "gunes-gozlugu",
+      "program_name": "Güneş Gözlüğü",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 121.855192,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 128
     },
     "radyoodtu/gunes-gozlugu/2027-01-01": {
       "episode_id": "radyoodtu/gunes-gozlugu/2027-01-01",
@@ -52,6 +88,18 @@
       "aired_at": "2027-01-01",
       "track_count": 126
     },
+    "radyoodtu/easy-kusagi/2027-01-02": {
+      "episode_id": "radyoodtu/easy-kusagi/2027-01-02",
+      "radio_id": "radyoodtu",
+      "program_id": 58,
+      "program_slug": "easy-kusagi",
+      "program_name": "Easy Kuşağı",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 1.319697,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 32
+    },
     "radyoodtu/cumartesi-eki/2027-01-01": {
       "episode_id": "radyoodtu/cumartesi-eki/2027-01-01",
       "radio_id": "radyoodtu",
@@ -63,6 +111,18 @@
       "date": "2027-01-01",
       "aired_at": "2027-01-01",
       "track_count": 38
+    },
+    "radyoodtu/caz-kulubu-oyku-goger-ve-tolga-bilge/2027-01-02": {
+      "episode_id": "radyoodtu/caz-kulubu-oyku-goger-ve-tolga-bilge/2027-01-02",
+      "radio_id": "radyoodtu",
+      "program_id": 59,
+      "program_slug": "caz-kulubu-oyku-goger-ve-tolga-bilge",
+      "program_name": "Caz Kulübü (Öykü Göğer ve Tolga Bilge)",
+      "program_start_time": "10:00",
+      "recording_start_offset_sec": 1.367751,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 17
     },
     "radyoodtu/bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci/2027-01-01": {
       "episode_id": "radyoodtu/bazilari-sinema-sever-ege-yildizhan-ve-cinar-tasci/2027-01-01",

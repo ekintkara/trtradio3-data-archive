@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T14:14:01.956773+00:00",
+  "generated_at": "2027-01-02T12:50:38.686324+00:00",
   "radio_id": "acikradyo",
   "month": "2027-01",
   "episodes": {
@@ -14,6 +14,18 @@
       "recording_start_offset_sec": 1.303051,
       "date": "2027-01-01",
       "aired_at": "2027-01-01",
+      "track_count": 5
+    },
+    "acikradyo/yeni-seyler-rejimi/2027-01-02": {
+      "episode_id": "acikradyo/yeni-seyler-rejimi/2027-01-02",
+      "radio_id": "acikradyo",
+      "program_id": 1784,
+      "program_slug": "yeni-seyler-rejimi",
+      "program_name": "Yeni Şeyler Rejimi",
+      "program_start_time": "11:00",
+      "recording_start_offset_sec": 0.572904,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
       "track_count": 5
     },
     "acikradyo/sinefil/2027-01-01": {
@@ -51,6 +63,18 @@
       "date": "2027-01-01",
       "aired_at": "2027-01-01",
       "track_count": 7
+    },
+    "acikradyo/radyo-agos/2027-01-02": {
+      "episode_id": "acikradyo/radyo-agos/2027-01-02",
+      "radio_id": "acikradyo",
+      "program_id": 1782,
+      "program_slug": "radyo-agos",
+      "program_name": "Radyo Agos",
+      "program_start_time": "09:00",
+      "recording_start_offset_sec": 0.406664,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 11
     },
     "acikradyo/once-saglik/2027-01-01": {
       "episode_id": "acikradyo/once-saglik/2027-01-01",
@@ -112,6 +136,30 @@
       "aired_at": "2027-01-01",
       "track_count": 16
     },
+    "acikradyo/harici-bellek/2027-01-02": {
+      "episode_id": "acikradyo/harici-bellek/2027-01-02",
+      "radio_id": "acikradyo",
+      "program_id": 1785,
+      "program_slug": "harici-bellek",
+      "program_name": "Harici Bellek",
+      "program_start_time": "12:00",
+      "recording_start_offset_sec": 0.669825,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 15
+    },
+    "acikradyo/fizan-ekspresi/2027-01-02": {
+      "episode_id": "acikradyo/fizan-ekspresi/2027-01-02",
+      "radio_id": "acikradyo",
+      "program_id": 1787,
+      "program_slug": "fizan-ekspresi",
+      "program_name": "Fizan Ekspresi",
+      "program_start_time": "14:00",
+      "recording_start_offset_sec": 1.18912,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 8
+    },
     "acikradyo/eclectic-dreams/2027-01-01": {
       "episode_id": "acikradyo/eclectic-dreams/2027-01-01",
       "radio_id": "acikradyo",
@@ -123,6 +171,18 @@
       "date": "2027-01-01",
       "aired_at": "2027-01-01",
       "track_count": 24
+    },
+    "acikradyo/dunyayi-dinliyorum/2027-01-02": {
+      "episode_id": "acikradyo/dunyayi-dinliyorum/2027-01-02",
+      "radio_id": "acikradyo",
+      "program_id": 1788,
+      "program_slug": "dunyayi-dinliyorum",
+      "program_name": "Dünyayı Dinliyorum",
+      "program_start_time": "15:00",
+      "recording_start_offset_sec": 0.788304,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 6
     },
     "acikradyo/dunyanin-cazi/2027-01-01": {
       "episode_id": "acikradyo/dunyanin-cazi/2027-01-01",
@@ -148,6 +208,30 @@
       "aired_at": "2027-01-01",
       "track_count": 1
     },
+    "acikradyo/caz-turbulans/2027-01-02": {
+      "episode_id": "acikradyo/caz-turbulans/2027-01-02",
+      "radio_id": "acikradyo",
+      "program_id": 1779,
+      "program_slug": "caz-turbulans",
+      "program_name": "Caz Türbülans",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 182.349715,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 11
+    },
+    "acikradyo/apacik-radyo-muzikleri/2027-01-02": {
+      "episode_id": "acikradyo/apacik-radyo-muzikleri/2027-01-02",
+      "radio_id": "acikradyo",
+      "program_id": 1781,
+      "program_slug": "apacik-radyo-muzikleri",
+      "program_name": "Apaçık Radyo Müzikleri",
+      "program_start_time": "02:00",
+      "recording_start_offset_sec": 0.48823,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 26
+    },
     "acikradyo/apacik-radyo-muzikleri/2027-01-01": {
       "episode_id": "acikradyo/apacik-radyo-muzikleri/2027-01-01",
       "radio_id": "acikradyo",
@@ -172,6 +256,18 @@
       "aired_at": "2027-01-01",
       "track_count": 5
     },
+    "acikradyo/acik-kabin/2027-01-02": {
+      "episode_id": "acikradyo/acik-kabin/2027-01-02",
+      "radio_id": "acikradyo",
+      "program_id": 1780,
+      "program_slug": "acik-kabin",
+      "program_name": "Açık Kabin",
+      "program_start_time": "01:00",
+      "recording_start_offset_sec": 0.84234,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 11
+    },
     "acikradyo/acik-gazete/2027-01-01": {
       "episode_id": "acikradyo/acik-gazete/2027-01-01",
       "radio_id": "acikradyo",
@@ -183,6 +279,18 @@
       "date": "2027-01-01",
       "aired_at": "2027-01-01",
       "track_count": 35
+    },
+    "acikradyo/acik-deniz/2027-01-02": {
+      "episode_id": "acikradyo/acik-deniz/2027-01-02",
+      "radio_id": "acikradyo",
+      "program_id": 1786,
+      "program_slug": "acik-deniz",
+      "program_name": "Açık Deniz",
+      "program_start_time": "13:00",
+      "recording_start_offset_sec": 0.644215,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 6
     }
   }
 }

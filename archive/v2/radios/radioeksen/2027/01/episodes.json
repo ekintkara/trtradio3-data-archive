@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T14:14:01.956773+00:00",
+  "generated_at": "2027-01-02T12:50:38.686324+00:00",
   "radio_id": "radioeksen",
   "month": "2027-01",
   "episodes": {
+    "radioeksen/radyo-eksen--oldies/2027-01-02": {
+      "episode_id": "radioeksen/radyo-eksen--oldies/2027-01-02",
+      "radio_id": "radioeksen",
+      "program_id": -27441,
+      "program_slug": "radyo-eksen--oldies",
+      "program_name": "RADYO EKSEN -OLDIES",
+      "program_start_time": "08:00",
+      "recording_start_offset_sec": 3.267744,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 53
+    },
     "radioeksen/guven-yildiz--aksam-programi/2027-01-01": {
       "episode_id": "radioeksen/guven-yildiz--aksam-programi/2027-01-01",
       "radio_id": "radioeksen",
@@ -39,6 +51,18 @@
       "date": "2027-01-01",
       "aired_at": "2027-01-01",
       "track_count": 48
+    },
+    "radioeksen/eksen-muzik/2027-01-02": {
+      "episode_id": "radioeksen/eksen-muzik/2027-01-02",
+      "radio_id": "radioeksen",
+      "program_id": -34635,
+      "program_slug": "eksen-muzik",
+      "program_name": "Eksen Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 0.0,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 196
     },
     "radioeksen/eksen-muzik/2027-01-01": {
       "episode_id": "radioeksen/eksen-muzik/2027-01-01",

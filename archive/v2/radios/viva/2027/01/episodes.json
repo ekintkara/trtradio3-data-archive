@@ -1,9 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T14:14:01.956773+00:00",
+  "generated_at": "2027-01-02T12:50:38.686324+00:00",
   "radio_id": "viva",
   "month": "2027-01",
   "episodes": {
+    "viva/turkce-muzigin-keyfi/2027-01-02": {
+      "episode_id": "viva/turkce-muzigin-keyfi/2027-01-02",
+      "radio_id": "viva",
+      "program_id": 7455,
+      "program_slug": "turkce-muzigin-keyfi",
+      "program_name": "Türkçe Müziğin Keyfi",
+      "program_start_time": "07:00",
+      "recording_start_offset_sec": 0.022779,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 187
+    },
     "viva/turkce-muzigin-keyfi/2027-01-01": {
       "episode_id": "viva/turkce-muzigin-keyfi/2027-01-01",
       "radio_id": "viva",
@@ -27,6 +39,18 @@
       "date": "2027-01-01",
       "aired_at": "2027-01-01",
       "track_count": 45
+    },
+    "viva/muzik-viva/2027-01-02": {
+      "episode_id": "viva/muzik-viva/2027-01-02",
+      "radio_id": "viva",
+      "program_id": 7454,
+      "program_slug": "muzik-viva",
+      "program_name": "Müzik",
+      "program_start_time": "00:00",
+      "recording_start_offset_sec": 360.873692,
+      "date": "2027-01-02",
+      "aired_at": "2027-01-02",
+      "track_count": 150
     },
     "viva/muzik-viva/2027-01-01": {
       "episode_id": "viva/muzik-viva/2027-01-01",

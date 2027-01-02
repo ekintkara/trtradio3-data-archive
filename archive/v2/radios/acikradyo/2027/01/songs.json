@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T14:14:01.956773+00:00",
+  "generated_at": "2027-01-02T12:50:38.686324+00:00",
   "radio_id": "acikradyo",
   "month": "2027-01",
   "songs": {
@@ -160,6 +160,30 @@
       "youtube_video_id": "-1dGY8VaLYE",
       "alternatives": []
     },
+    "0d77b96fb2b039afb7df": {
+      "song_id": "0d77b96fb2b039afb7df",
+      "title": "Ari Yars",
+      "artist": "Sona Rubenyan",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1-lo8PEqLMk",
+      "alternatives": []
+    },
+    "0febf5ab745d11e1a9a2": {
+      "song_id": "0febf5ab745d11e1a9a2",
+      "title": "Ya Mawla Delem Tang Amada",
+      "artist": "Sarban",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "5FKi7d8Lmj8",
+      "alternatives": []
+    },
     "116b3578db2884b1573f": {
       "song_id": "116b3578db2884b1573f",
       "title": "The Imperial March (From \"Star Wars, Episode V: The Empire Strikes Back\")",
@@ -170,6 +194,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "B_iFRoJJLzc",
+      "alternatives": []
+    },
+    "13c626df46034c7e33bc": {
+      "song_id": "13c626df46034c7e33bc",
+      "title": "Bursts of Spirit",
+      "artist": "Sonic Trek",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "aa-jyyGkCKU",
       "alternatives": []
     },
     "13d4b4191f90b6df1a45": {
@@ -184,6 +220,18 @@
       "youtube_video_id": "lhFnTOUUgG8",
       "alternatives": []
     },
+    "13f03c9e10081cd14e5a": {
+      "song_id": "13f03c9e10081cd14e5a",
+      "title": "Anlıyorsun Değil Mi?",
+      "artist": "Teoman",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "9U6cGPhRIl4",
+      "alternatives": []
+    },
     "14dd80f7ae94a9a50150": {
       "song_id": "14dd80f7ae94a9a50150",
       "title": "Angel Of Death",
@@ -194,6 +242,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "TnRZhLRv6eM",
+      "alternatives": []
+    },
+    "16c254bfe321854e1c3e": {
+      "song_id": "16c254bfe321854e1c3e",
+      "title": "Fireworks & Frosting",
+      "artist": "Eyforis Lurt, Weird, 4Mhz, Wierd & a4ry55",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Qe3xSBRKXEk",
       "alternatives": []
     },
     "17549b5ebf19350400c1": {
@@ -220,6 +280,18 @@
       "youtube_video_id": "Ici0zvNKdi0",
       "alternatives": []
     },
+    "19d52452c88f429b429f": {
+      "song_id": "19d52452c88f429b429f",
+      "title": "Atomic Bomb",
+      "artist": "William Onyeabor",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "t7UgkNDAUYQ",
+      "alternatives": []
+    },
     "1a6041b4205815a18ee5": {
       "song_id": "1a6041b4205815a18ee5",
       "title": "The Message (Remastered)",
@@ -230,6 +302,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "KJA3OTm7Du0",
+      "alternatives": []
+    },
+    "1b61e8c0432b4a973f84": {
+      "song_id": "1b61e8c0432b4a973f84",
+      "title": "Peace Piece",
+      "artist": "Bill Evans",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Nv2GgV34qIg",
       "alternatives": []
     },
     "1b82dae7fefeb399a810": {
@@ -256,6 +340,42 @@
       "youtube_video_id": "4DQgz9eIufw",
       "alternatives": []
     },
+    "1d20330e07454b7bd738": {
+      "song_id": "1d20330e07454b7bd738",
+      "title": "Get Your Rights, Jack",
+      "artist": "The CORE Freedom Singers",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ac4imzNpjZI",
+      "alternatives": []
+    },
+    "1dd319634fa188c0a7bf": {
+      "song_id": "1dd319634fa188c0a7bf",
+      "title": "Mastam",
+      "artist": "Daler Nazarov",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "vKl075Gw_B8",
+      "alternatives": []
+    },
+    "1f8e64ab8e90e84c498d": {
+      "song_id": "1f8e64ab8e90e84c498d",
+      "title": "Left on Mars",
+      "artist": "Marko Hietala & Tarja",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "1TgQOj3rwzE",
+      "alternatives": []
+    },
     "2043da12e502a3c95c6b": {
       "song_id": "2043da12e502a3c95c6b",
       "title": "Azimuth (feat. eniola)",
@@ -278,6 +398,42 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "P82OyU4T3Ms",
+      "alternatives": []
+    },
+    "21b5dae2daebcd8ea631": {
+      "song_id": "21b5dae2daebcd8ea631",
+      "title": "Anlatamam Piyano Versiyon (Dizi Müziği)",
+      "artist": "Kara Sevda",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Brb0qQMqA30",
+      "alternatives": []
+    },
+    "21be4c3bd666c521318e": {
+      "song_id": "21be4c3bd666c521318e",
+      "title": "Yedi Sekiz - Dokuz Sekiz",
+      "artist": "Moğollar",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "_DgJk7nEPb0",
+      "alternatives": []
+    },
+    "225f5feaf9403ff3e32f": {
+      "song_id": "225f5feaf9403ff3e32f",
+      "title": "Love Explosion",
+      "artist": "Donnell Pitman",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "EgTytLx6PjE",
       "alternatives": []
     },
     "22922ff99ffeadce39bc": {
@@ -328,6 +484,18 @@
       "youtube_video_id": "jIw82hBikOw",
       "alternatives": []
     },
+    "24ffe55eeddf889c7f13": {
+      "song_id": "24ffe55eeddf889c7f13",
+      "title": "Frisco",
+      "artist": "John Lee Hooker",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "XsBAKqBQH_U",
+      "alternatives": []
+    },
     "2568ad737ad0a4ebf99b": {
       "song_id": "2568ad737ad0a4ebf99b",
       "title": "Black Vest",
@@ -376,6 +544,30 @@
       "youtube_video_id": "LOSnlQRyiYk",
       "alternatives": []
     },
+    "29e57893c23b00056b5c": {
+      "song_id": "29e57893c23b00056b5c",
+      "title": "W.A. Mozart: Piano Sonata No. 11 in A Major, K. 331: I. Andante - II. Menuetto - III. Alla Turca (Live)",
+      "artist": "Olga Jegunova",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "vp_h649sZ9A",
+      "alternatives": []
+    },
+    "29e77109be5e72bfcc26": {
+      "song_id": "29e77109be5e72bfcc26",
+      "title": "Taqsim for Guitar",
+      "artist": "Marisa Anderson",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ZWBxm852w10",
+      "alternatives": []
+    },
     "2a3183a5a2682c0126d7": {
       "song_id": "2a3183a5a2682c0126d7",
       "title": "Joy (Instrumental)",
@@ -400,6 +592,18 @@
       "youtube_video_id": "Ve1cAxQiy20",
       "alternatives": []
     },
+    "2b3c5dd80fb131e75b82": {
+      "song_id": "2b3c5dd80fb131e75b82",
+      "title": "Pair of Duduk",
+      "artist": "Marisa Anderson",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "MHYv6t3oOXU",
+      "alternatives": []
+    },
     "2d363e94db649f549491": {
       "song_id": "2d363e94db649f549491",
       "title": "Sugar Magnolia",
@@ -412,6 +616,30 @@
       "youtube_video_id": "j9zoM28TByQ",
       "alternatives": []
     },
+    "2ecdff1b1693ca9e4c29": {
+      "song_id": "2ecdff1b1693ca9e4c29",
+      "title": "Everytime (SÉLECTIONNÉ PAR CHLOÉ;seduction time)",
+      "artist": "Soulphiction",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "7sl3-3jicfw",
+      "alternatives": []
+    },
+    "2f440824c1a1d8406268": {
+      "song_id": "2f440824c1a1d8406268",
+      "title": "Intro",
+      "artist": "Laurent Sam",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "wxkgxNGE0_M",
+      "alternatives": []
+    },
     "30050e3ff424cceb10ed": {
       "song_id": "30050e3ff424cceb10ed",
       "title": "Cyber Soul",
@@ -422,6 +650,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "jrFHV7Z3TRg",
+      "alternatives": []
+    },
+    "3176922aa59ceb535dcf": {
+      "song_id": "3176922aa59ceb535dcf",
+      "title": "Piano Sonata No. 11 In A Major, K. 331",
+      "artist": "Walter Gieseking",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "YjmdZE99K6A",
       "alternatives": []
     },
     "33073df6c76da64fef51": {
@@ -448,6 +688,18 @@
       "youtube_video_id": "_d6NO4B8FcQ",
       "alternatives": []
     },
+    "3554cf66f0f97e2bf1fa": {
+      "song_id": "3554cf66f0f97e2bf1fa",
+      "title": "Zombie",
+      "artist": "Fela Kuti",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "Qj5x6pbJMyU",
+      "alternatives": []
+    },
     "36790a1ece5e6065920a": {
       "song_id": "36790a1ece5e6065920a",
       "title": "Satellite Eyes",
@@ -470,6 +722,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "WtdRv6GT9Zg",
+      "alternatives": []
+    },
+    "39685a4cb16d3d3df000": {
+      "song_id": "39685a4cb16d3d3df000",
+      "title": "Hal Hal",
+      "artist": "Barış Manço",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "AXsF3gCfWDo",
       "alternatives": []
     },
     "39fa094b9deaaa384c63": {
@@ -520,6 +784,18 @@
       "youtube_video_id": "na47wMFfQCo",
       "alternatives": []
     },
+    "3f0c6aaa76f644516906": {
+      "song_id": "3f0c6aaa76f644516906",
+      "title": "Dust My Blues",
+      "artist": "Elmore James & The Broom Dusters",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "5jcGY7NbaQw",
+      "alternatives": []
+    },
     "3fe1bf5cbe5b182764fb": {
       "song_id": "3fe1bf5cbe5b182764fb",
       "title": "Saint Agnes And The Burning Train",
@@ -542,6 +818,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "Jh20cMEgvqc",
+      "alternatives": []
+    },
+    "401d052b17b5ff733e64": {
+      "song_id": "401d052b17b5ff733e64",
+      "title": "INNER CITY BLUES (MAKE ME WANNA HOLLER)",
+      "artist": "MARVIN GAYE",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "57Ykv1D0qEE",
       "alternatives": []
     },
     "44d9e6bb9c244a026f1f": {
@@ -580,6 +868,54 @@
       "youtube_video_id": "5apNVcyRGXk",
       "alternatives": []
     },
+    "4599874a1a0e274ee663": {
+      "song_id": "4599874a1a0e274ee663",
+      "title": "Zar",
+      "artist": "Marisa Anderson",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "J2UA-0ZGkb4",
+      "alternatives": []
+    },
+    "45f00b3bd9be6d164dc0": {
+      "song_id": "45f00b3bd9be6d164dc0",
+      "title": "Turning Page",
+      "artist": "Sleeping At Last",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "-hb2tecD13s",
+      "alternatives": []
+    },
+    "473ebc63018dc8c04eeb": {
+      "song_id": "473ebc63018dc8c04eeb",
+      "title": "Solveig's Song",
+      "artist": "Méav",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "FuoVnqdFjVE",
+      "alternatives": []
+    },
+    "47a07453c8c85b884aba": {
+      "song_id": "47a07453c8c85b884aba",
+      "title": "Imithandazo Yeengelosi",
+      "artist": "Ayanda Sikade",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "OlXDU4TD_P8",
+      "alternatives": []
+    },
     "48ae65bf1e26c4dfffd0": {
       "song_id": "48ae65bf1e26c4dfffd0",
       "title": "Forever Dilating Eye",
@@ -590,6 +926,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "vRmsMyiBN8k",
+      "alternatives": []
+    },
+    "49580f667d7b7989cac8": {
+      "song_id": "49580f667d7b7989cac8",
+      "title": "Feels in Fort Worth",
+      "artist": "26",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "dwBc005cQFg",
       "alternatives": []
     },
     "4db93df77bb0b83fe271": {
@@ -638,6 +986,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "PCZuYK3Rjig",
+      "alternatives": []
+    },
+    "516001217fda9d648c1d": {
+      "song_id": "516001217fda9d648c1d",
+      "title": "Stoop Down Baby",
+      "artist": "Popa Chubby",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "5iVy6LF_0FM",
       "alternatives": []
     },
     "51f031c9fc1c3c77b5ad": {
@@ -712,6 +1072,18 @@
       "youtube_video_id": "nMQGnemX9Do",
       "alternatives": []
     },
+    "57a68c7c40dcc5010097": {
+      "song_id": "57a68c7c40dcc5010097",
+      "title": "Süper Babaanne",
+      "artist": "Barış Manço",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "j9PUegwKDi0",
+      "alternatives": []
+    },
     "5c93a0a9e6e17034e253": {
       "song_id": "5c93a0a9e6e17034e253",
       "title": "The Sentinel",
@@ -734,6 +1106,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "WvH7zohaOpo",
+      "alternatives": []
+    },
+    "5e95de31b7e993c7bc30": {
+      "song_id": "5e95de31b7e993c7bc30",
+      "title": "One For My Baby (And One More For The Road) [Remastered]",
+      "artist": "Frank Sinatra",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "3omQ0Xua5b8",
       "alternatives": []
     },
     "5eb316f3392de4b72576": {
@@ -784,6 +1168,18 @@
       "youtube_video_id": "h4UqMyldS7Q",
       "alternatives": []
     },
+    "6293dbff626018125f7c": {
+      "song_id": "6293dbff626018125f7c",
+      "title": "La vie continue",
+      "artist": "Doedelzak",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "geUVBd9NRwg",
+      "alternatives": []
+    },
     "633ffeb1cf636471733c": {
       "song_id": "633ffeb1cf636471733c",
       "title": "Somoud",
@@ -794,6 +1190,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "z2uNp3IkdXw",
+      "alternatives": []
+    },
+    "66e3356d5c8c9013060b": {
+      "song_id": "66e3356d5c8c9013060b",
+      "title": "Karagouna (Thessalian Dance)",
+      "artist": "Mimis Plessas",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "",
       "alternatives": []
     },
     "67b7005f8fcb0ad93af5": {
@@ -880,6 +1288,18 @@
       "youtube_video_id": "ji5p5LQRqxw",
       "alternatives": []
     },
+    "6ee36005ac023768f5df": {
+      "song_id": "6ee36005ac023768f5df",
+      "title": "This is a Man's Man's Man's World",
+      "artist": "The Residents",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "sV9CbKFmiKY",
+      "alternatives": []
+    },
     "710775f6a3d1342e58ae": {
       "song_id": "710775f6a3d1342e58ae",
       "title": "March",
@@ -890,6 +1310,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "gkU8QHFeh_E",
+      "alternatives": []
+    },
+    "7457f4ced88f6d97d98f": {
+      "song_id": "7457f4ced88f6d97d98f",
+      "title": "Crawlin' King Snake",
+      "artist": "John Lee Hooker",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "nN1IPBK5mro",
       "alternatives": []
     },
     "746d0e26eddba6edf865": {
@@ -1000,6 +1432,18 @@
       "youtube_video_id": "yTt-ySxPe5U",
       "alternatives": []
     },
+    "78b882d03040cfbe2546": {
+      "song_id": "78b882d03040cfbe2546",
+      "title": "Commit a Crime",
+      "artist": "Howlin' Wolf",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "blues",
+      "youtube_video_id": "VpQVjiQAHS8",
+      "alternatives": []
+    },
     "793e3cbd363bd51102c4": {
       "song_id": "793e3cbd363bd51102c4",
       "title": "Deeply Disturbed",
@@ -1012,6 +1456,42 @@
       "youtube_video_id": "XQs_dv4o3Is",
       "alternatives": []
     },
+    "7aa0d0a9013c720735ea": {
+      "song_id": "7aa0d0a9013c720735ea",
+      "title": "Offering",
+      "artist": "Ara Dinkjian",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "euJEVRVK-AQ",
+      "alternatives": []
+    },
+    "7af0ec0e063726e5c474": {
+      "song_id": "7af0ec0e063726e5c474",
+      "title": "You Upset Me Baby",
+      "artist": "B.B. King",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "wtaWVKiYt5w",
+      "alternatives": []
+    },
+    "7b49f9fee12ec3e50dad": {
+      "song_id": "7b49f9fee12ec3e50dad",
+      "title": "Eğri Eğri Doğru Doğru",
+      "artist": "Barış Manço",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "CE-DoHan6cA",
+      "alternatives": []
+    },
     "7c49dc5f756cf5278903": {
       "song_id": "7c49dc5f756cf5278903",
       "title": "How Can You Not Like Bullets Belt? There Are Belts Made out of Bullets!",
@@ -1022,6 +1502,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "-3JyH7SGwsM",
+      "alternatives": []
+    },
+    "7db23195d5c80ba8f786": {
+      "song_id": "7db23195d5c80ba8f786",
+      "title": "Right Right Now Now",
+      "artist": "Beastie Boys",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "rap; alternative rap; alternative/indie rock",
+      "youtube_video_id": "DGDQJdCIPv0",
       "alternatives": []
     },
     "7e9c3cf7b98d78436240": {
@@ -1072,6 +1564,18 @@
       "youtube_video_id": "w-g8d81t_UM",
       "alternatives": []
     },
+    "8021e17008d64944c158": {
+      "song_id": "8021e17008d64944c158",
+      "title": "Catfish Blues",
+      "artist": "B.B. King",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "UxlwL68NKr8",
+      "alternatives": []
+    },
     "80a6ac3d7931bfc3c170": {
       "song_id": "80a6ac3d7931bfc3c170",
       "title": "Ranche Punta 3",
@@ -1096,6 +1600,18 @@
       "youtube_video_id": "fGQn_YoDSg8",
       "alternatives": []
     },
+    "83a2d4ee23bf504540d8": {
+      "song_id": "83a2d4ee23bf504540d8",
+      "title": "13 Angels Standing Guard 'Round The Side Of Your Bed",
+      "artist": "Silver Mt. Zion",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "post-rock; rock; post rock",
+      "youtube_video_id": "hQZfGa5t4e8",
+      "alternatives": []
+    },
     "8409b51a00fd52f6e495": {
       "song_id": "8409b51a00fd52f6e495",
       "title": "Outlaw",
@@ -1106,6 +1622,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "nN0jzBhpUns",
+      "alternatives": []
+    },
+    "84ea7aeef4addaed7007": {
+      "song_id": "84ea7aeef4addaed7007",
+      "title": "Da Pain Reptile Jump",
+      "artist": "DJ Crazy J Rodriguez",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "i15wPiCYtX8",
+      "alternatives": []
+    },
+    "8893ad42abd4e2d808a0": {
+      "song_id": "8893ad42abd4e2d808a0",
+      "title": "Train Fare Home",
+      "artist": "Muddy Waters",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "omDyY9-rdZ4",
       "alternatives": []
     },
     "8912cc0a48dea9051d74": {
@@ -1240,6 +1780,18 @@
       "youtube_video_id": "EeifSLBimXA",
       "alternatives": []
     },
+    "92702cf97f4b69287856": {
+      "song_id": "92702cf97f4b69287856",
+      "title": "Feeling Good",
+      "artist": "Joe Sample & Randy Crawford",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "s8L7A2htzJE",
+      "alternatives": []
+    },
     "930b88b60414930e5024": {
       "song_id": "930b88b60414930e5024",
       "title": "Step Into Christmas (Remastered 2017)",
@@ -1288,6 +1840,30 @@
       "youtube_video_id": "Ixrje2rXLMA",
       "alternatives": []
     },
+    "9516d7bcd7c15615f1df": {
+      "song_id": "9516d7bcd7c15615f1df",
+      "title": "Relief",
+      "artist": "Broken Social Scene",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "DA9T6mDej7g",
+      "alternatives": []
+    },
+    "955e90a2248f97ddcd05": {
+      "song_id": "955e90a2248f97ddcd05",
+      "title": "Alla Beni Pulla Beni",
+      "artist": "Barış Manço",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "GUKIEjmQ1Bc",
+      "alternatives": []
+    },
     "9602980d18f935a5f41a": {
       "song_id": "9602980d18f935a5f41a",
       "title": "My Boy Lollipop",
@@ -1322,6 +1898,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "apBWI6xrbLY",
+      "alternatives": []
+    },
+    "9a3821afe4ed34f58bb6": {
+      "song_id": "9a3821afe4ed34f58bb6",
+      "title": "BILLIE'S BLUES",
+      "artist": "BILLIE HOLIDAY",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "FVS8_vOkJNU",
+      "alternatives": []
+    },
+    "9b947bdb6816268272c0": {
+      "song_id": "9b947bdb6816268272c0",
+      "title": "Lambaya Püf De",
+      "artist": "Arif Sağ",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ute9g0fZ2V8",
       "alternatives": []
     },
     "9ba9a94d836d80c3bf73": {
@@ -1360,6 +1960,18 @@
       "youtube_video_id": "KZ64T6gEdC4",
       "alternatives": []
     },
+    "9d65d561f21b5eeaf6d5": {
+      "song_id": "9d65d561f21b5eeaf6d5",
+      "title": "The Centipede",
+      "artist": "George Kraniotakis",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "m1IkBE3KirY",
+      "alternatives": []
+    },
     "9de471760d1bf7c6e2de": {
       "song_id": "9de471760d1bf7c6e2de",
       "title": "Up To No Good",
@@ -1394,6 +2006,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "OhwIn2m9jNU",
+      "alternatives": []
+    },
+    "a3974cce7f910b49f400": {
+      "song_id": "a3974cce7f910b49f400",
+      "title": "Okie Dokie Stomp",
+      "artist": "Clarence \"Gatemouth\" Brown",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "v2Xrxqt3ovE",
       "alternatives": []
     },
     "a3ce5fdb13bd028bf334": {
@@ -1540,6 +2164,18 @@
       "youtube_video_id": "PZ5T_-_TooA",
       "alternatives": []
     },
+    "aca6954b3fec61323c4b": {
+      "song_id": "aca6954b3fec61323c4b",
+      "title": "Paroon Na Malumeday Ghrana",
+      "artist": "Najeeb Haqparsat",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "o_859OP4Jsk",
+      "alternatives": []
+    },
     "acd44a611af0713c0f64": {
       "song_id": "acd44a611af0713c0f64",
       "title": "Break Down the Walls",
@@ -1552,6 +2188,18 @@
       "youtube_video_id": "xKocQqqVgMc",
       "alternatives": []
     },
+    "ae2b5b02a96276f47486": {
+      "song_id": "ae2b5b02a96276f47486",
+      "title": "North Brazilian Ceremonial Hymn",
+      "artist": "Don Cherry, Nana Vasconcelos, Anana Rydvall, Marianne Rydvall, Mona Barbera, Helen Eggert, Nikko Stalheim, Ole Sophus Amfred, Lil Stalheim, Steen Claesson, Roger Burk & Moki Cherry",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "ud0g5qbwI68",
+      "alternatives": []
+    },
     "ae635909153ba8af7a5c": {
       "song_id": "ae635909153ba8af7a5c",
       "title": "The Pink Panther Theme (1995 Remastered)",
@@ -1562,6 +2210,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "SWqu8v9cl2I",
+      "alternatives": []
+    },
+    "aed05e81f053b7cb2b57": {
+      "song_id": "aed05e81f053b7cb2b57",
+      "title": "Rivers of Babylon (2007 Remastered Version)",
+      "artist": "Boney M.",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "jSxQJUv1e8k",
       "alternatives": []
     },
     "af6c6fbbc04234a5333f": {
@@ -1586,6 +2246,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "MVx3QZTloKI",
+      "alternatives": []
+    },
+    "b0ac2a0f06031f70edf1": {
+      "song_id": "b0ac2a0f06031f70edf1",
+      "title": "How Much Do You Want",
+      "artist": "Walter Trout Band",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "WhQhJXMV8xg",
       "alternatives": []
     },
     "b253f75c7d77e9d08eeb": {
@@ -1648,6 +2320,30 @@
       "youtube_video_id": "PTFwQP86BRs",
       "alternatives": []
     },
+    "b7b64a5dc112389344c5": {
+      "song_id": "b7b64a5dc112389344c5",
+      "title": "Sexx Laws",
+      "artist": "Beck",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "IQfwgzoiq4c",
+      "alternatives": []
+    },
+    "b9d3160078ce4c921a9d": {
+      "song_id": "b9d3160078ce4c921a9d",
+      "title": "Mozart: Piano Sonata No.11 In A Major K.331-II. Menuetto (모차르트: 피아노 소나타 No.11 가장조-2악장)",
+      "artist": "클래식 스타",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "TM0g9HSMwkY",
+      "alternatives": []
+    },
     "b9e9a5498301e4e8cf58": {
       "song_id": "b9e9a5498301e4e8cf58",
       "title": "Skyline at Midnight Ver 1",
@@ -1658,6 +2354,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "",
+      "alternatives": []
+    },
+    "bb162cf1c4de6b564612": {
+      "song_id": "bb162cf1c4de6b564612",
+      "title": "Adam and Eve (feat. The-Dream)",
+      "artist": "Nas",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "tobfI7tl7-g",
       "alternatives": []
     },
     "bb6e75d7057336e538a1": {
@@ -1696,6 +2404,30 @@
       "youtube_video_id": "cT0YhFkA9E0",
       "alternatives": []
     },
+    "bfbd856475a868a19285": {
+      "song_id": "bfbd856475a868a19285",
+      "title": "Boom Boom (Stereo)",
+      "artist": "John Lee Hooker",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "blues",
+      "youtube_video_id": "53stALXPZGM",
+      "alternatives": []
+    },
+    "c020bee8fe5713fab611": {
+      "song_id": "c020bee8fe5713fab611",
+      "title": "Dice Roll Blues",
+      "artist": "Samson Ohda",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "7Qh3Z64tCgw",
+      "alternatives": []
+    },
     "c13ec8bfbf605a3b4135": {
       "song_id": "c13ec8bfbf605a3b4135",
       "title": "Born to Raise Hell",
@@ -1708,6 +2440,18 @@
       "youtube_video_id": "S_CXDdmu_ug",
       "alternatives": []
     },
+    "c1599c38efe287c71a8c": {
+      "song_id": "c1599c38efe287c71a8c",
+      "title": "Beni Vur",
+      "artist": "Ahmet Kaya & Yusuf Hayaloğlu",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "gvJ_WSRX4x0",
+      "alternatives": []
+    },
     "c1b2aa83a712a7f740c0": {
       "song_id": "c1b2aa83a712a7f740c0",
       "title": "Vosporos",
@@ -1718,6 +2462,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "",
+      "alternatives": []
+    },
+    "c1ea9d473abb3cc7a6ae": {
+      "song_id": "c1ea9d473abb3cc7a6ae",
+      "title": "Señor Blues",
+      "artist": "Taj Mahal",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "kBcPMTFEtWc",
+      "alternatives": []
+    },
+    "c3ccc420edb09aa39e1e": {
+      "song_id": "c3ccc420edb09aa39e1e",
+      "title": "Castle of Hours",
+      "artist": "Exia Recordings & Abrupt Gear",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "G73OjUG3hxA",
       "alternatives": []
     },
     "c5e91d510f9385044d9e": {
@@ -1768,6 +2536,30 @@
       "youtube_video_id": "_x-kbvwwk4o",
       "alternatives": []
     },
+    "cdf0c9935ba08f57f094": {
+      "song_id": "cdf0c9935ba08f57f094",
+      "title": "Kilimandjaro My Home",
+      "artist": "Eko",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "n7zIhxokPHo",
+      "alternatives": []
+    },
+    "d0e882876f1f7c679047": {
+      "song_id": "d0e882876f1f7c679047",
+      "title": "Hemşerim Memleket Nire",
+      "artist": "Barış Manço",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "29u5oNGLlFU",
+      "alternatives": []
+    },
     "d0f5f4d7b737a6f0d5eb": {
       "song_id": "d0f5f4d7b737a6f0d5eb",
       "title": "Ticker-tape of the Unconscious",
@@ -1778,6 +2570,18 @@
       "mbid": "",
       "genre": "rock; electronic; indie",
       "youtube_video_id": "Fa7JGdO0s0Y",
+      "alternatives": []
+    },
+    "d147f02bff7cd4cea537": {
+      "song_id": "d147f02bff7cd4cea537",
+      "title": "Kol Düğmeleri",
+      "artist": "Barış Manço",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "qziKtfY6L6k",
       "alternatives": []
     },
     "d16006865ff3e8d1c985": {
@@ -1828,6 +2632,18 @@
       "youtube_video_id": "Hx_m7Y9nGtU",
       "alternatives": []
     },
+    "d3321ad7ad1c8bed7741": {
+      "song_id": "d3321ad7ad1c8bed7741",
+      "title": "I Believe I'll Dust My Broom",
+      "artist": "Robert Johnson",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "oW0CilI_ikc",
+      "alternatives": []
+    },
     "d4d5356994348ee55d3d": {
       "song_id": "d4d5356994348ee55d3d",
       "title": "Make The Heathen Love Jah",
@@ -1876,6 +2692,30 @@
       "youtube_video_id": "3oJDd6QPmXs",
       "alternatives": []
     },
+    "d6e661cabeb3b3e57a37": {
+      "song_id": "d6e661cabeb3b3e57a37",
+      "title": "HUNGRY, SO ANGRY",
+      "artist": "MEDIUM MEDIUM",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "LnoGts-zT0A",
+      "alternatives": []
+    },
+    "dba2d831b7fe1e1c9b74": {
+      "song_id": "dba2d831b7fe1e1c9b74",
+      "title": "Ode to Perfume",
+      "artist": "Holger Czukay",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "5EH5GFP2Otk",
+      "alternatives": []
+    },
     "dc85f91688e5c91e55d4": {
       "song_id": "dc85f91688e5c91e55d4",
       "title": "TRUE",
@@ -1886,6 +2726,30 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "AR8D2yqgQ1U",
+      "alternatives": []
+    },
+    "dc867ec4aece7ba2da50": {
+      "song_id": "dc867ec4aece7ba2da50",
+      "title": "Anahtar",
+      "artist": "Barış Manço",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "NrPQ2V6WwKE",
+      "alternatives": []
+    },
+    "dee4a98730aff46f259c": {
+      "song_id": "dee4a98730aff46f259c",
+      "title": "Menuetto (Sonate Alla turca)",
+      "artist": "Clotilde Madinier",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "aNi1MJuxNxQ",
       "alternatives": []
     },
     "df03dfb7a25fa6bb1d55": {
@@ -1996,6 +2860,18 @@
       "youtube_video_id": "azV1Hm9QyaA",
       "alternatives": []
     },
+    "e6848263e70007fd0f39": {
+      "song_id": "e6848263e70007fd0f39",
+      "title": "Wet Laps",
+      "artist": "Hesh Dawg",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "vEewxO6aIRE",
+      "alternatives": []
+    },
     "e9ec371e98647f83cfb9": {
       "song_id": "e9ec371e98647f83cfb9",
       "title": "Tangaroa Whakamautai",
@@ -2008,6 +2884,18 @@
       "youtube_video_id": "yblB87dpJGc",
       "alternatives": []
     },
+    "ed61510544221be79981": {
+      "song_id": "ed61510544221be79981",
+      "title": "Tu Enemigo (feat. Juanes)",
+      "artist": "Pablo López",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "cKjUALPwNBU",
+      "alternatives": []
+    },
     "ee6b6b7800e377023d87": {
       "song_id": "ee6b6b7800e377023d87",
       "title": "Good Vibrations (Mono)",
@@ -2018,6 +2906,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "uPsRnqgdf68",
+      "alternatives": []
+    },
+    "eec6d863f3098e06960b": {
+      "song_id": "eec6d863f3098e06960b",
+      "title": "Anliyorsun Degilmi",
+      "artist": "Teoman",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "9U6cGPhRIl4",
       "alternatives": []
     },
     "eecf2ae2c1305f962c3b": {
@@ -2044,6 +2944,18 @@
       "youtube_video_id": "3F4kO7f3XdU",
       "alternatives": []
     },
+    "ef49333fcc030252b86f": {
+      "song_id": "ef49333fcc030252b86f",
+      "title": "Good to Be Back Home (feat. Menahan Street Band)",
+      "artist": "Charles Bradley",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "EK4mA-1VLrc",
+      "alternatives": []
+    },
     "f0d17d360cd9de256efa": {
       "song_id": "f0d17d360cd9de256efa",
       "title": "Goulou Marhaba",
@@ -2066,6 +2978,18 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "EZ-kHQFSa-0",
+      "alternatives": []
+    },
+    "f24dff967a33ffa89d2a": {
+      "song_id": "f24dff967a33ffa89d2a",
+      "title": "Çıt Çıt Çedene",
+      "artist": "Barış Manço",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "mPeiBKdVeC8",
       "alternatives": []
     },
     "f252722a62a349574caf": {
@@ -2128,6 +3052,18 @@
       "youtube_video_id": "Gg9cNGHl-bg",
       "alternatives": []
     },
+    "f6821e50b359e5f08d7f": {
+      "song_id": "f6821e50b359e5f08d7f",
+      "title": "Parichehra",
+      "artist": "Khayom Khayolbekov",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "qh3RmuSx6nU",
+      "alternatives": []
+    },
     "f7183572eafae99984ef": {
       "song_id": "f7183572eafae99984ef",
       "title": "Bladewalker",
@@ -2164,6 +3100,18 @@
       "youtube_video_id": "4fmafFmxw-8",
       "alternatives": []
     },
+    "f8d2ffc22520debd1098": {
+      "song_id": "f8d2ffc22520debd1098",
+      "title": "Keep It To Yourself",
+      "artist": "Sonny Boy Williamson II",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "LuAat82uCCM",
+      "alternatives": []
+    },
     "f94c945f519161ff2c3b": {
       "song_id": "f94c945f519161ff2c3b",
       "title": "Shook Ones, Pt. II",
@@ -2198,6 +3146,42 @@
       "mbid": "",
       "genre": "",
       "youtube_video_id": "pxHCOdGrydQ",
+      "alternatives": []
+    },
+    "fbb9fe4117414fe2d927": {
+      "song_id": "fbb9fe4117414fe2d927",
+      "title": "Dotmame",
+      "artist": "Ayfer Düzdaş",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "sCdq4CsTLOs",
+      "alternatives": []
+    },
+    "fce4ce94d956428fbd4a": {
+      "song_id": "fce4ce94d956428fbd4a",
+      "title": "Shosholoza (feat. Lucky Dube, Bhekumuzi Luthuli, Hugh Masekela, Vusi Mahlasela, Nokukhanya Dlamini, Phuzekhemisi & Thandiswa)",
+      "artist": "Ladysmith Black Mambazo",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "2aFlQS4k3wo",
+      "alternatives": []
+    },
+    "ff520d0d35bf772d43a1": {
+      "song_id": "ff520d0d35bf772d43a1",
+      "title": "Jazz et thé Vert",
+      "artist": "Souleance",
+      "album": "",
+      "composer": "",
+      "work": "",
+      "mbid": "",
+      "genre": "",
+      "youtube_video_id": "LQjGf9rN5W0",
       "alternatives": []
     },
     "ff7da77b7d07b29236ba": {
